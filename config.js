@@ -80,7 +80,7 @@ var SITE_CONFIG = {
         privacy:        'https://learn-urdu.online/privacy/',
         refund:         'https://learn-urdu.online/refund/',
         tiktok:         'https://www.tiktok.com/@urduacademyofficial',
-        email:          'mailto:contact@learn-urdu.online'
+        email:          'mailto:learnurduwithma@gmail.com'
     },
     products: {
         foundation:         'https://class.learn-urdu.online/courses/urdu-a1-to-b1-complete-course/',
