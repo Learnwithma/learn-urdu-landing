@@ -3631,6 +3631,13 @@
   ],
   "s": "Mufti Taqi Usmani"
  },
+ "51264150fd": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Three levels of 40 lessons each. Every lesson builds on the one before and is a little harder than the last."
+ },
  "515ac9afbe": {
   "g": "html",
   "p": [
@@ -6017,6 +6024,13 @@
   ],
   "s": "<span class=\"ur\">اردو</span> <span class=\"nm\">UrduAcademy</span>"
  },
+ "85520fb84a": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Complete A1 to B1 curriculum: 120 lessons"
+ },
  "8564ecd5b3": {
   "g": "html",
   "p": [
@@ -7091,6 +7105,13 @@
    "women/index.html"
   ],
   "s": "If Urdu is your heritage but you never learned to read or write it, this is your moment to reclaim it."
+ },
+ "9eddffd807": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "40 lessons"
  },
  "9f7a951773": {
   "g": "html",
@@ -11060,13 +11081,6 @@
    "professionals/index.html"
   ],
   "s": "India included"
- },
- "f766c2dba3": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Complete A1 to B1 curriculum"
  },
  "f78e488353": {
   "g": "html",
