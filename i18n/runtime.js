@@ -1,0 +1,137 @@
+/* ============================================
+   Urdu Academy — LANGUES (chargé en dernier sur chaque page)
+
+   1. Traduit les textes posés par les scripts (menu, pied de page,
+      libellés de prix, carte) grâce à window.I18N_DICT.
+   2. Envoie les liens internes vers la version de la langue en cours,
+      et les liens vers l'école avec la même langue.
+   3. Ajoute le sélecteur de langue dans le menu et mémorise le choix.
+
+   Les pages fixes sont déjà traduites à la fabrication (i18n/build.py) :
+   ce script ne s'occupe que de ce qui est écrit après coup.
+============================================= */
+(function () {
+    var LANG = window.I18N_LANG || 'en';
+    var LANGS = window.I18N_LANGS || { en: 'English' };
+    var DICT = window.I18N_DICT || {};
+    var PAGES = window.I18N_PAGES || [];
+    var SITE_HOSTS = ['learn-urdu.online', 'www.learn-urdu.online', location.host];
+    var ECOLE = 'class.learn-urdu.online';
+    var ATTRS = ['aria-label', 'title', 'placeholder', 'alt'];
+
+    function propre(s) { return s.replace(/\s+/g, ' ').replace(/^ | $/g, ''); }
+
+    function texte(node) {
+        var v = node.nodeValue; if (!v) return;
+        var k = propre(v); if (!k) return;
+        var t = DICT[k];
+        if (t === undefined || t === k) return;
+        var a = v.match(/^\s*/)[0], b = v.match(/\s*$/)[0];
+        node.nodeValue = a + t + b;
+    }
+
+    function sansLangue(path) {            // '/fr/diaspora/' → '/diaspora/'
+        var m = path.match(/^\/([a-z]{2})(\/.*)?$/);
+        return (m && LANGS[m[1]] && m[1] !== 'en') ? (m[2] || '/') : path;
+    }
+
+    function lien(a) {
+        var href = a.getAttribute('href');
+        if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/.test(href)) return;
+        var u; try { u = new URL(href, location.href); } catch (e) { return; }
+        if (u.host === ECOLE) {
+            if (LANG !== 'en' && !u.searchParams.has('lang')) { u.searchParams.set('lang', LANG); a.setAttribute('href', u.toString()); }
+            return;
+        }
+        if (SITE_HOSTS.indexOf(u.host) === -1 || a.hasAttribute('data-lang')) return;
+        var p = sansLangue(u.pathname), cible = p;
+        if (LANG !== 'en' && PAGES.indexOf(p) > -1) cible = '/' + LANG + p;
+        var nv = cible + u.search + u.hash;
+        if (u.host !== location.host || u.pathname !== cible) a.setAttribute('href', nv);
+    }
+
+    function passe(racine) {
+        if (!racine) return;
+        if (racine.nodeType === 3) { texte(racine); return; }
+        if (racine.nodeType !== 1 || /^(SCRIPT|STYLE)$/.test(racine.tagName)) return;
+        var w = document.createTreeWalker(racine, NodeFilter.SHOW_TEXT, null), n, liste = [];
+        while ((n = w.nextNode())) liste.push(n);
+        liste.forEach(texte);
+        var els = [racine].concat([].slice.call(racine.querySelectorAll('*')));
+        els.forEach(function (el) {
+            ATTRS.forEach(function (at) {
+                var v = el.getAttribute && el.getAttribute(at);
+                if (v && DICT[propre(v)] !== undefined) el.setAttribute(at, DICT[propre(v)]);
+            });
+            if (el.tagName === 'A') lien(el);
+        });
+    }
+
+    function selecteur() {
+        var codes = Object.keys(LANGS);
+        if (codes.length < 2 || document.querySelector('.lang-switch')) return;
+        var liens = document.querySelector('.nav-links');
+        if (!liens) return;
+        var box = document.createElement('span');
+        box.className = 'lang-switch';
+        var chemin = sansLangue(location.pathname);
+        codes.forEach(function (c, i) {
+            var a = document.createElement('a');
+            a.setAttribute('data-lang', c);
+            a.setAttribute('hreflang', c);
+            a.setAttribute('title', LANGS[c]);
+            a.href = (c === 'en' ? '' : '/' + c) + chemin + location.hash;
+            a.textContent = c.toUpperCase();
+            if (c === LANG) a.className = 'actif';
+            a.addEventListener('click', function () { try { localStorage.setItem('ua_lang', c); } catch (e) {} });
+            box.appendChild(a);
+            if (i < codes.length - 1) box.appendChild(document.createTextNode(' · '));
+        });
+        var cta = liens.querySelector('.nav-cta');
+        liens.insertBefore(box, cta || null);
+        if (!document.getElementById('lang-switch-css')) {
+            var st = document.createElement('style'); st.id = 'lang-switch-css';
+            st.textContent = '.lang-switch{display:inline-flex;align-items:center;gap:4px;font-size:.78rem;letter-spacing:.08em;opacity:.9;white-space:nowrap}'
+                + '.lang-switch a{padding:4px 2px;opacity:.55;text-decoration:none}'
+                + '.lang-switch a.actif{opacity:1;font-weight:600;color:#d4a853}'
+                + '.lang-switch a:hover{opacity:1}'
+                + '@media (max-width:880px){.lang-switch{display:flex;justify-content:center;font-size:1rem;gap:10px;padding:10px 0}}';
+            document.head.appendChild(st);
+        }
+    }
+
+    /* Mention de la langue du cours sous chaque bouton d'achat (versions traduites seulement) */
+    function noteCours() {
+        var txt = DICT['__note_cours'];
+        if (LANG === 'en' || !txt) return;
+        [].forEach.call(document.querySelectorAll('.pricing-btn, .price-btn'), function (btn) {
+            var suiv = btn.nextElementSibling;
+            if (suiv && suiv.classList.contains('i18n-note-cours')) return;
+            var p = document.createElement('p');
+            p.className = 'i18n-note-cours';
+            p.textContent = txt;
+            btn.parentNode.insertBefore(p, btn.nextSibling);
+        });
+        if (!document.getElementById('i18n-note-css')) {
+            var st = document.createElement('style'); st.id = 'i18n-note-css';
+            st.textContent = '.i18n-note-cours{display:block;width:100%;margin:12px 0 0;padding:0 4px;font-size:.8rem;line-height:1.45;text-align:center;opacity:.72;font-weight:400;letter-spacing:0;text-transform:none}'
+                + '@media (max-width:480px){.i18n-note-cours{font-size:.78rem;margin-top:10px}}';
+            document.head.appendChild(st);
+        }
+    }
+
+    function tout() { passe(document.body); selecteur(); noteCours(); }
+
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tout); else tout();
+    window.addEventListener('load', tout);
+
+    if (window.MutationObserver) {
+        new MutationObserver(function (muts) {
+            muts.forEach(function (m) {
+                if (m.type === 'characterData') texte(m.target);
+                [].forEach.call(m.addedNodes || [], passe);
+            });
+            selecteur();
+        }).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
+    }
+})();

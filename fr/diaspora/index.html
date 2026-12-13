@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · L'ourdou pour la diaspora (B2 à C1)</title>
+    <meta name="description" content="Vous parlez ourdou mais il a cessé de grandir. Passez de l&#x27;ourdou hérité, celui de la table familiale, à une maîtrise complète, adulte et cultivée de votre langue d&#x27;héritage. Une spécialisation B2 à C1 pour la diaspora pakistanaise.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/diaspora/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ourdou avancé diaspora, ourdou B2 C1, ourdou diaspora pakistanaise, ourdou langue d&#x27;héritage, renouer avec ses racines ourdoues, transmettre l&#x27;ourdou à ses enfants">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour la diaspora (B2 à C1)">
+    <meta property="og:description" content="Passez de l&#x27;ourdou hérité, celui de la table familiale, à une maîtrise complète et cultivée de votre langue d&#x27;héritage.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/diaspora/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/diaspora/og-diaspora.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : l&#x27;ourdou pour la diaspora (B2 à C1)">
+    <meta name="twitter:description" content="De l&#x27;ourdou reçu en héritage à une maîtrise de vos racines que vous pourrez transmettre.">
+    <meta name="twitter:image" content="https://learn-urdu.online/diaspora/og-diaspora.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour la diaspora (B2 à C1)",
+  "description": "Une spécialisation avancée B2 à C1 pour la diaspora pakistanaise. Passez de l'ourdou hérité, celui de la famille, à une maîtrise complète et cultivée de votre langue d'héritage, que vous pourrez transmettre.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/diaspora/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Avancé (B2 à C1)",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Pakistani diaspora"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/diaspora/diaspora-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+
+    <style>
+      .prereq-banner {
+        max-width: 760px;
+        margin: 0 auto 40px;
+        background: rgba(212,168,83,0.08);
+        border: 1px solid rgba(212,168,83,0.4);
+        border-radius: 12px;
+        padding: 18px 22px;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .prereq-banner strong { color: #d4a853; }
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .amount small { font-size: 1rem; font-weight: 400; opacity: 0.7; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/diaspora/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/diaspora/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/diaspora/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+    <div class="bg-layer">
+        <div class="bg-photo bg-london" id="bg-london">
+            <img src="/diaspora/london.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay bg-overlay-cold"></div>
+        </div>
+        <div class="bg-photo bg-lahore" id="bg-lahore">
+            <img src="/diaspora/lahore.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay bg-overlay-warm"></div>
+        </div>
+        <div class="bg-pattern-islamic" id="bg-islamic"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:15%;left:10%">ا</span>
+            <span class="cal-letter" style="top:30%;left:85%">ب</span>
+            <span class="cal-letter" style="top:50%;left:20%">س</span>
+            <span class="cal-letter" style="top:25%;left:60%">ع</span>
+            <span class="cal-letter" style="top:60%;left:75%">ن</span>
+            <span class="cal-letter" style="top:40%;left:40%">م</span>
+            <span class="cal-letter" style="top:70%;left:55%">ل</span>
+            <span class="cal-letter" style="top:10%;left:35%">ک</span>
+            <span class="cal-letter" style="top:55%;left:5%">ر</span>
+            <span class="cal-letter" style="top:80%;left:90%">د</span>
+            <span class="cal-letter cal-word" style="top:35%;left:70%">شعر</span>
+            <span class="cal-letter cal-word" style="top:65%;left:30%">دل</span>
+        </div>
+    </div>
+    <nav id="navbar"></nav>
+    <!-- HERO -->
+    <section id="hero" class="section-hero">
+        <div class="hero-inner">
+            <p class="hero-tag">B2 à C1 · Pour la diaspora pakistanaise</p>
+            <h1 class="hero-title">
+                <span class="line">Votre ourdou a grandi</span> <span class="line">à la <em>table familiale.</em></span>
+            </h1>
+            <p class="hero-subtitle">Vous parlez ourdou en famille, avec chaleur et aisance. Mais il a cessé de grandir le jour où vous avez atteint l'âge adulte. Voici comment transformer l'ourdou reçu en héritage en une maîtrise complète, adulte et cultivée de vos racines, assez profonde pour être transmise.</p>
+            <a href="#pricing" class="hero-btn">Reconquérez votre ourdou</a>
+        </div>
+    </section>
+    <!-- PROBLEMS -->
+    <section id="problem" class="section">
+        <div class="section-content">
+            <div class="problem-grid">
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🍳</div>
+                    <h3>Votre ourdou est fluide mais figé</h3>
+                    <p>Vous savez parler de famille, de cuisine et de sentiments. Mais les idées, les opinions, le monde des adultes ? Là, les mots vous manquent.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🕰️</div>
+                    <h3>Vous parlez l'ourdou de vos parents, pas celui d'aujourd'hui</h3>
+                    <p>Votre ourdou s'est figé l'année où votre famille est partie. Le Pakistan moderne parle, plaisante et écrit d'une manière que vous ne reconnaissez qu'à moitié.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🎭</div>
+                    <h3>Vous entendez les mots mais l'âme vous échappe</h3>
+                    <p>Un ghazal, un qawwali, un vers que votre grand-père aimait. Vous en saisissez le sens mais pas la profondeur qui se cache dessous.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">👶</div>
+                    <h3>Vous avez peur d'être le dernier maillon</h3>
+                    <p>Vos enfants répondent en anglais. Vous sentez la langue s'étioler à chaque génération. Vous ne voulez pas qu'elle s'arrête avec vous.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SHIFT -->
+    <section id="shift" class="section section-shift">
+        <div class="shift-content" data-animate>
+            <p class="shift-urdu">واپسی</p>
+            <h2 class="shift-title">Et si cette langue devenait <em>vraiment la vôtre ?</em></h2>
+            <p class="shift-subtitle">Ne plus seulement hériter de quelques mots tendres : posséder la langue tout entière. Débattre, plaisanter, consoler et rêver en ourdou. Ressentir chaque nuance d'un ghazal que récitait votre grand-père. Offrir à vos enfants une langue vivante, pas un souvenir qui s'efface. C'est cet ourdou qui vous ramène vraiment chez vous.</p>
+        </div>
+    </section>
+    <!-- JOURNEY -->
+    <section id="journey" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Votre chemin du retour</span>
+            <h2 class="section-title">Ce que vous allez <em>reconquérir</em></h2>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">فکر</div>
+                <h3>Une voix d'adulte</h3>
+                <p>Dépassez les conversations de famille pour aborder les idées, les opinions, les émotions et l'abstraction. Tenez une vraie conversation sur n'importe quel sujet, pas seulement sur le quotidien.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">آج</div>
+                <h3>L'ourdou vivant d'aujourd'hui</h3>
+                <p>Renouez avec l'ourdou que le Pakistan parle vraiment aujourd'hui : ses médias, son humour, sa voix moderne, pas la version figée dans le temps.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">روح</div>
+                <h3>L'âme de vos racines</h3>
+                <p>Ressentez la poésie des qawwalis, le poids d'un ghazal, la philosophie des vers que citaient vos aînés. Renouez par la culture.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">نسل</div>
+                <h3>Une langue à transmettre</h3>
+                <p>Devenez un maillon de la chaîne, pas le dernier. Acquérez la maîtrise assurée qui vous permettra d'élever des enfants qui feront vraiment vivre la langue.</p>
+            </div>
+        </div>
+    </section>
+    <!-- CURRICULUM -->
+    <section id="inside" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La spécialisation</span>
+            <h2 class="section-title">Un parcours avancé : B2 à <em>C1</em></h2>
+        </div>
+        <div class="prereq-banner">
+            Il s'agit d'une spécialisation réellement avancée. Elle suppose que vous parlez et lisez déjà l'ourdou (niveau B1 ou plus). Vous n'y réapprendrez pas l'alphabet. Si vous ne savez pas encore lire l'écriture ourdoue, commencez par notre <strong>cours de fondations (A1 à B1)</strong> ou choisissez l'offre groupée ci-dessous, qui l'inclut.
+        </div>
+        <div class="modules-grid">
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 1</div>
+                <h3>Au-delà de la table familiale</h3>
+                <ul>
+                    <li>Le vocabulaire que votre famille ne vous a jamais appris</li>
+                    <li>Parler d'idées, d'opinions et d'abstraction</li>
+                    <li>Exprimer des émotions complexes avec précision</li>
+                    <li>Du registre intime à toute l'étendue de la langue adulte</li>
+                    <li>Combler les lacunes de l'ourdou reçu en héritage</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 2</div>
+                <h3>La langue vivante</h3>
+                <ul>
+                    <li>L'ourdou que le Pakistan parle aujourd'hui, pas celui d'il y a plusieurs décennies</li>
+                    <li>Médias modernes, actualités et ourdou en ligne</li>
+                    <li>Argot, humour et références d'aujourd'hui</li>
+                    <li>Lire de la vraie prose, des tribunes et de la satire</li>
+                    <li>Combler la distance avec le pays d'origine</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 3</div>
+                <h3>L'âme de la langue</h3>
+                <ul>
+                    <li>Ressentir un ghazal au lieu de seulement le traduire</li>
+                    <li>Ghalib et Faiz comme un retour à vos racines</li>
+                    <li>Le qawwali et le sens caché dans la musique</li>
+                    <li>La poésie et les expressions que portaient vos aînés</li>
+                    <li>Renouer avec la culture par la langue</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 4</div>
+                <h3>Transmettre</h3>
+                <ul>
+                    <li>Élever des enfants qui parlent vraiment la langue</li>
+                    <li>Bâtir un foyer bilingue et vivant</li>
+                    <li>L'assurance d'être un maillon de la chaîne, pas le dernier</li>
+                    <li>La maîtrise : être à la hauteur face à n'importe quel locuteur natif</li>
+                    <li>Faire vivre votre héritage pour de bon</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- BEFORE / AFTER -->
+    <section id="transformation" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La transformation</span>
+            <h2 class="section-title">Six mois à partir de <em>maintenant</em></h2>
+        </div>
+        <div class="before-after">
+            <div class="ba-column ba-before" data-animate>
+                <h3 class="ba-label">Vous aujourd'hui</h3>
+                <ul>
+                    <li>De l'aisance pour parler famille, plus de mots pour les idées</li>
+                    <li>Parler un ourdou figé depuis une génération</li>
+                    <li>Saisir les mots d'un ghazal mais pas son âme</li>
+                    <li>Passer à l'anglais dès que la conversation devient profonde</li>
+                    <li>Voir vos enfants s'éloigner de la langue</li>
+                    <li>Rester au stade d'un « ça suffit bien » chaleureux mais limité</li>
+                </ul>
+            </div>
+            <div class="ba-divider" data-animate>
+                <div class="ba-arrow">→</div>
+            </div>
+            <div class="ba-column ba-after" data-animate>
+                <h3 class="ba-label">Vous dans 6 mois</h3>
+                <ul>
+                    <li>Parler d'idées et d'émotions avec aisance</li>
+                    <li>Parler l'ourdou vivant du Pakistan d'aujourd'hui</li>
+                    <li>Ressentir chaque nuance de Faiz et de Ghalib</li>
+                    <li>Rester en ourdou même quand la conversation devient profonde</li>
+                    <li>Élever des enfants qui vous répondent en ourdou</li>
+                    <li>Vous approprier votre héritage en toute confiance</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ -->
+    <section id="faq" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Questions</span>
+            <h2 class="section-title">Avant de vous <em>décider</em></h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">À qui s'adresse vraiment cette spécialisation ?</h3>
+                <p class="faq-a">Pour les Pakistanais de la diaspora qui parlent déjà ourdou (couramment ou presque) mais sentent que leur ourdou n'a jamais dépassé le cadre familial. Si vous pouvez tenir une conversation mais peinez dès qu'il s'agit d'idées, de culture et de profondeur, ce cours est fait pour vous. Il transforme l'ourdou reçu en héritage en une maîtrise complète et adulte de la langue.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Je ne sais pas encore lire ni écrire l'écriture ourdoue. Puis-je commencer ici ?</h3>
+                <p class="faq-a">Pas avec ce cours seul. C'est une spécialisation avancée qui suppose que vous savez déjà lire l'ourdou. Si vous ne savez pas encore lire l'écriture ourdoue, commencez par notre cours de fondations (A1 à B1), qui enseigne la lecture et l'écriture à partir de zéro. Le plus simple est l'offre groupée ci-dessous : elle comprend les fondations complètes puis cette spécialisation et vous mène de l'alphabet jusqu'à la maîtrise.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Mon ourdou est fluide mais limité aux choses du quotidien. Est-ce un problème ?</h3>
+                <p class="faq-a">C'est exactement le point de départ pour lequel ce cours a été conçu. La plupart des membres de la diaspora parlent un ourdou chaleureux mais limité : la famille, la cuisine, les sentiments. Cette spécialisation comble les lacunes que votre famille n'a jamais couvertes (idées, opinions, culture) et vous élève jusqu'à une maîtrise adulte complète.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">En quoi est-ce différent de votre cours de poésie ?</h3>
+                <p class="faq-a">La spécialisation Poésie étudie la littérature ourdoue pour elle-même : la forme, la technique, les grands poètes en tant qu'art. Ce cours Diaspora aborde lui aussi la poésie mais comme un chemin du retour : comprendre les vers que portaient vos aînés, renouer avec vos racines. L'angle est celui de l'identité, pas de l'étude littéraire.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Combien de temps faut-il ?</h3>
+                <p class="faq-a">À raison de 3 à 4 heures par semaine, comptez environ 6 mois pour atteindre une maîtrise assurée et cultivée. Comme vous parlez déjà, les progrès sont plus rapides que vous ne le pensez. Chaque leçon s'appuie sur l'ourdou que vous portez déjà en vous.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">L'accès est-il vraiment à vie ?</h3>
+                <p class="faq-a">Oui. Un seul paiement, un accès à vie, toutes les futures mises à jour comprises. Pas d'abonnement.</p>
+            </div>
+        </div>
+    </section>
+    <!-- PRICING : 2 options -->
+    <section id="pricing" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Choisissez votre voie</span>
+            <h2 class="section-title">Revenez <em>chez vous</em></h2>
+        </div>
+        <div class="pricing-duo">
+            <div class="price-card" data-animate>
+                <h3>Spécialisation Diaspora</h3>
+                <p class="lvl">B2 à C1 · cours avancé</p>
+                <div class="amount"><span class="strike" data-price-strike="diaspora"></span><span data-price="diaspora"></span></div>
+                <div class="save" data-launch-label="diaspora"></div>
+                <div class="save">Pour ceux qui parlent et lisent déjà l'ourdou</div>
+                <ul>
+                    <li>Une maîtrise adulte et cultivée de l'ourdou</li>
+                    <li>La langue vivante du Pakistan d'aujourd'hui</li>
+                    <li>L'âme de la poésie et de la culture</li>
+                    <li>L'assurance nécessaire pour transmettre</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn outline" id="btn-spec" href="#">Obtenir la spécialisation</a>
+            </div>
+            <div class="price-card featured" data-animate>
+                <span class="price-ribbon">Meilleure offre · économisez <span data-price-save="foundation_bundle"></span></span>
+                <h3>Fondations + Diaspora</h3>
+                <p class="lvl">A1 à B1 + B2 à C1 · le chemin complet</p>
+                <div class="amount"><span class="strike" data-price-strike="foundation_bundle"></span><span data-price="foundation_bundle"></span></div>
+                <div class="save">De l'alphabet à la maîtrise</div>
+                <ul>
+                    <li>Les fondations complètes A1 à B1 : lire et écrire à partir de zéro</li>
+                    <li>La spécialisation Diaspora B2 à C1 complète</li>
+                    <li>Le chemin complet : l'écriture puis la maîtrise</li>
+                    <li>Idéal si vous ne savez pas encore lire l'écriture ourdoue</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+               <a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a>
+            </div>
+        </div>
+    </section>
+    <!-- CTA FINAL -->
+    <section class="section section-final">
+        <div class="final-cta" data-animate>
+            <p class="final-urdu">اپنی زبان سے دوبارہ جڑیں</p>
+            <h2>Vos racines vous attendent.</h2>
+            <p>Chaque année d'attente, la langue s'étiole un peu plus. Dans votre propre voix, dans celle de vos enfants. Le chemin du retour est ouvert. Il commence par une décision.</p>
+            <a class="hero-btn" href="#pricing">Reconquérez votre ourdou</a>
+        </div>
+    </section>
+    <!-- FOOTER (content replaced by footer.js) -->
+    <footer id="footer"></footer>
+    <!-- SCRIPTS -->
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'The Journey', href: '#journey' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+  (function(){
+    var p = (SITE_CONFIG && SITE_CONFIG.products) || {};
+    var spec = document.getElementById('btn-spec');
+    var bundle = document.getElementById('btn-bundle');
+    if (spec && p.diaspora) spec.href = p.diaspora;
+    if (bundle && p.diaspora_bundle) bundle.href = p.diaspora_bundle;
+  })();
+</script>
+    <script src="/diaspora/diaspora-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

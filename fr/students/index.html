@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · Pour les étudiants (B2 à C1)</title>
+    <meta name="description" content="Vous avez déjà les bases ? Atteignez un niveau avancé en ourdou universitaire pour lire les sources primaires, mener des enquêtes de terrain et aborder la littérature. Une spécialisation B2 à C1.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/students/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ourdou universitaire avancé, ourdou B2 C1 recherche, ourdou études sud-asiatiques, sources primaires en ourdou, lire Manto en ourdou, enquête de terrain en ourdou, thèse ourdou">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour les étudiants (B2 à C1)">
+    <meta property="og:description" content="Atteignez un niveau avancé en ourdou universitaire pour lire les sources primaires, mener des enquêtes de terrain et aborder la littérature.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/students/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/students/og-students.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : l&#x27;ourdou pour les étudiants (B2 à C1)">
+    <meta name="twitter:description" content="Accédez aux sources primaires des études sud-asiatiques à un niveau avancé.">
+    <meta name="twitter:image" content="https://learn-urdu.online/students/og-students.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour les étudiants et les chercheurs (B2 à C1)",
+  "description": "Une spécialisation avancée B2 à C1 pour lire les sources primaires, mener des enquêtes de terrain et aborder la littérature dans le cadre des études sud-asiatiques.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/students/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Avancé (B2 à C1)",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "University students and academic researchers"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/students/students-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+
+    <style>
+      .prereq-banner {
+        max-width: 760px;
+        margin: 0 auto 40px;
+        background: rgba(212,168,83,0.08);
+        border: 1px solid rgba(212,168,83,0.4);
+        border-radius: 12px;
+        padding: 18px 22px;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .prereq-banner strong { color: #d4a853; }
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/students/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/students/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/students/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+
+    <div class="bg-layer">
+        <div class="bg-photo bg-photo-1" id="bg-photo-1"><img src="/students/library.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-2" id="bg-photo-2"><img src="/students/campus.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-3" id="bg-photo-3"><img src="/students/manuscripts.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-pattern" id="bg-pattern"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:10%;left:8%">تعلیم</span>
+            <span class="cal-letter" style="top:28%;left:78%">تاریخ</span>
+            <span class="cal-letter" style="top:45%;left:15%">ادب</span>
+            <span class="cal-letter" style="top:20%;left:52%">تحقیق</span>
+            <span class="cal-letter" style="top:60%;left:70%">سیاست</span>
+            <span class="cal-letter" style="top:38%;left:88%">فلسفہ</span>
+            <span class="cal-letter" style="top:72%;left:35%">زبان</span>
+            <span class="cal-letter" style="top:55%;left:5%">کتاب</span>
+            <span class="cal-letter" style="top:82%;left:82%">علم</span>
+        </div>
+    </div>
+
+    <nav id="navbar"></nav>
+
+    <section id="hero" class="section-hero"><div class="hero-inner"><p class="hero-tag">B2 à C1 · Pour les étudiants et les chercheurs</p><h1 class="hero-title"><span class="line">Les textes sont en ourdou.</span><span class="line">Lisez-les <em>pleinement.</em></span></h1><p class="hero-subtitle">Vous lisez déjà un peu l'ourdou. Atteignez maintenant le niveau universitaire où les sources primaires s'ouvrent à vous : citer Manto dans le texte, lire Jang pour votre thèse, mener des entretiens sans traducteur.</p><a href="#pricing" class="hero-btn">Atteignez un ourdou avancé</a></div></section>
+
+    <section id="gap" class="section"><div class="section-content"><div class="problem-grid"><div class="problem-card" data-animate><div class="problem-emoji">📚</div><h3>Vous lisez la littérature trop lentement</h3><p>Vous savez déchiffrer un ourdou simple mais lire Manto ou Faiz dans le texte, au niveau qu'exige votre recherche, reste hors de portée.</p></div><div class="problem-card" data-animate><div class="problem-emoji">📰</div><h3>La presse vous résiste encore</h3><p>Vous vous en sortez avec les gros titres mais les éditoriaux complets de Jang, Express ou Geo, ces textes qui façonnent l'opinion, vont trop vite pour vous.</p></div><div class="problem-card" data-animate><div class="problem-emoji">🎓</div><h3>Votre recherche se heurte à un mur</h3><p>Archives, discours, pamphlets, documents judiciaires. Plus vous creusez, plus l'ourdou dont vous avez besoin est avancé.</p></div><div class="problem-card" data-animate><div class="problem-emoji">🌍</div><h3>Le terrain exige encore un traducteur</h3><p>Vous savez poser des questions simples mais approfondir, saisir les nuances et mener de vrais entretiens demandent de l'aisance.</p></div></div></div></section>
+
+    <section id="shift" class="section section-shift"><div class="shift-content" data-animate><p class="shift-urdu">تعلیم</p><h2 class="shift-title">Et si vous pouviez lire <em>pleinement les originaux ?</em></h2><p class="shift-subtitle">Citez Manto en ourdou. Lisez les éditoriaux de Jang pour votre thèse. Comprenez le Shikwa d'Iqbal tel qu'il a été conçu pour être entendu. Menez vos entretiens sans traducteur. Votre recherche se transforme quand vous accédez à la langue d'origine à un niveau avancé.</p></div></section>
+
+    <section id="journey" class="section"><div class="section-header" data-animate><span class="section-tag">Votre boîte à outils avancée</span><h2 class="section-title">Ce que vous allez <em>maîtriser</em></h2></div><div class="journey-grid"><div class="journey-card" data-animate><div class="journey-icon">📖</div><h3>Lire les textes avec aisance</h3><p>Passez du déchiffrage à la lecture fluide des journaux, des textes universitaires et des œuvres littéraires en nastaliq.</p></div><div class="journey-card" data-animate><div class="journey-icon">🗣️</div><h3>Mener de vrais entretiens</h3><p>Questionnez, suivez et creusez en profondeur. Les compétences de conversation avancées dont vous avez besoin pour le terrain et l'histoire orale.</p></div><div class="journey-card" data-animate><div class="journey-icon">📝</div><h3>Analyser les sources primaires</h3><p>Discours politiques, éditoriaux, documents historiques, archives judiciaires. Lisez-les et interprétez-les directement, avec nuance.</p></div><div class="journey-card" data-animate><div class="journey-icon">🎭</div><h3>Aborder la littérature</h3><p>Nouvelles, poésie, romans, essais, dans le texte. L'une des traditions littéraires les plus riches du monde, entièrement ouverte.</p></div></div></section>
+
+    <section id="fields" class="section"><div class="section-header" data-animate><span class="section-tag">Applications universitaires</span><h2 class="section-title">Les disciplines où l'ourdou est <em>indispensable</em></h2></div><div class="fields-grid"><div class="field-card" data-animate><h3>Histoire</h3><p>La période moghole, la révolte de 1857, la Partition, l'histoire politique du Pakistan. Les sources primaires sont très majoritairement en ourdou.</p></div><div class="field-card" data-animate><h3>Science politique</h3><p>Vie électorale pakistanaise, discours médiatique, manifestes des partis, débats parlementaires. Comprendre le fonctionnement de la démocratie pakistanaise exige l'ourdou.</p></div><div class="field-card" data-animate><h3>Littérature</h3><p>Saadat Hasan Manto, Ismat Chughtai, Faiz Ahmed Faiz, Qurratulain Hyder. L'une des grandes traditions littéraires du monde.</p></div><div class="field-card" data-animate><h3>Linguistique</h3><p>Sociolinguistique de l'ourdou et du hindi, nastaliq face au devanagari, alternance de langues dans les communautés de la diaspora, politique linguistique dans les États postcoloniaux.</p></div><div class="field-card" data-animate><h3>Sciences des religions</h3><p>Le plus vaste corpus d'érudition islamique en dehors de l'arabe est en ourdou. Traditions deobandie et barelvie, pensée islamique moderne.</p></div><div class="field-card" data-animate><h3>Sociologie et anthropologie</h3><p>Genre, caste, urbanisation, migration, identité de la diaspora. Une enquête de terrain au Pakistan ou auprès de communautés de langue ourdoue exige de connaître la langue.</p></div></div></section>
+
+    <section id="inside" class="section"><div class="section-header" data-animate><span class="section-tag">La spécialisation</span><h2 class="section-title">Un parcours avancé : B2 à <em>C1</em></h2></div><div class="prereq-banner">Il s'agit d'une spécialisation avancée. Elle suppose que vous avez déjà les bases (A1 à B1), acquises par l'étude, dans la vie ou grâce à notre <strong>cours de fondations</strong>. Vous découvrez l'ourdou ? Choisissez l'offre groupée ci-dessous : les fondations y sont incluses.</div><div class="modules-grid"><div class="module-card" data-animate><div class="module-level">Module 1</div><h3>Lecture universitaire fluide</h3><ul><li>Lire en entier des articles de presse et des éditoriaux</li><li>Vocabulaire universitaire et soutenu</li><li>Lire au rythme de la recherche</li><li>Registres anciens et stylisés</li><li>Lire sans translittération</li></ul></div><div class="module-card" data-animate><div class="module-level">Module 2</div><h3>Sources primaires et archives</h3><ul><li>Discours politiques et manifestes</li><li>Documents historiques et pamphlets</li><li>S'orienter dans les archives en ourdou</li><li>Archives judiciaires et textes officiels</li><li>Citation et translittération</li></ul></div><div class="module-card" data-animate><div class="module-level">Module 3</div><h3>La littérature dans le texte</h3><ul><li>Lire Manto, Chughtai, Hyder</li><li>Poésie : Faiz, Iqbal, Ghalib</li><li>Analyse littéraire en ourdou</li><li>Expressions, registre et ton</li><li>Porter un regard critique sur les textes</li></ul></div><div class="module-card" data-animate><div class="module-level">Module 4</div><h3>Terrain et entretiens</h3><ul><li>Techniques d'entretien avancées</li><li>Approfondir, suivre et faire préciser</li><li>Méthodologie de l'histoire orale</li><li>Analyse des médias et du discours</li><li>Parler de votre recherche en ourdou</li></ul></div></div></section>
+
+    <section id="phrases" class="section"><div class="section-header" data-animate><span class="section-tag">L'ourdou universitaire</span><h2 class="section-title">Des phrases pour le <em>terrain</em></h2></div><div class="phrases-grid"><div class="phrase-card" data-animate><p class="phrase-urdu">کیا میں آپ سے چند سوالات پوچھ سکتا ہوں؟</p><p class="phrase-en">Puis-je vous poser quelques questions ?</p></div><div class="phrase-card" data-animate><p class="phrase-urdu">اس دور کی تاریخ کے بارے میں بتائیں</p><p class="phrase-en">Parlez-moi de l'histoire de cette période</p></div><div class="phrase-card" data-animate><p class="phrase-urdu">اس کا اردو میں کیا مطلب ہے؟</p><p class="phrase-en">Qu'est-ce que cela signifie en ourdou ?</p></div><div class="phrase-card" data-animate><p class="phrase-urdu">یہ کتاب کہاں سے مل سکتی ہے؟</p><p class="phrase-en">Où puis-je trouver ce livre ?</p></div><div class="phrase-card" data-animate><p class="phrase-urdu">آپ کی رائے کیا ہے؟</p><p class="phrase-en">Quel est votre avis ?</p></div><div class="phrase-card" data-animate><p class="phrase-urdu">میں اس موضوع پر تحقیق کر رہا ہوں</p><p class="phrase-en">Je fais des recherches sur ce sujet</p></div></div></section>
+
+    <section id="numbers" class="section"><div class="stats-row"><div class="stat-item" data-animate><span class="stat-number">230M+</span><span class="stat-label">Locuteurs de l'ourdou dans le monde</span></div><div class="stat-item" data-animate><span class="stat-number">200+</span><span class="stat-label">Ans de tradition littéraire</span></div><div class="stat-item" data-animate><span class="stat-number">11e</span><span class="stat-label">Langue la plus parlée au monde</span></div></div></section>
+
+    <section id="beyond" class="section"><div class="section-header" data-animate><span class="section-tag">Pourquoi les originaux comptent</span><h2 class="section-title">Au-delà de la <em>traduction</em></h2></div><div class="beyond-grid"><div class="beyond-item" data-animate><h3>Les traductions aplatissent la complexité</h3><p>L'ourdou de Manto est tranchant, familier, volontairement provocateur. Les traductions anglaises en arrondissent les angles. Vous étudiez la photocopie d'un tableau.</p></div><div class="beyond-item" data-animate><h3>La langue politique est porteuse d'idéologie</h3><p>Quand un responsable politique pakistanais dit « awam », « qaum » ou « mulk », chaque mot a un poids politique différent. Les traductions aplatissent les trois.</p></div><div class="beyond-item" data-animate><h3>Les archives ne se traduisent pas toutes seules</h3><p>Archives judiciaires de l'Inde britannique. Pamphlets du Mouvement pour le Pakistan. Plus vous creusez, plus vous avez besoin d'ourdou.</p></div><div class="beyond-item" data-animate><h3>Vos citations gagnent en autorité</h3><p>Citer l'original en ourdou dans votre article témoigne d'un véritable travail sur la matière. Cela montre à votre discipline que vous avez fait le vrai travail.</p></div></div></section>
+
+    <section id="transformation" class="section"><div class="section-header" data-animate><span class="section-tag">La transformation</span><h2 class="section-title">Avant et <em>après</em></h2></div><div class="before-after"><div class="ba-column ba-before" data-animate><h3 class="ba-label">Vous aujourd'hui</h3><ul><li>Déchiffrer un ourdou simple mais lire lentement la littérature</li><li>Se débrouiller avec les gros titres, pas avec les éditoriaux complets</li><li>Mener ses enquêtes de terrain par l'intermédiaire de traducteurs</li><li>Renoncer aux archives en ourdou, plus difficiles</li><li>S'en remettre aux médias anglophones pour le Pakistan</li><li>Votre recherche se heurte à un plafond linguistique</li></ul></div><div class="ba-divider" data-animate><div class="ba-arrow">→</div></div><div class="ba-column ba-after" data-animate><h3 class="ba-label">Vous dans 6 mois</h3><ul><li>Lire la littérature avec aisance dans le nastaliq d'origine</li><li>Citer directement les journaux et les discours en ourdou</li><li>Interroger les personnes dans leur propre langue</li><li>S'orienter dans les archives et les documents historiques</li><li>Accéder à Jang, à Express et aux réseaux sociaux en ourdou</li><li>Votre recherche a une profondeur que les autres ne peuvent égaler</li></ul></div></div></section>
+
+    <section id="faq" class="section"><div class="section-header" data-animate><span class="section-tag">Questions</span><h2 class="section-title">Avant de vous <em>inscrire</em></h2></div><div class="faq-list"><div class="faq-item" data-animate><h3 class="faq-q">Je lis déjà un ourdou de base. Ce cours est-il pour moi ?</h3><p class="faq-a">Tout à fait. Cette spécialisation avancée vous fait passer du simple déchiffrage à la lecture universitaire fluide, à l'analyse des sources primaires et à de vrais entretiens de terrain.</p></div><div class="faq-item" data-animate><h3 class="faq-q">Dois-je d'abord suivre le cours de fondations ?</h3><p class="faq-a">Il s'agit d'une spécialisation avancée B2 à C1 : elle suppose donc les bases A1 à B1. Si vous avez étudié un peu l'écriture ourdoue ou hindie, vous les avez peut-être déjà. Sinon, choisissez l'offre groupée ci-dessous, qui comprend les fondations complètes A1 à B1.</p></div><div class="faq-item" data-animate><h3 class="faq-q">Je connais déjà le hindi. Ai-je besoin de ce cours ?</h3><p class="faq-a">À l'oral, l'ourdou et le hindi se comprennent largement mais leurs écritures sont totalement différentes. Si vous ne lisez pas le nastaliq avec aisance, les textes en ourdou vous restent inaccessibles au niveau qu'exige la recherche.</p></div><div class="faq-item" data-animate><h3 class="faq-q">Puis-je m'en servir pour des demandes de bourse ?</h3><p class="faq-a">De nombreuses bourses consacrées à la recherche sur l'Asie du Sud valorisent les compétences linguistiques. Justifier d'un niveau avancé en ourdou renforce votre dossier.</p></div><div class="faq-item" data-animate><h3 class="faq-q">Quelle est la différence entre les deux formules ?</h3><p class="faq-a">La spécialisation seule (<span data-price="students"></span>) correspond au cours avancé B2 à C1. L'offre groupée (<span data-price="foundation_bundle"></span>) y ajoute les fondations complètes A1 à B1, idéale si vous êtes plus proche du début.</p></div><div class="faq-item" data-animate><h3 class="faq-q">L'accès est-il vraiment à vie ?</h3><p class="faq-a">Oui. Un seul paiement, un accès à vie, toutes les futures mises à jour comprises. Pas d'abonnement.</p></div></div></section>
+
+    <section id="pricing" class="section"><div class="section-header" data-animate><span class="section-tag">Choisissez votre voie</span><h2 class="section-title">Investissez dans votre <em>recherche</em></h2></div><div class="pricing-duo"><div class="price-card" data-animate><h3>Spécialisation Étudiants</h3><p class="lvl">B2 à C1 · cours avancé</p><div class="amount"><span class="strike" data-price-strike="students"></span><span data-price="students"></span></div><div class="save" data-launch-label="students"></div><div class="save">Pour ceux qui ont déjà les bases</div><ul><li>Lire les textes et la presse avec aisance</li><li>Analyser les sources primaires et les archives</li><li>Lire la littérature dans le texte</li><li>Mener de vrais entretiens de terrain</li><li>Accès à vie et mises à jour</li></ul><a class="price-btn outline" id="btn-spec" href="#">Obtenir la spécialisation</a></div><div class="price-card featured" data-animate><span class="price-ribbon">Meilleure offre · économisez <span data-price-save="foundation_bundle"></span></span><h3>Fondations + Étudiants</h3><p class="lvl">A1 à B1 + B2 à C1 · le chemin complet</p><div class="amount"><span class="strike" data-price-strike="foundation_bundle"></span><span data-price="foundation_bundle"></span></div><div class="save">Tout, des bases au niveau avancé</div><ul><li>Cours de fondations complet A1 à B1</li><li>La spécialisation Étudiants B2 à C1 complète</li><li>Le nastaliq, du zéro absolu à l'aisance</li><li>Modules archives, littérature et terrain</li><li>Accès à vie et mises à jour</li></ul><a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a></div></div></section>
+
+    <section class="section section-final"><div class="final-cta" data-animate><p class="final-urdu">علم کا سفر شروع کریں</p><h2>Les sources vous attendent.</h2><p>Chaque semaine passée à lire des traductions est une semaine que vous auriez pu consacrer aux originaux. Les textes, les archives, les voix. Tout est en ourdou. Lisez-les pleinement.</p><a class="hero-btn" href="#pricing">Atteignez un ourdou avancé</a></div></section>
+
+    <footer id="footer"></footer>
+
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'Fields', href: '#fields' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var spec = document.getElementById('btn-spec');
+        var bundle = document.getElementById('btn-bundle');
+        if (spec && p.students) spec.href = p.students;
+        if (bundle && p.students_bundle) bundle.href = p.students_bundle;
+      })();
+    </script>
+    <script src="/students/students-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

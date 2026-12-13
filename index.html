@@ -135,6 +135,13 @@
         font-weight: 500;
       }
     </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/">
+<script>window.I18N_LANG="en";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<script>(function(){try{var s=localStorage.getItem('ua_lang'),ok=["fr"],n=(s||navigator.language||'').slice(0,2).toLowerCase();if(ok.indexOf(n)>-1&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)){location.replace('/'+n+location.pathname+location.search+location.hash);}}catch(e){}})();</script>
+<!-- i18n:fin -->
 </head>
 <body>
     <!-- CANVAS THREE.JS -->
@@ -405,5 +412,8 @@
     <script src="script.js"></script>
     <script src="map.js"></script>
     <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
 </body>
 </html>

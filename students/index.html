@@ -123,6 +123,13 @@
       .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
       .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
     </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/students/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/students/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/students/">
+<script>window.I18N_LANG="en";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<script>(function(){try{var s=localStorage.getItem('ua_lang'),ok=["fr"],n=(s||navigator.language||'').slice(0,2).toLowerCase();if(ok.indexOf(n)>-1&&!/bot|crawl|spider|slurp|lighthouse/i.test(navigator.userAgent)){location.replace('/'+n+location.pathname+location.search+location.hash);}}catch(e){}})();</script>
+<!-- i18n:fin -->
 </head>
 <body>
 
@@ -189,5 +196,8 @@
     </script>
     <script src="students-script.js"></script>
     <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
 </body>
 </html>

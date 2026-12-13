@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urdu Academy · Apprendre l'ourdou en ligne</title>
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="shortcut icon" href="/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="Urdu Academy" />
+<link rel="manifest" href="/site.webmanifest" />
+    <meta name="description" content="Maîtrisez l&#x27;ourdou grâce à des leçons immersives. De l&#x27;écriture nastaliq à la conversation courante. Commencez dès aujourd&#x27;hui.">
+<!-- ============================================================
+     LANDING PRINCIPALE — index.html (racine)
+     ============================================================ -->
+    <!-- SEO -->
+    <link rel="canonical" href="https://learn-urdu.online/fr/">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Urdu Academy">
+    <meta name="keywords" content="apprendre l&#x27;ourdou, cours d&#x27;ourdou en ligne, ourdou pour débutants, écriture nastaliq, leçons d&#x27;ourdou, apprendre l&#x27;ourdou en ligne, cours de langue pakistanaise">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Urdu Academy : apprendre l&#x27;ourdou en ligne">
+    <meta property="og:description" content="Le cours d&#x27;ourdou le plus complet pour débutants. De l&#x27;alphabet à l&#x27;aisance. Écriture nastaliq, conversation, culture.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/">
+    <meta property="og:site_name" content="Urdu Academy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Urdu Academy : apprendre l&#x27;ourdou en ligne">
+    <meta name="twitter:description" content="Le cours d&#x27;ourdou le plus complet pour débutants. De l&#x27;alphabet à l&#x27;aisance.">
+    <meta name="twitter:image" content="https://learn-urdu.online/og-image.jpg">
+
+    <!-- JSON-LD -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Urdu Academy : apprendre l'ourdou en ligne",
+  "description": "Cours complet d'ourdou du niveau A1 au niveau B1. Écriture nastaliq, conversation, grammaire et contexte culturel.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Urdu Academy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Débutant à intermédiaire",
+  "offers": {
+    "@type": "Offer",
+    "price": "299",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock",
+    "url": "https://learn-urdu.online/fr/#pricing"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/map.css">
+    <link rel="stylesheet" href="/calligraphy-band.css">
+
+    <!-- ============================================================
+         STYLES SPÉCIALISATIONS + BUNDLES (ajout du nouveau modèle)
+         ============================================================ -->
+    <style>
+      .spec-intro-note {
+        max-width: 720px;
+        margin: 0 auto 50px;
+        text-align: center;
+        font-size: 1.05rem;
+        line-height: 1.7;
+        opacity: 0.85;
+      }
+      .spec-price-tag {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 5px 14px;
+        border: 1px solid currentColor;
+        border-radius: 999px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+      }
+      .spec-cta {
+        display: block;
+        margin-top: 12px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        opacity: 0.75;
+      }
+      .pricing-path-note {
+        max-width: 640px;
+        margin: 28px auto 0;
+        text-align: center;
+        font-size: 0.98rem;
+        line-height: 1.7;
+        opacity: 0.8;
+      }
+      .pricing-path-note a { font-weight: 600; text-decoration: underline; }
+
+      /* --- Badges de disponibilité (pilotés par config.js) --- */
+      .availability-badge {
+        display: inline-block;
+        font-size: 0.68rem;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin: 10px 0 6px;
+      }
+      .availability-badge.badge-live {
+        background: #C9A24B;
+        color: #0F1B3A;
+      }
+      .availability-badge.badge-soon {
+        background: transparent;
+        border: 1px solid rgba(201, 162, 75, 0.35);
+        color: rgba(201, 162, 75, 0.75);
+        font-weight: 500;
+      }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+    <!-- CANVAS THREE.JS -->
+    <canvas id="bg-canvas"></canvas>
+    <nav id="navbar"></nav>
+    <!-- HERO -->
+    <section id="hero">
+        <div class="hero-content">
+            <p class="hero-tag">Commencez votre voyage</p>
+            <h1 class="hero-title">
+                <span class="line">Apprendre</span> <span class="line accent">l'ourdou</span> <span class="line urdu-text">اردو سیکھیں</span>
+            </h1>
+            <p class="hero-subtitle">De la calligraphie nastaliq à la conversation courante. Maîtrisez l'une des plus belles langues du monde grâce à des leçons structurées et immersives.</p>
+            <a href="#pricing" class="hero-btn">Commencer</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Faites défiler pour découvrir</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- CALLIGRAPHY BAND -->
+    <section class="calligraphy-band">
+        <div class="calligraphy-track">
+            <span class="cal-word">عشق<small>amour</small></span>
+            <span class="cal-word">علم<small>savoir</small></span>
+            <span class="cal-word">ادب<small>littérature</small></span>
+            <span class="cal-word">شعر<small>poésie</small></span>
+            <span class="cal-word">زبان<small>langue</small></span>
+            <span class="cal-word">خط<small>écriture</small></span>
+            <span class="cal-word">ثقافت<small>culture</small></span>
+            <span class="cal-word">سفر<small>voyage</small></span>
+            <span class="cal-word">نور<small>lumière</small></span>
+            <span class="cal-word">روح<small>âme</small></span>
+            <span class="cal-word">عشق<small>amour</small></span>
+            <span class="cal-word">علم<small>savoir</small></span>
+            <span class="cal-word">ادب<small>littérature</small></span>
+            <span class="cal-word">شعر<small>poésie</small></span>
+            <span class="cal-word">زبان<small>langue</small></span>
+            <span class="cal-word">خط<small>écriture</small></span>
+            <span class="cal-word">ثقافت<small>culture</small></span>
+            <span class="cal-word">سفر<small>voyage</small></span>
+            <span class="cal-word">نور<small>lumière</small></span>
+            <span class="cal-word">روح<small>âme</small></span>
+        </div>
+    </section>
+
+    <!-- METHOD -->
+    <section id="method" class="section">
+        <div class="section-header">
+            <span class="section-tag">Notre approche</span>
+            <h2 class="section-title">Une méthode ancrée dans la <em>beauté</em></h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">خط</div>
+                <h3>Écriture nastaliq</h3>
+                <p>Apprenez à lire et à écrire la véritable écriture ourdoue dès le premier jour. Sans passer par la transcription latine.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">بات</div>
+                <h3>Conversation</h3>
+                <p>De vrais dialogues de la vie quotidienne au Pakistan et en Inde. Parlez naturellement, pas comme dans un manuel.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">سفر</div>
+                <h3>Immersion culturelle</h3>
+                <p>Poésie, musique, cuisine, histoire. Une langue vit dans sa culture : nous enseignons les deux.</p>
+            </div>
+            <div class="feature-card" data-animate>
+                <div class="feature-icon">ترقی</div>
+                <h3>Progression structurée</h3>
+                <p>Niveaux alignés sur le CECRL, de A1 à B1. Suivez votre progression grâce à des étapes claires.</p>
+            </div>
+        </div>
+    </section>
+    <!-- COURSES -->
+    <section id="courses" class="section section-dark">
+        <div class="section-header">
+            <span class="section-tag">Programme</span>
+            <h2 class="section-title">Votre chemin vers l'<em>aisance</em></h2>
+        </div>
+        <div class="levels-timeline">
+            <div class="level-item" data-animate>
+                <div class="level-badge">A1</div>
+                <div class="level-content">
+                    <h3>Les fondations</h3>
+                    <p>Alphabet ourdou, salutations, nombres, phrases simples.</p>
+                </div>
+            </div>
+            <div class="level-item" data-animate>
+                <div class="level-badge">A2</div>
+                <div class="level-content">
+                    <h3>Les briques essentielles</h3>
+                    <p>Vie quotidienne, achats, directions, passé, verbes composés.</p>
+                </div>
+            </div>
+            <div class="level-item" data-animate>
+                <div class="level-badge">B1</div>
+                <div class="level-content">
+                    <h3>À l'aise à l'oral</h3>
+                    <p>Donner son avis, raconter une histoire, registres soutenu et familier, poésie.</p>
+                </div>
+            </div>
+            <div class="level-item" data-animate>
+                <div class="level-badge">B2<br>C1</div>
+                <div class="level-content">
+                    <h3>Se spécialiser</h3>
+                    <p>Approfondissez ce qui vous passionne : vos racines, la poésie, les médias, les affaires, la foi et bien plus. <a href="#specializations" style="font-weight:600; text-decoration:underline;">Découvrir les spécialisations →</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- WHERE URDU TAKES YOU — Interactive Map -->
+    <section id="urdu-map" class="section map-section">
+        <div class="map-container">
+            <div class="section-header">
+                <span class="section-tag">230 millions de locuteurs</span>
+                <h2 class="section-title">Là où l'ourdou <em>vous emmène</em></h2>
+            </div>
+            <div class="map-svg-wrap">
+                <div id="pakistan-map"></div>
+                <div class="map-info" id="map-info">
+                    <button class="map-info-close">&times;</button>
+                    <div class="map-info-urdu"></div>
+                    <div class="map-info-name"></div>
+                    <p class="map-info-hook"></p>
+                    <p class="map-info-phrase"></p>
+                    <p class="map-info-stat"></p>
+                    <a class="map-info-link" href="#"></a>
+                </div>
+            </div>
+            <div class="map-legend">
+                <div class="map-legend-item">
+                    <div class="map-legend-dot pakistan"></div>
+                    <span>Pakistan</span>
+                </div>
+                <div class="map-legend-item">
+                    <div class="map-legend-dot diaspora"></div>
+                    <span>Diaspora dans le monde</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- PRICING : tronc commun = point d'entrée -->
+    <section id="pricing" class="section">
+        <div class="section-header">
+            <span class="section-tag">Commencez ici</span>
+            <h2 class="section-title">Commencez par les <em>fondations</em></h2>
+        </div>
+        <div class="pricing-single">
+            <div class="pricing-card-main" data-animate>
+                <div class="pricing-badge">Accès à vie</div>
+                <h3 class="pricing-name">Ourdou complet · A1 à B1</h3>
+                <p class="pricing-desc">Tout ce qu'il faut pour partir de zéro et parler avec assurance. Un seul paiement. Pas d'abonnement. À vous pour toujours. C'est le socle sur lequel repose chaque spécialisation.</p>
+                <div class="pricing-amount"><span data-price="foundation"></span><span> en une fois</span></div>
+                <ul class="pricing-features">
+                    <li>Programme complet de A1 à B1</li>
+                    <li>L'écriture nastaliq à partir de zéro</li>
+                    <li>Exercices d'écriture et guides de prononciation</li>
+                    <li>Supports d'étude téléchargeables</li>
+                    <li>La base de toutes les spécialisations B2 à C1</li>
+                    <li>Toutes les futures mises à jour incluses</li>
+                </ul>
+                <a class="pricing-btn" href="https://class.learn-urdu.online/courses/urdu-a1-to-b1-complete-course/?lang=fr" target="_blank" rel="noopener noreferrer">
+    Commencer : <span data-price="foundation"></span>
+</a>
+            </div>
+        </div>
+        <p class="pricing-path-note">
+            Vous maîtrisez déjà les bases ? Allez plus loin avec une <a href="#specializations">spécialisation B2 à C1</a> ou ajoutez le <a href="/fr/punjabi/">pendjabi</a>. Chaque cours peut être acheté seul ou associé aux fondations A1 à B1.
+        </p>
+    </section>
+    <!-- SPECIALIZATIONS B2-C1 (ex-audiences, désormais produits avancés) -->
+    <section id="specializations" class="section">
+        <div class="section-header">
+            <span class="section-tag">Aller plus loin : B2 à C1</span>
+            <h2 class="section-title">Choisissez votre <em>spécialisation</em></h2>
+        </div>
+        <p class="spec-intro-note">
+            Une fois les fondations acquises, spécialisez-vous dans ce qui vous passionne. Chaque spécialisation est un cours avancé B2 à C1 à <span data-price-inline="diaspora"></span> pendant le lancement. Vous pouvez aussi l'associer aux fondations A1 à B1 pour <span data-price="foundation_bundle"></span> et économiser £99.
+        </p>
+        <div class="audience-grid">
+            <a href="/fr/diaspora/" class="audience-card audience-diaspora" data-animate>
+                <span class="audience-urdu">واپسی</span>
+                <span class="availability-badge" data-availability="diaspora"></span>
+                <h3>Pour la diaspora</h3>
+                <p>Lisez et écrivez la langue maternelle que vous parlez déjà. Renouez avec votre héritage par l'écrit.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="diaspora"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/couples/" class="audience-card audience-couples" data-animate>
+                <span class="audience-urdu">رشتہ</span>
+                <span class="availability-badge" data-availability="couples"></span>
+                <h3>Pour les couples</h3>
+                <p>Dépassez les bases pour entrer dans la langue chaleureuse et intime de la famille de votre partenaire.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="couples"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/travelers/" class="audience-card audience-travelers" data-animate>
+                <span class="audience-urdu">سفر</span>
+                <span class="availability-badge" data-availability="travelers"></span>
+                <h3>Pour les voyageurs</h3>
+                <p>Un ourdou avancé et concret pour voyager au Pakistan et en Inde avec une vraie assurance.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="travelers"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/muslims/" class="audience-card audience-muslims" data-animate>
+                <span class="audience-urdu">علم</span>
+                <span class="availability-badge" data-availability="muslims"></span>
+                <h3>Pour les musulmans</h3>
+                <p>Accédez à la littérature islamique, aux sermons et aux textes de dévotion dans leur ourdou d'origine.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="muslims"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/professionals/" class="audience-card audience-professionals" data-animate>
+                <span class="audience-urdu">کاروبار</span>
+                <span class="availability-badge" data-availability="professionals"></span>
+                <h3>Pour les professionnels</h3>
+                <p>Le registre soutenu, le vocabulaire des affaires et les codes de la vie professionnelle en Asie du Sud.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="professionals"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/students/" class="audience-card audience-students" data-animate>
+                <span class="audience-urdu">تعلیم</span>
+                <span class="availability-badge" data-availability="students"></span>
+                <h3>Pour les étudiants</h3>
+                <p>L'ourdou universitaire pour étudier en profondeur l'histoire, la politique et la littérature de l'Asie du Sud.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="students"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/media/" class="audience-card audience-media" data-animate>
+                <span class="audience-urdu">ڈرامہ</span>
+                <span class="availability-badge" data-availability="media"></span>
+                <h3>Pour les fans de séries et de films</h3>
+                <p>Comprenez les séries, les films et les chansons du Pakistan sans sous-titres, à vitesse réelle.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="media"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+            <a href="/fr/poetry/" class="audience-card audience-poetry" data-animate>
+                <span class="audience-urdu">شعر</span>
+                <span class="availability-badge" data-availability="poetry"></span>
+                <h3>Pour les amoureux de poésie</h3>
+                <p>Lisez Iqbal, Ghalib et Faiz dans leur beauté originelle et entrez dans la tradition du ghazal.</p>
+                <span class="spec-price-tag">B2 à C1 · <span data-price-inline="poetry"></span></span>
+                <span class="spec-cta">Voir le cours et l'offre groupée →</span>
+            </a>
+        </div>
+    </section>
+    <!-- PUNJABI UPSELL -->
+    <section class="section" style="padding-top: 0;">
+        <div class="punjabi-teaser" data-animate>
+            <span class="section-tag">Aller plus loin</span>
+            <h2 class="section-title">Vous parlez déjà ourdou ? Découvrez le <em>pendjabi</em></h2>
+            <p>La langue que les familles parlent vraiment à la maison. Conçu pour ceux qui parlent ourdou. 70 % de vocabulaire commun. De quoi tenir une conversation en 6 à 8 semaines. Disponible seul ou associé aux fondations A1 à B1.</p>
+            <a href="/fr/punjabi/">Découvrir le pendjabi : <span data-price="punjabi"></span> →</a>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer id="footer">
+    </footer>
+    <!-- SCRIPTS -->
+    <script src="/config.js"></script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script src="/script.js"></script>
+    <script src="/map.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

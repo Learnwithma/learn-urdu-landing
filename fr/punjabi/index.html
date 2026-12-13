@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · Le pendjabi après l'ourdou</title>
+    <meta name="description" content="Vous avez appris l&#x27;ourdou. Découvrez maintenant le pendjabi. La langue de la famille, des champs, de la musique. Conçu pour ceux qui parlent ourdou.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/punjabi/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="apprendre le pendjabi après l&#x27;ourdou, pendjabi pour ceux qui parlent ourdou, cours de pendjabi en ligne, écriture shahmukhi, pendjabi pakistanais, cours de langue pendjabie">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : le pendjabi après l&#x27;ourdou">
+    <meta property="og:description" content="Vous avez appris l&#x27;ourdou. Découvrez maintenant le pendjabi. La langue de la famille, des champs, de la musique.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/punjabi/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : le pendjabi après l&#x27;ourdou">
+    <meta name="twitter:description" content="Vous avez appris l&#x27;ourdou. Découvrez maintenant le pendjabi.">
+    <meta name="twitter:image" content="https://learn-urdu.online/og-image.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "Le pendjabi après l'ourdou",
+  "description": "Apprenez le pendjabi en vous appuyant sur vos fondations en ourdou. Vocabulaire de la famille, différences de l'écriture shahmukhi, musique et culture pendjabies.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/punjabi/",
+  "inLanguage": "fr",
+  "teaches": "Langue pendjabie",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Urdu speakers wanting to learn Punjabi"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "99",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/punjabi/punjabi-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+
+    <style>
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/punjabi/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/punjabi/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/punjabi/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+
+    <div class="bg-layer">
+        <div class="bg-photo bg-photo-1" id="bg-photo-1"><img src="/punjabi/fields.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-2" id="bg-photo-2"><img src="/punjabi/village.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-3" id="bg-photo-3"><img src="/punjabi/bhangra.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-pattern" id="bg-pattern"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:10%;left:8%">پنجابی</span>
+            <span class="cal-letter" style="top:28%;left:78%">دل</span>
+            <span class="cal-letter" style="top:45%;left:15%">ویاہ</span>
+            <span class="cal-letter" style="top:20%;left:52%">بولی</span>
+            <span class="cal-letter" style="top:60%;left:70%">گھر</span>
+            <span class="cal-letter" style="top:38%;left:88%">مٹی</span>
+            <span class="cal-letter" style="top:72%;left:35%">لوک</span>
+            <span class="cal-letter" style="top:55%;left:5%">گیت</span>
+            <span class="cal-letter" style="top:82%;left:82%">پیار</span>
+        </div>
+    </div>
+
+    <nav id="navbar"></nav>
+
+    <section id="hero" class="section-hero">
+        <div class="hero-inner">
+            <p class="hero-tag">Pour ceux qui parlent ourdou et veulent aller plus loin</p>
+            <h1 class="hero-title">
+                <span class="line">Vous avez appris la langue formelle.</span> <span class="line">Apprenez maintenant celle du <em>cœur.</em></span>
+            </h1>
+            <p class="hero-subtitle">L'ourdou est la langue des informations, de la salle de classe, de la ville. Le pendjabi est la langue de la cuisine, des champs, de la famille. C'est celle que les parents de votre partenaire parlent vraiment entre eux. Ce que la musique dit vraiment. La voix du Pendjab quand il est lui-même.</p>
+            <a href="#pricing" class="hero-btn">Découvrir le pendjabi</a>
+        </div>
+    </section>
+
+    <section id="gap" class="section">
+        <div class="section-content">
+            <div class="problem-grid">
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🏠</div>
+                    <h3>À la maison, la famille ne parle pas ourdou</h3>
+                    <p>Vous avez appris l'ourdou. Mais quand ami et abu se parlent, c'est en pendjabi. La vraie langue de la famille, celle des blagues, de la chaleur, de l'émotion. Votre ourdou est parfait pour les situations formelles. Mais à la maison, rien n'est formel.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🎵</div>
+                    <h3>La meilleure musique est en pendjabi</h3>
+                    <p>Le bhangra, le rap pendjabi, les plus grands succès de Coke Studio. Chambay di Booti, les couplets pendjabis de Pasoori, les qawwalis de Nusrat. Les chansons que tout le monde adore sont dans une langue que vous comprenez presque. Presque.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🌾</div>
+                    <h3>Le Pendjab, c'est 60 % du Pakistan</h3>
+                    <p>Lahore, Faisalabad, Rawalpindi, Multan. Le cœur du pays. Avec l'ourdou vous vous débrouillez mais c'est avec le pendjabi que le lien se crée. La chaleur change du tout au tout quand vous parlez leur langue.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">😂</div>
+                    <h3>Un humour intraduisible</h3>
+                    <p>L'humour pendjabi est un autre univers. Les jeux de mots, les expressions, le ton. « Oye hoye » porte plus d'émotion qu'un paragraphe entier d'ourdou. Vous passez à côté de la langue la plus drôle d'Asie du Sud.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shift" class="section section-shift">
+        <div class="shift-content" data-animate>
+            <p class="shift-urdu">پنجابی</p>
+            <h2 class="shift-title">Et si vous pouviez parler la <em>vraie</em> langue ?</h2>
+            <p class="shift-subtitle">Imaginez comprendre chaque mot quand la famille passe au pendjabi. Chanter avec Nusrat. Faire rire votre beau-père dans sa propre langue. Vous avez déjà les fondations. L'ourdou et le pendjabi partagent la grammaire, le vocabulaire et l'écriture. C'est la langue la plus facile que vous apprendrez jamais.</p>
+        </div>
+    </section>
+
+    <section id="journey" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Votre boîte à outils pendjabie</span>
+            <h2 class="section-title">Ce que vous allez <em>maîtriser</em></h2>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🗣️</div>
+                <h3>Prononciation du pendjabi</h3>
+                <p>Les tons qui n'existent pas en ourdou. Les sons qui changent le sens. Le pendjabi a une musicalité que l'ourdou n'a pas : votre oreille doit apprendre à faire la différence.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🏡</div>
+                <h3>Vocabulaire de la famille et de la maison</h3>
+                <p>Les mots que les familles emploient vraiment. Les termes de cuisine, les objets de la maison, les expressions affectueuses que les familles pendjabies lancent comme des confettis.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🎶</div>
+                <h3>Musique et poésie</h3>
+                <p>Bulleh Shah, Waris Shah, la musique pendjabie d'aujourd'hui. Comprenez les paroles qui émeuvent des millions de personnes. La poésie pendjabie est brute, terrienne et profondément émouvante.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🤝</div>
+                <h3>Le pendjabi de la rue et de la vie sociale</h3>
+                <p>Les expressions, l'argot, l'humour. La façon dont les gens parlent vraiment dans les rues de Lahore, dans les villages, aux mariages. C'est là que le pendjabi vit pleinement.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="bridge" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Votre longueur d'avance</span>
+            <h2 class="section-title">L'ourdou rend le pendjabi <em>facile</em></h2>
+        </div>
+        <div class="bridge-grid">
+            <div class="bridge-item" data-animate>
+                <h3>La même écriture</h3>
+                <p>Au Pakistan, le pendjabi s'écrit en shahmukhi, qui est pour l'essentiel la même écriture nastaliq que vous lisez déjà. Vous pouvez lire le pendjabi dès le premier jour. Aucun nouvel alphabet à apprendre.</p>
+            </div>
+            <div class="bridge-item" data-animate>
+                <h3>70 % de vocabulaire commun</h3>
+                <p>La plupart des mots du quotidien sont identiques ou très proches. Vous connaissez déjà des milliers de mots pendjabis sans le savoir. Le cours se concentre sur les 30 % qui diffèrent.</p>
+            </div>
+            <div class="bridge-item" data-animate>
+                <h3>Une grammaire proche</h3>
+                <p>Structure des phrases, conjugaison des verbes, postpositions. La grammaire est assez proche pour que vous vous sentiez tout de suite chez vous. Les différences s'apprennent en quelques semaines, pas en plusieurs mois.</p>
+            </div>
+            <div class="bridge-item" data-animate>
+                <h3>Des semaines, pas des mois</h3>
+                <p>Un grand débutant a besoin de 6 à 8 mois pour l'ourdou. Une personne qui parle ourdou a besoin de 6 à 8 semaines pour tenir une conversation en pendjabi. Vos fondations en ourdou font l'essentiel du travail.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="unlocks" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Ce que le pendjabi vous ouvre</span>
+            <h2 class="section-title">Tout un nouveau <em>monde</em></h2>
+        </div>
+        <div class="unlocks-grid">
+            <div class="unlock-card" data-animate>
+                <h3>Conversations en famille</h3>
+                <p>Les vraies conversations se passent en pendjabi. Quand ami échange les derniers potins avec sa sœur, quand abu raconte des histoires de son village, quand toute la famille se dispute au dîner. Ce n'est pas de l'ourdou. C'est du pendjabi.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Musique et bhangra</h3>
+                <p>Diljit Dosanjh, AP Dhillon, le bhangra classique, les qawwalis pendjabis de Nusrat Fateh Ali Khan. La musique sud-asiatique la plus écoutée au monde est pendjabie. Comprenez chaque mot.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Poésie soufie</h3>
+                <p>Bulleh Shah, le Heer Ranjha de Waris Shah, Sultan Bahu. La poésie soufie pendjabie compte parmi les littératures spirituelles les plus profondes, toutes langues confondues. Elle n'existe qu'en pendjabi.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Le vrai Pendjab</h3>
+                <p>La vieille ville de Lahore, les villages de campagne, la culture culinaire. Quand vous parlez pendjabi au Pendjab, la chaleur se démultiplie. D'invité respecté, vous devenez aussitôt membre de la famille.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Mariages et fêtes</h3>
+                <p>Les chants du mehndi, les taquineries de mariage, les blagues qui font pleurer de rire tout le monde. Les mariages pakistanais et indiens prennent vie en pendjabi. Vous serez enfin de la fête.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Le Pendjab indien aussi</h3>
+                <p>Le pendjabi se parle aussi de l'autre côté de la frontière. Amritsar, Chandigarh, la communauté sikhe du monde entier. Une seule langue vous relie à 130 millions de personnes dans deux pays.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="inside" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Le programme</span>
+            <h2 class="section-title">Construit sur votre <em>ourdou</em></h2>
+        </div>
+        <div class="modules-grid">
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 1</div>
+                <h3>Le pont</h3>
+                <ul>
+                    <li>Ourdou et pendjabi : ce qui change</li>
+                    <li>Prononciation et tons</li>
+                    <li>Les différences de l'écriture shahmukhi</li>
+                    <li>Le vocabulaire de base qui diffère</li>
+                    <li>Expressions courantes et salutations</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 2</div>
+                <h3>Le pendjabi de la famille</h3>
+                <ul>
+                    <li>Vocabulaire de la maison et de la cuisine</li>
+                    <li>Conversations et dynamiques familiales</li>
+                    <li>Expressions affectueuses et petits noms</li>
+                    <li>La langue des mariages et des fêtes</li>
+                    <li>Vocabulaire de la cuisine et des plats</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 3</div>
+                <h3>Le pendjabi de la rue</h3>
+                <ul>
+                    <li>Humour, argot et expressions</li>
+                    <li>Marchandage et langue du marché</li>
+                    <li>Variantes régionales (lahori, potohari, multani)</li>
+                    <li>Réseaux sociaux et pendjabi d'aujourd'hui</li>
+                    <li>L'art de la répartie pendjabie</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 4</div>
+                <h3>Musique et poésie</h3>
+                <ul>
+                    <li>Bulleh Shah et la poésie soufie</li>
+                    <li>Comprendre les paroles des chansons pendjabies</li>
+                    <li>Vocabulaire du bhangra et de la musique folklorique</li>
+                    <li>Heer Ranjha : le plus grand poème d'amour</li>
+                    <li>Artistes pendjabis d'aujourd'hui et tendances</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="phrases" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Un avant-goût du pendjabi</span>
+            <h2 class="section-title">Des phrases qui changent <em>tout</em></h2>
+        </div>
+        <div class="phrases-grid">
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">کی حال اے؟</p>
+                <p class="phrase-en">Comment allez-vous ? (la chaleur pendjabie)</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">!بہت ودھیا</p>
+                <p class="phrase-en">Excellent ! (le « super » pendjabi)</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">روٹی کھا لے پہلاں</p>
+                <p class="phrase-en">Mangez d'abord (toutes les mères pendjabies, depuis toujours)</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">!اوئے ہوئے</p>
+                <p class="phrase-en">Oh là là ! (la surprise, la joie, tout)</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">تیرا کی خیال اے؟</p>
+                <p class="phrase-en">Qu'en pensez-vous ?</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">چل اوئے، چل</p>
+                <p class="phrase-en">Allez, on y va !</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="numbers" class="section">
+        <div class="stats-row">
+            <div class="stat-item" data-animate><span class="stat-number">130M+</span><span class="stat-label">Locuteurs du pendjabi dans le monde</span></div>
+            <div class="stat-item" data-animate><span class="stat-number">70 %</span><span class="stat-label">De vocabulaire commun avec l'ourdou</span></div>
+            <div class="stat-item" data-animate><span class="stat-number">6-8</span><span class="stat-label">Semaines pour tenir une conversation</span></div>
+        </div>
+    </section>
+
+    <section id="transformation" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La différence</span>
+            <h2 class="section-title">L'ourdou seul face à l'ourdou <em>+ pendjabi</em></h2>
+        </div>
+        <div class="before-after">
+            <div class="ba-column ba-before" data-animate>
+                <h3 class="ba-label">L'ourdou seul</h3>
+                <ul>
+                    <li>Comprendre les informations mais pas la cuisine</li>
+                    <li>Fredonner des chansons pendjabies sans en connaître les paroles</li>
+                    <li>Parler de façon formelle mais manquer les blagues de famille</li>
+                    <li>Gagner le respect à Lahore mais pas la chaleur</li>
+                    <li>Lire Iqbal mais pas Bulleh Shah</li>
+                    <li>Communiquer. Mais sans créer de lien.</li>
+                </ul>
+            </div>
+            <div class="ba-divider" data-animate><div class="ba-arrow">→</div></div>
+            <div class="ba-column ba-after" data-animate>
+                <h3 class="ba-label">Ourdou + pendjabi</h3>
+                <ul>
+                    <li>Suivre toutes les conversations de la maison</li>
+                    <li>Chantez en pensant chaque mot</li>
+                    <li>Faire rire toute la famille dans sa langue</li>
+                    <li>Être invité à rester, pas seulement à passer</li>
+                    <li>Accéder à deux des plus grandes traditions d'Asie du Sud</li>
+                    <li>Être des leurs. Pleinement. Dans les deux langues.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Questions</span>
+            <h2 class="section-title">Avant de <em>commencer</em></h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Dois-je d'abord terminer le cours d'ourdou ?</h3>
+                <p class="faq-a">L'idéal est d'avoir le niveau A2 en ourdou (lecture du nastaliq, conversation de base). Le cours de pendjabi suppose que vous savez lire l'écriture et que vous connaissez les bases de la grammaire. Si vous débutez en ourdou, l'offre groupée ci-dessous comprend l'intégralité des fondations.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">S'agit-il du pendjabi pakistanais ou du pendjabi indien ?</h3>
+                <p class="faq-a">Le cours enseigne le pendjabi pakistanais (écriture shahmukhi). Le pendjabi parlé est toutefois le même de l'autre côté de la frontière. Vous serez compris au Pendjab indien, à Amritsar et par les sikhs du monde entier. La principale différence tient à l'écriture (shahmukhi ou gurmukhi).</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Combien de temps faut-il ?</h3>
+                <p class="faq-a">Pour une personne qui parle ourdou, 6 à 8 semaines à raison de 3 à 4 heures par semaine suffisent pour tenir une conversation en pendjabi. Vous connaissez déjà l'écriture et l'essentiel de la grammaire. Le cours se concentre sur ce qui diffère.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Quel dialecte enseignez-vous ?</h3>
+                <p class="faq-a">Le pendjabi standard (le majhi, dialecte de Lahore) sert de base. Le cours aborde aussi les principales différences du potohari, du multani et d'autres variantes régionales pour que vous puissiez les reconnaître.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Quelle est la différence entre les deux formules ?</h3>
+                <p class="faq-a">Le pendjabi seul (£99) suppose que vous connaissez déjà l'ourdou. L'offre groupée (£349) y ajoute les fondations complètes en ourdou de A1 à B1 : idéale si vous voulez les deux langues dès le départ, elle vous fait économiser par rapport à un achat séparé.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Qu'est-ce que j'obtiens ?</h3>
+                <p class="faq-a">Accès à vie à 4 modules complets, lectures de poésie soufie, analyses de paroles de chansons, supports téléchargeables et toutes les futures mises à jour. Un seul paiement, pas d'abonnement.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Choisissez votre voie</span>
+            <h2 class="section-title">Ouvrez la porte du <em>cœur</em></h2>
+        </div>
+        <div class="pricing-duo">
+            <div class="price-card" data-animate>
+                <h3>Le pendjabi après l'ourdou</h3>
+                <p class="lvl">Complément · pour ceux qui parlent ourdou</p>
+                <div class="amount">£99</div>
+                <div class="save">Suppose que vous connaissez déjà l'ourdou</div>
+                <ul>
+                    <li>4 modules complets</li>
+                    <li>Construit sur vos fondations en ourdou</li>
+                    <li>Vocabulaire de la famille et de la maison</li>
+                    <li>Pendjabi de la rue et humour</li>
+                    <li>Musique et poésie soufie</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn outline" id="btn-spec" href="#">Choisir le pendjabi</a>
+            </div>
+            <div class="price-card featured" data-animate>
+                <span class="price-ribbon">Meilleure offre · économisez £49</span>
+                <h3>Fondations en ourdou + pendjabi</h3>
+                <p class="lvl">Ourdou A1 à B1 + cours complet de pendjabi</p>
+                <div class="amount"><span class="strike">£398</span>£349</div>
+                <div class="save">Les deux langues, dès le départ</div>
+                <ul>
+                    <li>Fondations complètes en ourdou, de A1 à B1</li>
+                    <li>Le cours complet « Le pendjabi après l'ourdou »</li>
+                    <li>Le nastaliq, du zéro absolu à l'aisance</li>
+                    <li>Famille, musique et poésie soufie</li>
+                    <li>Deux langues, un seul voyage</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-final">
+        <div class="final-cta" data-animate>
+            <p class="final-urdu">دل دی بولی سکھو</p>
+            <h2>Apprenez la langue du cœur.</h2>
+            <p>Vous avez franchi le pont le plus difficile en apprenant l'ourdou. Le pendjabi, c'est la courte marche qui reste de l'autre côté. La famille, la musique, la chaleur. Tout cela vous attend. Et c'est plus près que vous ne le pensez.</p>
+            <a class="hero-btn" href="#pricing">Découvrir le pendjabi</a>
+        </div>
+    </section>
+
+    <footer id="footer"></footer>
+
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'What It Unlocks', href: '#unlocks' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var spec = document.getElementById('btn-spec');
+        var bundle = document.getElementById('btn-bundle');
+        if (spec && p.punjabi) spec.href = p.punjabi;
+        if (bundle && p.punjabi_bundle) bundle.href = p.punjabi_bundle;
+      })();
+    </script>
+    <script src="/punjabi/punjabi-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

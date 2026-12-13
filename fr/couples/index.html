@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · Pour les couples mixtes (B2 à C1)</title>
+    <meta name="description" content="Vous parlez déjà un peu ourdou avec la famille de votre partenaire ? Atteignez une aisance avancée et trouvez vraiment votre place. Une spécialisation B2 à C1 pour les couples mixtes.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/couples/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ourdou avancé couples, ourdou B2 C1, ourdou belle-famille, langue du partenaire pakistanais, ourdou couples interculturels, trouver sa place famille ourdou">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour les couples mixtes (B2 à C1)">
+    <meta property="og:description" content="Vous parlez déjà un peu ourdou avec la famille de votre partenaire ? Atteignez une aisance avancée et trouvez vraiment votre place.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/couples/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/couples/og-couples.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : l&#x27;ourdou pour les couples mixtes (B2 à C1)">
+    <meta name="twitter:description" content="Atteignez une aisance avancée et trouvez vraiment votre place dans la famille de votre partenaire.">
+    <meta name="twitter:image" content="https://learn-urdu.online/couples/og-couples.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour les couples mixtes (B2 à C1)",
+  "description": "Une spécialisation avancée B2 à C1 pour les couples mixtes. Atteignez l'aisance dans la langue et la culture de la famille de votre partenaire.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/couples/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Avancé (B2 à C1)",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Mixed couples with Pakistani partner"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/couples/couples-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+
+    <style>
+      .prereq-banner {
+        max-width: 760px;
+        margin: 0 auto 40px;
+        background: rgba(212,168,83,0.08);
+        border: 1px solid rgba(212,168,83,0.4);
+        border-radius: 12px;
+        padding: 18px 22px;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .prereq-banner strong { color: #d4a853; }
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .amount small { font-size: 1rem; font-weight: 400; opacity: 0.7; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/couples/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/couples/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/couples/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+
+    <div class="bg-layer">
+        <div class="bg-photo bg-photo-1" id="bg-photo-1">
+            <img src="/couples/couple.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-photo bg-photo-2" id="bg-photo-2">
+            <img src="/couples/family.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-photo bg-photo-3" id="bg-photo-3">
+            <img src="/couples/celebration.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="orb orb-1" id="orb1"></div>
+        <div class="orb orb-2" id="orb2"></div>
+        <div class="orb orb-3" id="orb3"></div>
+        <div class="orb orb-4" id="orb4"></div>
+        <div class="bg-pattern-islamic" id="bg-islamic"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:12%;left:8%">محبت</span>
+            <span class="cal-letter" style="top:28%;left:82%">دل</span>
+            <span class="cal-letter" style="top:48%;left:18%">عشق</span>
+            <span class="cal-letter" style="top:22%;left:58%">رشتہ</span>
+            <span class="cal-letter" style="top:62%;left:72%">پیار</span>
+            <span class="cal-letter" style="top:38%;left:42%">ساتھ</span>
+            <span class="cal-letter" style="top:72%;left:52%">گھر</span>
+            <span class="cal-letter" style="top:55%;left:6%">زندگی</span>
+            <span class="cal-letter" style="top:82%;left:88%">خاندان</span>
+        </div>
+    </div>
+
+    <nav id="navbar"></nav>
+
+    <section id="hero" class="section-hero">
+        <div class="hero-inner">
+            <p class="hero-tag">B2 à C1 · Pour les couples qui relient deux mondes</p>
+            <h1 class="hero-title">
+                <span class="line">Vous avez trouvé l'amour.</span> <span class="line">Trouvez maintenant <em>vraiment</em> votre place.</span>
+            </h1>
+            <p class="hero-subtitle">Vous vous débrouillez avec la famille. Allez maintenant plus loin : suivez chaque blague à table, lisez la conversation de groupe, écrivez à votre belle-famille dans sa langue. Atteignez l'aisance avancée qui fait de « la pièce rapportée » un membre de la famille.</p>
+            <a href="#pricing" class="hero-btn">Atteignez un ourdou avancé</a>
+        </div>
+    </section>
+
+    <section id="gap" class="section">
+        <div class="section-content">
+            <div class="problem-grid">
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🍽️</div>
+                    <h3>Les repas de famille vous échappent encore</h3>
+                    <p>Vous saisissez l'essentiel. Les blagues, les nuances, la chaleur entre les mots ont pourtant encore besoin d'être traduites.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">💬</div>
+                    <h3>Votre belle-famille est polie, pas proche</h3>
+                    <p>Ils passent encore à l'anglais pour vous. Vous aimeriez qu'ils se détendent complètement, qu'ils oublient que vous êtes « la personne qui ne parle pas la langue ».</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">👨‍👩‍👧</div>
+                    <h3>Vous ne pouvez pas aider côté ourdou</h3>
+                    <p>Vous voulez des enfants bilingues mais vous ne pouvez ni leur faire la lecture ni les corriger ni écrire la langue vous-même.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">💍</div>
+                    <h3>Vous plafonnez au niveau « invité poli »</h3>
+                    <p>Vous gérez les salutations et les banalités mais vous ne tenez pas encore votre place dans une vraie conversation, rapide et chargée d'émotion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shift" class="section section-shift">
+        <div class="shift-content" data-animate>
+            <p class="shift-urdu">رشتہ</p>
+            <h2 class="shift-title">Et si vous trouviez <em>vraiment</em> votre place ?</h2>
+            <p class="shift-subtitle">Pas en invité. En membre de la famille. Comprenez les histoires de votre belle-mère sans traduction. Surprenez tout le monde à l'Aïd avec un message venu du cœur en écriture ourdoue. Entendez votre beau-père vous appeler « beta » en sachant que vous l'avez mérité.</p>
+        </div>
+    </section>
+
+    <section id="journey" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Votre voyage dans leur univers</span>
+            <h2 class="section-title">Ce que vous allez <em>maîtriser</em></h2>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">بات</div>
+                <h3>La vraie conversation, à vitesse réelle</h3>
+                <p>Suivez la tablée à pleine vitesse : les blagues, les taquineries affectueuses, la chaleur entre les mots.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">خط</div>
+                <h3>Lire et écrire le nastaliq</h3>
+                <p>Lisez sans effort la conversation de groupe de la famille. Écrivez un message WhatsApp, une carte pour l'Aïd, un mot venu du cœur dans une écriture ourdoue soignée.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">دل</div>
+                <h3>Exprimer de vraies émotions</h3>
+                <p>Dépassez les formules de politesse pour entrer dans la nuance, l'affection, l'humour et l'opinion. Dites ce que vous pensez vraiment, comme eux le disent.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">ادب</div>
+                <h3>Une intelligence culturelle profonde</h3>
+                <p>Maîtrisez les règles tacites, les rapports entre générations et les usages. Sachez exactement quand rester formel et quand plaisanter.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="inside" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La spécialisation</span>
+            <h2 class="section-title">Un parcours avancé : B2 à <em>C1</em></h2>
+        </div>
+        <div class="prereq-banner">
+            Il s'agit d'une spécialisation avancée. Elle suppose que vous avez déjà les bases (A1 à B1), acquises auprès de votre partenaire, dans la vie ou grâce à notre <strong>cours de fondations</strong>. Vous partez de zéro ? Choisissez l'offre groupée ci-dessous : les fondations y sont incluses.
+        </div>
+        <div class="modules-grid">
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 1</div>
+                <h3>Le repas de famille enfin maîtrisé</h3>
+                <ul>
+                    <li>Suivre une conversation familiale rapide</li>
+                    <li>Blagues, taquineries et chaleur</li>
+                    <li>Complimenter la cuisine et l'hospitalité</li>
+                    <li>Intervenir naturellement au lieu de seulement réagir</li>
+                    <li>Expressions régionales et familiales</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 2</div>
+                <h3>Lire et écrire en famille</h3>
+                <ul>
+                    <li>Lire sans effort la conversation de groupe de la famille</li>
+                    <li>Écrire des messages et des cartes en ourdou</li>
+                    <li>Registres écrits soutenu et familier</li>
+                    <li>Messages pour l'Aïd et les fêtes</li>
+                    <li>Pièges courants d'orthographe et de grammaire</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 3</div>
+                <h3>Émotion et nuance</h3>
+                <ul>
+                    <li>Exprimer son affection et son opinion</li>
+                    <li>Exprimer un désaccord et négocier avec tact</li>
+                    <li>Humour et art de raconter</li>
+                    <li>Participer aux vraies décisions familiales</li>
+                    <li>Parler naturellement, pas comme dans un manuel</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 4</div>
+                <h3>Culture et appartenance</h3>
+                <ul>
+                    <li>Les mariages, l'Aïd et les traditions en profondeur</li>
+                    <li>Les règles des cadeaux et de l'hospitalité</li>
+                    <li>Usages et respect entre générations</li>
+                    <li>Élever des enfants bilingues</li>
+                    <li>Devenir un membre de la famille, pas un invité</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="transformation" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La transformation</span>
+            <h2 class="section-title">Six mois à partir de <em>maintenant</em></h2>
+        </div>
+        <div class="before-after">
+            <div class="ba-column ba-before" data-animate>
+                <h3 class="ba-label">Vous aujourd'hui</h3>
+                <ul>
+                    <li>Saisir l'essentiel mais rater les blagues et les nuances</li>
+                    <li>Dépendre encore de votre partenaire pour traduire</li>
+                    <li>Se sentir comme un invité poli lors des réunions de famille</li>
+                    <li>Ne pas pouvoir aider les enfants côté ourdou</li>
+                    <li>Ne pas pouvoir lire le groupe WhatsApp de la famille</li>
+                    <li>Aimer la culture en restant sur le seuil</li>
+                </ul>
+            </div>
+            <div class="ba-divider" data-animate>
+                <div class="ba-arrow">→</div>
+            </div>
+            <div class="ba-column ba-after" data-animate>
+                <h3 class="ba-label">Vous dans 6 mois</h3>
+                <ul>
+                    <li>Suivre une conversation rapide et y prendre part naturellement</li>
+                    <li>Discuter directement avec votre belle-famille, sans interprète</li>
+                    <li>Faire rire toute la tablée pendant le dîner</li>
+                    <li>Lire et écrire l'ourdou avec vos enfants</li>
+                    <li>Écrire dans le groupe de la famille en écriture ourdoue</li>
+                    <li>Faire pleinement partie de la famille</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Questions</span>
+            <h2 class="section-title">Avant de vous <em>décider</em></h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Je parle un peu mais je ne sais ni lire ni écrire. Est-ce pour moi ?</h3>
+                <p class="faq-a">C'est exactement pour vous. Cette spécialisation vous fait passer de la débrouille à une aisance avancée : lire, écrire et tenir votre place dans une conversation familiale rapide et chargée d'émotion.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Dois-je d'abord suivre le cours de fondations ?</h3>
+                <p class="faq-a">Il s'agit d'une spécialisation avancée B2 à C1 : elle suppose les bases A1 à B1. Si vous avez beaucoup appris au contact de la famille de votre partenaire, vous les avez peut-être déjà. Sinon, choisissez l'offre groupée ci-dessous, qui comprend les fondations A1 à B1 complètes.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">En quoi est-ce différent de Duolingo ou de YouTube ?</h3>
+                <p class="faq-a">Ceux-là enseignent un ourdou générique pour touristes. Ce cours est conçu pour la vie de famille : conversations avec la belle-famille, usages culturels, vocabulaire des émotions et vraie dynamique du foyer, à un niveau avancé.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Ma belle-famille parle aussi le pendjabi. Ce cours m'aidera-t-il ?</h3>
+                <p class="faq-a">La plupart des familles pakistanaises utilisent l'ourdou comme langue commune, aux côtés des langues régionales. L'ourdou vous donne ce terrain commun. Nous proposons aussi un cours de pendjabi distinct si vous souhaitez aller plus loin.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Quelle est la différence entre les deux formules ?</h3>
+                <p class="faq-a">La spécialisation seule (<span data-price="couples"></span>) correspond au cours avancé B2 à C1. L'offre groupée (<span data-price="foundation_bundle"></span>) y ajoute les fondations A1 à B1 complètes, idéal si vous partez de plus près du début.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">L'accès est-il vraiment à vie ?</h3>
+                <p class="faq-a">Oui. Un seul paiement, un accès à vie, toutes les futures mises à jour comprises. Pas d'abonnement.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Choisissez votre voie</span>
+            <h2 class="section-title">Franchissez le <em>pont</em></h2>
+        </div>
+        <div class="pricing-duo">
+            <div class="price-card" data-animate>
+                <h3>Spécialisation Couples</h3>
+                <p class="lvl">B2 à C1 · cours avancé</p>
+                <div class="amount"><span class="strike" data-price-strike="couples"></span><span data-price="couples"></span></div>
+                <div class="save" data-launch-label="couples"></div>
+                <div class="save">Pour ceux qui ont déjà les bases</div>
+                <ul>
+                    <li>La vraie conversation familiale, à vitesse réelle</li>
+                    <li>Lire et écrire le nastaliq</li>
+                    <li>Émotion, nuance et humour</li>
+                    <li>Culture, usages et appartenance</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn outline" id="btn-spec" href="#">Obtenir la spécialisation</a>
+            </div>
+            <div class="price-card featured" data-animate>
+                <span class="price-ribbon">Meilleure offre · économisez <span data-price-save="foundation_bundle"></span></span>
+                <h3>Fondations + Couples</h3>
+                <p class="lvl">A1 à B1 + B2 à C1 · le chemin complet</p>
+                <div class="amount"><span class="strike" data-price-strike="foundation_bundle"></span><span data-price="foundation_bundle"></span></div>
+                <div class="save">Tout, des bases au niveau avancé</div>
+                <ul>
+                    <li>Cours de fondations complet A1 à B1</li>
+                    <li>La spécialisation Couples B2 à C1 complète</li>
+                    <li>Le nastaliq, du zéro absolu à l'aisance</li>
+                    <li>Modules sur la famille, la culture et l'appartenance</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-final">
+        <div class="final-cta" data-animate>
+            <p class="final-urdu">محبت کی زبان سیکھیں</p>
+            <h2>L'amour mérite d'être compris.</h2>
+            <p>Vous avez déjà franchi des frontières pour cette personne. Franchissez maintenant la dernière. Atteignez l'aisance qui fait de sa famille la vôtre.</p>
+            <a class="hero-btn" href="#pricing">Atteignez un ourdou avancé</a>
+        </div>
+    </section>
+
+    <footer id="footer"></footer>
+
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'The Journey', href: '#journey' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var spec = document.getElementById('btn-spec');
+        var bundle = document.getElementById('btn-bundle');
+        if (spec && p.couples) spec.href = p.couples;
+        if (bundle && p.couples_bundle) bundle.href = p.couples_bundle;
+      })();
+    </script>
+    <script src="/couples/couples-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

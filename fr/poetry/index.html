@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · Pour les amoureux de poésie (B2 à C1)</title>
+    <meta name="description" content="Vous lisez déjà un peu l&#x27;ourdou ? Atteignez une aisance avancée et lisez Ghalib, Iqbal, Faiz et Mir dans le texte. Une spécialisation B2 à C1 pour les amoureux de poésie.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/poetry/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="poésie ourdoue niveau avancé, ourdou B2 C1 poésie, lire Ghalib dans le texte, cours de ghazal ourdou, Faiz Ahmed Faiz ourdou, poésie Iqbal ourdou, Mir Taqi Mir">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour les amoureux de poésie (B2 à C1)">
+    <meta property="og:description" content="Atteignez une aisance avancée et lisez Ghalib, Iqbal, Faiz et Mir dans leur beauté originelle.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/poetry/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/poetry/og-poetry.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : lire la poésie ourdoue dans le texte (B2 à C1)">
+    <meta name="twitter:description" content="Lisez Ghalib, Iqbal et Faiz tels qu&#x27;ils ont écrit, à un niveau avancé.">
+    <meta name="twitter:image" content="https://learn-urdu.online/poetry/og-poetry.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour les amoureux de poésie (B2 à C1)",
+  "description": "Une spécialisation avancée B2 à C1 pour lire Ghalib, Iqbal, Faiz et Mir en nastaliq, dans le texte, avec la structure du ghazal et le vocabulaire poétique.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/poetry/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Avancé (B2 à C1)",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Poetry enthusiasts and literature students"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="/poetry/poetry-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+
+    <style>
+      .prereq-banner {
+        max-width: 760px;
+        margin: 0 auto 40px;
+        background: rgba(212,168,83,0.08);
+        border: 1px solid rgba(212,168,83,0.4);
+        border-radius: 12px;
+        padding: 18px 22px;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .prereq-banner strong { color: #d4a853; }
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/poetry/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/poetry/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/poetry/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+
+    <div class="bg-layer">
+        <div class="bg-photo bg-photo-1" id="bg-photo-1">
+            <img src="/poetry/manuscript.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-photo bg-photo-2" id="bg-photo-2">
+            <img src="/poetry/mushaira.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-photo bg-photo-3" id="bg-photo-3">
+            <img src="/poetry/ink.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-pattern" id="bg-pattern"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:8%;left:10%">شعر</span>
+            <span class="cal-letter" style="top:25%;left:78%">غزل</span>
+            <span class="cal-letter" style="top:42%;left:18%">دیوان</span>
+            <span class="cal-letter" style="top:18%;left:52%">قلم</span>
+            <span class="cal-letter" style="top:58%;left:68%">مصرع</span>
+            <span class="cal-letter" style="top:35%;left:88%">بحر</span>
+            <span class="cal-letter" style="top:70%;left:38%">ردیف</span>
+            <span class="cal-letter" style="top:50%;left:5%">قافیہ</span>
+            <span class="cal-letter" style="top:80%;left:80%">مشاعرہ</span>
+        </div>
+    </div>
+
+    <nav id="navbar"></nav>
+
+    <section id="hero" class="section-hero">
+        <div class="hero-inner">
+            <p class="hero-tag">B2 à C1 · Pour les amoureux de poésie</p>
+            <h1 class="hero-title">
+                <span class="line">Lisez Ghalib comme</span> <span class="line">Ghalib l'a <em>écrit.</em></span>
+            </h1>
+            <p class="hero-subtitle">Vous lisez déjà un peu l'ourdou. Atteignez maintenant le niveau où la grande poésie s'ouvre pleinement : le mètre, les jeux de mots, les sens superposés qu'aucune traduction ne peut contenir. Lisez les maîtres dans le texte et ressentez chaque vers.</p>
+            <a href="#pricing" class="hero-btn">Atteignez un ourdou avancé</a>
+        </div>
+    </section>
+
+    <section id="gap" class="section">
+        <div class="section-content">
+            <div class="problem-grid">
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">📖</div>
+                    <h3>Vous vous appuyez encore sur la traduction</h3>
+                    <p>Vous savez déchiffrer un distique mais pour vraiment lire Ghalib sans aide, avec toute sa concision et sa force de frappe, il vous faut un niveau supérieur.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🎵</div>
+                    <h3>Vous n'entendez pas encore la musique</h3>
+                    <p>Le mètre (bahr), la rime (qafia), le refrain (radif) : vous les devinez mais vous ne ressentez pas encore l'architecture qui fait chanter un ghazal.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🎭</div>
+                    <h3>Les jeux de mots se dérobent encore</h3>
+                    <p>Quand un mot signifie à la fois « blessure » et « fleur », le distique fonctionne à deux niveaux. Pour le percevoir, il faut un vocabulaire avancé et de l'instinct.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🌙</div>
+                    <h3>Vous êtes tout près de la tradition, pas encore à l'intérieur</h3>
+                    <p>500 ans de ghazals, de nazms, de marsiyas. Vous y avez mis un pied. Vous voulez maintenant lire cette tradition avec aisance, comme elle est faite pour être lue.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shift" class="section section-shift">
+        <div class="shift-content" data-animate>
+            <p class="shift-urdu">شعر</p>
+            <h2 class="shift-title">Et si vous pouviez lire <em>pleinement l'original ?</em></h2>
+            <p class="shift-subtitle">Ouvrez le Divan de Ghalib en nastaliq et comprenez-le sans aide. Écoutez Faiz récité lors d'une mushaira et ressentez chaque mot. Lisez Iqbal et comprenez pourquoi il a fait pleurer des nations. Non pas à travers les mots de quelqu'un d'autre. À travers ceux du poète, dans toute leur profondeur.</p>
+        </div>
+    </section>
+
+    <section id="journey" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Votre boîte à outils avancée</span>
+            <h2 class="section-title">Ce que vous allez <em>maîtriser</em></h2>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">📜</div>
+                <h3>Lire le Divan sans aide</h3>
+                <p>Passez du déchiffrage de distiques à la lecture fluide de ghazals entiers en nastaliq, sans aide-mémoire ni traduction à côté de vous.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🎶</div>
+                <h3>Ressentir les formes</h3>
+                <p>Ghazal, nazm, qasida, marsiya, rubai. Reconnaissez le mètre, la rime et le refrain. Ressentez comment la structure porte le sens.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🔑</div>
+                <h3>Décrypter les images</h3>
+                <p>Le système de symboles classique : le rossignol, la rose, l'être aimé, la taverne. Maîtrisez ces siècles d'images partagées dans lesquelles puise chaque poète.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">👂</div>
+                <h3>Vivre la mushaira</h3>
+                <p>Suivez la récitation à pleine vitesse. Assistez à des mushairas, écoutez Faiz lire ses propres textes et ressentez le rythme qui fait s'écrier le public « wah wah ».</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="poets" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Les maîtres</span>
+            <h2 class="section-title">Les poètes que vous allez enfin <em>lire</em></h2>
+        </div>
+        <div class="poets-grid">
+            <div class="poet-card" data-animate>
+                <div class="poet-name">Mirza Ghalib</div>
+                <div class="poet-years">1797 - 1869</div>
+                <p>Le plus grand poète du ghazal de la littérature ourdoue. Ses distiques sont des énigmes, des paradoxes et des abîmes philosophiques condensés en deux vers. On le cite chaque jour dans toute l'Asie du Sud, 200 ans plus tard. Lire Ghalib dans le texte est la meilleure raison qui soit d'apprendre l'ourdou.</p>
+            </div>
+            <div class="poet-card" data-animate>
+                <div class="poet-name">Allama Iqbal</div>
+                <div class="poet-years">1877 - 1938</div>
+                <p>Le poète dont l'imagination a fait naître le Pakistan. Sa poésie en ourdou et en persan fusionne philosophie islamique, pensée occidentale et flamme révolutionnaire. « Shikwa » et « Jawab-e-Shikwa » sont des chefs-d'œuvre qui bouleversent des nations. Intraduisibles dans toute leur puissance.</p>
+            </div>
+            <div class="poet-card" data-animate>
+                <div class="poet-name">Faiz Ahmed Faiz</div>
+                <div class="poet-years">1911 - 1984</div>
+                <p>Romantique révolutionnaire. Il a fondu la langue de la poésie amoureuse dans la résistance politique et créé un style qui a inspiré des mouvements dans le monde entier. Sa voix récitant ses propres poèmes compte parmi les grands enregistrements, toutes langues confondues.</p>
+            </div>
+            <div class="poet-card" data-animate>
+                <div class="poet-name">Mir Taqi Mir</div>
+                <div class="poet-years">1723 - 1810</div>
+                <p>Le « Dieu de la poésie ourdoue ». Là où Ghalib est intellectuel, Mir est émotion. Ses ghazals disent le chagrin d'amour avec une simplicité qui touche plus profondément que n'importe quelle complexité. Ghalib lui-même l'appelait le maître.</p>
+            </div>
+            <div class="poet-card" data-animate>
+                <div class="poet-name">Jaun Elia</div>
+                <div class="poet-years">1931 - 2002</div>
+                <p>Le poète-philosophe rebelle. Sombre, existentiel, d'une honnêteté brutale. Sa poésie parle de l'aliénation moderne d'une manière qui trouve un écho chez les jeunes générations. Une figure culte dont l'œuvre exige l'ourdou original.</p>
+            </div>
+            <div class="poet-card" data-animate>
+                <div class="poet-name">Voix contemporaines</div>
+                <div class="poet-years">Une tradition vivante</div>
+                <p>La poésie ourdoue n'est pas un musée. Des poètes comme Parveen Shakir et Ahmad Faraz ainsi que de nouvelles voix sur les réseaux sociaux prolongent la tradition. Instagram, Twitter et YouTube regorgent de nouvelle poésie en ourdou. La tradition vit et évolue.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="inside" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La spécialisation</span>
+            <h2 class="section-title">Un parcours avancé : B2 à <em>C1</em></h2>
+        </div>
+        <div class="prereq-banner">
+            Il s'agit d'une spécialisation avancée. Elle suppose que vous avez déjà les bases (A1 à B1), acquises par l'étude, dans la vie ou grâce à notre <strong>cours de fondations</strong>. Vous découvrez l'ourdou ? Choisissez l'offre groupée ci-dessous : les fondations y sont incluses.
+        </div>
+        <div class="modules-grid">
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 1</div>
+                <h3>Une lecture poétique fluide</h3>
+                <ul>
+                    <li>Lire les ghazals sans aide en nastaliq</li>
+                    <li>Vocabulaire classique et archaïque</li>
+                    <li>Mots empruntés au persan et à l'arabe dans les vers</li>
+                    <li>Lire au rythme du plaisir du texte</li>
+                    <li>Du déchiffrage à la vraie lecture</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 2</div>
+                <h3>Forme et musique</h3>
+                <ul>
+                    <li>Le mètre (bahr) et comment l'entendre</li>
+                    <li>La rime (qafia) et le refrain (radif)</li>
+                    <li>Ghazal, nazm, qasida, marsiya, rubai</li>
+                    <li>Pourquoi la structure fait sens</li>
+                    <li>Scander un distique par vous-même</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 3</div>
+                <h3>Images et jeux de mots</h3>
+                <ul>
+                    <li>Le système de symboles classique</li>
+                    <li>L'iham : les mots à double sens</li>
+                    <li>Lire un distique à deux niveaux</li>
+                    <li>Allusion, paradoxe et concision</li>
+                    <li>Analyser des distiques en autonomie</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 4</div>
+                <h3>Les maîtres et la tradition vivante</h3>
+                <ul>
+                    <li>Lectures guidées de Ghalib, Iqbal, Faiz, Mir</li>
+                    <li>Comprendre la récitation en mushaira</li>
+                    <li>Le lien entre le persan et l'ourdou</li>
+                    <li>Poésie moderne et poésie des réseaux sociaux</li>
+                    <li>Entrer dans la tradition, pas seulement l'admirer</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="verses" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Un avant-goût</span>
+            <h2 class="section-title">Ce qui vous attend dans l'<em>original</em></h2>
+        </div>
+        <p class="verses-intro" data-animate>Voici le genre de distiques que vous apprendrez à lire, à comprendre et à ressentir. Chacun est un univers en deux vers. Aucune traduction ne peut les contenir. C'est pour cela que vous êtes ici.</p>
+        <div class="verses-grid">
+            <div class="verse-card" data-animate>
+                <p class="verse-context">Sur le paradoxe de l'expression</p>
+                <p class="verse-urdu">ہزاروں خواہشیں ایسی کہ ہر خواہش پہ دم نکلے</p>
+                <p class="verse-poet">Mirza Ghalib</p>
+            </div>
+            <div class="verse-card" data-animate>
+                <p class="verse-context">Sur la nature du moi</p>
+                <p class="verse-urdu">خودی کو کر بلند اتنا کہ ہر تقدیر سے پہلے</p>
+                <p class="verse-poet">Allama Iqbal</p>
+            </div>
+            <div class="verse-card" data-animate>
+                <p class="verse-context">Sur l'amour et la solitude</p>
+                <p class="verse-urdu">دکھی ہیں جس قدر ہم تم سے کہنا کیا ضرور ہے</p>
+                <p class="verse-poet">Mir Taqi Mir</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="numbers" class="section">
+        <div class="stats-row">
+            <div class="stat-item" data-animate>
+                <span class="stat-number">500+</span> <span class="stat-label">ans de tradition du ghazal</span>
+            </div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number">Des milliers</span> <span class="stat-label">de divans publiés</span>
+            </div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number">∞</span> <span class="stat-label">de beauté dans l'original</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="beyond" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Pourquoi les originaux comptent</span>
+            <h2 class="section-title">Au-delà de la <em>traduction</em></h2>
+        </div>
+        <div class="beyond-grid">
+            <div class="beyond-item" data-animate>
+                <h3>Le mètre, c'est le sens</h3>
+                <p>La poésie ourdoue repose sur un mètre quantitatif (bahr). Le rythme n'est pas un ornement, il fait partie du sens. Un ghazal traduit, c'est de la prose avec des retours à la ligne. Dans l'original, c'est de la musique.</p>
+            </div>
+            <div class="beyond-item" data-animate>
+                <h3>Les jeux de mots créent des niveaux de sens</h3>
+                <p>Les poètes ourdous exploitent les mots à plusieurs sens (iham) et créent des distiques qui fonctionnent sur deux ou trois niveaux à la fois. Une traduction ne peut en retenir qu'un. Vous perdez les autres.</p>
+            </div>
+            <div class="beyond-item" data-animate>
+                <h3>Le refrain (radif) est le battement de cœur</h3>
+                <p>Dans un ghazal, le même mot ou la même expression termine chaque distique. Cela crée un rythme hypnotique, un écho qui revient. En traduction, cela devient répétitif. En ourdou, c'est le pouls du poème.</p>
+            </div>
+            <div class="beyond-item" data-animate>
+                <h3>L'écriture est un art</h3>
+                <p>La calligraphie nastaliq est un art visuel à part entière. L'allure d'un distique sur la page fait partie de l'expérience. Transcrite en caractères latins, la poésie perd toute une dimension.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="transformation" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La transformation</span>
+            <h2 class="section-title">Avant et <em>après</em></h2>
+        </div>
+        <div class="before-after">
+            <div class="ba-column ba-before" data-animate>
+                <h3 class="ba-label">Vous aujourd'hui</h3>
+                <ul>
+                    <li>Vous lisez Ghalib avec une traduction à côté de vous</li>
+                    <li>Vous déchiffrez les distiques mais les lisez lentement</li>
+                    <li>Vous devinez le mètre sans vraiment l'entendre</li>
+                    <li>Vous saisissez un sens, pas le jeu de mots</li>
+                    <li>Vous ne suivez les mushairas qu'en partie</li>
+                    <li>Vous admirez la tradition depuis le seuil</li>
+                </ul>
+            </div>
+            <div class="ba-divider" data-animate>
+                <div class="ba-arrow">→</div>
+            </div>
+            <div class="ba-column ba-after" data-animate>
+                <h3 class="ba-label">Vous dans 6 mois</h3>
+                <ul>
+                    <li>Vous ouvrez le Divan et le lisez sans aide</li>
+                    <li>Vous comprenez chaque mot de chaque distique</li>
+                    <li>Vous ressentez la poésie et la musique ensemble</li>
+                    <li>Vous saisissez les sens superposés et les jeux de mots</li>
+                    <li>Vous suivez la récitation et lancez « wah wah » avec émotion</li>
+                    <li>Vous entrez dans la tradition au lieu de seulement l'admirer</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Questions</span>
+            <h2 class="section-title">Avant de <em>commencer</em></h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Je lis déjà un peu l'ourdou. Est-ce fait pour moi ?</h3>
+                <p class="faq-a">Tout à fait. Cette spécialisation avancée vous fait passer d'une lecture élémentaire à une lecture fluide et sensible des ghazals : le mètre, les jeux de mots, les sens superposés des maîtres.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Dois-je d'abord suivre le cours de fondations ?</h3>
+                <p class="faq-a">Il s'agit d'une spécialisation avancée B2 à C1 : elle suppose que vous avez les bases A1 à B1. Si vous lisez déjà un peu le nastaliq, vous les avez peut-être. Sinon, choisissez l'offre groupée ci-dessous, qui comprend les fondations complètes A1 à B1.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Je connais déjà le hindi. Ai-je besoin de ce cours ?</h3>
+                <p class="faq-a">Si vous ne lisez pas couramment le nastaliq, vous ne pouvez pas lire la poésie ourdoue dans sa forme originale. Cette spécialisation est centrée sur la lecture avancée en nastaliq ainsi que sur le vocabulaire poétique classique, différent du hindi de tous les jours.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Le cours couvre-t-il aussi la poésie persane ?</h3>
+                <p class="faq-a">La spécialisation est centrée sur l'ourdou mais elle aborde le lien entre le persan et l'ourdou ainsi que leur vocabulaire commun. Vous y gagnez une base qui rendra la poésie persane plus accessible par la suite.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Quelle est la différence entre les deux formules ?</h3>
+                <p class="faq-a">La spécialisation seule (<span data-price="poetry"></span>) correspond au cours avancé B2 à C1. L'offre groupée (<span data-price="foundation_bundle"></span>) y ajoute les fondations complètes A1 à B1 : idéal si vous partez de plus près du début.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">L'accès est-il vraiment à vie ?</h3>
+                <p class="faq-a">Oui. Un seul paiement, un accès à vie, toutes les futures mises à jour comprises. Pas d'abonnement.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Choisissez votre voie</span>
+            <h2 class="section-title">Entrez dans la <em>tradition</em></h2>
+        </div>
+        <div class="pricing-duo">
+            <div class="price-card" data-animate>
+                <h3>Spécialisation Poésie</h3>
+                <p class="lvl">B2 à C1 · cours avancé</p>
+                <div class="amount"><span class="strike" data-price-strike="poetry"></span><span data-price="poetry"></span></div>
+                <div class="save" data-launch-label="poetry"></div>
+                <div class="save">Pour ceux qui ont déjà les bases</div>
+                <ul>
+                    <li>Vous lisez les ghazals sans aide en nastaliq</li>
+                    <li>Vous ressentez le mètre, la rime et le refrain</li>
+                    <li>Vous décryptez les images et les jeux de mots</li>
+                    <li>Lectures guidées des maîtres</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn outline" id="btn-spec" href="#">Obtenir la spécialisation</a>
+            </div>
+            <div class="price-card featured" data-animate>
+                <span class="price-ribbon">Meilleure offre · économisez <span data-price-save="foundation_bundle"></span></span>
+                <h3>Fondations + Poésie</h3>
+                <p class="lvl">A1 à B1 + B2 à C1 · le chemin complet</p>
+                <div class="amount"><span class="strike" data-price-strike="foundation_bundle"></span><span data-price="foundation_bundle"></span></div>
+                <div class="save">Tout, des bases au niveau avancé</div>
+                <ul>
+                    <li>Cours de fondations complet A1 à B1</li>
+                    <li>La spécialisation Poésie B2 à C1 complète</li>
+                    <li>Le nastaliq, du zéro absolu à l'aisance</li>
+                    <li>La forme, les images et les maîtres</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-final">
+        <div class="final-cta" data-animate>
+            <p class="final-urdu">شاعری کی زبان سیکھیں</p>
+            <h2>Les poètes vous attendent.</h2>
+            <p>Ghalib a écrit pour vous. Iqbal a rêvé pour vous. Faiz s'est battu pour vous. Mir a pleuré pour vous. Ils l'ont simplement écrit dans une langue que vous ne maîtrisez pas encore. Jusqu'à maintenant.</p>
+            <a class="hero-btn" href="#pricing">Atteignez un ourdou avancé</a>
+        </div>
+    </section>
+
+    <footer id="footer"></footer>
+
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'The Poets', href: '#poets' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var spec = document.getElementById('btn-spec');
+        var bundle = document.getElementById('btn-bundle');
+        if (spec && p.poetry) spec.href = p.poetry;
+        if (bundle && p.poetry_bundle) bundle.href = p.poetry_bundle;
+      })();
+    </script>
+    <script src="/poetry/poetry-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

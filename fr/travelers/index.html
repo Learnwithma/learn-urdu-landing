@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · Pour les voyageurs (B2 à C1)</title>
+    <meta name="description" content="Vous avez déjà les bases du voyage ? Atteignez un niveau avancé en ourdou et découvrez le vrai Pakistan et la vraie Inde. Une spécialisation B2 à C1 pour les voyageurs.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/travelers/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="voyage ourdou avancé, ourdou B2 C1 voyage, langue pour voyager au Pakistan, ourdou voyage en profondeur, marchander en ourdou au Pakistan, langue du vrai Pakistan">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour les voyageurs (B2 à C1)">
+    <meta property="og:description" content="Atteignez un niveau avancé en ourdou et découvrez le vrai Pakistan et la vraie Inde, au-delà du guide de voyage.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/travelers/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/travelers/og-travelers.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : l&#x27;ourdou pour les voyageurs (B2 à C1)">
+    <meta name="twitter:description" content="Atteignez un niveau avancé en ourdou et découvrez le vrai Pakistan et la vraie Inde.">
+    <meta name="twitter:image" content="https://learn-urdu.online/travelers/og-travelers.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour les voyageurs (B2 à C1)",
+  "description": "Une spécialisation avancée B2 à C1 pour ceux qui voyagent au Pakistan et en Inde. Dépassez le guide de voyage pour découvrir le vrai pays.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/travelers/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Avancé (B2 à C1)",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Travelers to Pakistan and India"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/travelers/travelers-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+
+    <style>
+      .prereq-banner {
+        max-width: 760px;
+        margin: 0 auto 40px;
+        background: rgba(212,168,83,0.08);
+        border: 1px solid rgba(212,168,83,0.4);
+        border-radius: 12px;
+        padding: 18px 22px;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .prereq-banner strong { color: #d4a853; }
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+    <link rel="stylesheet" href="/travelers/route-map.css">
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/travelers/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/travelers/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/travelers/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+
+    <div class="bg-layer">
+        <div class="bg-photo bg-photo-1" id="bg-photo-1"><img src="/travelers/departure.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-2" id="bg-photo-2"><img src="/travelers/bazaar.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-3" id="bg-photo-3"><img src="/travelers/mountains.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="bg-photo bg-photo-4" id="bg-photo-4"><img src="/travelers/local.jpg" alt="" loading="eager"><div class="bg-photo-overlay"></div></div>
+        <div class="orb orb-1" id="orb1"></div>
+        <div class="orb orb-2" id="orb2"></div>
+        <div class="orb orb-3" id="orb3"></div>
+        <div class="bg-pattern-islamic" id="bg-islamic"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:10%;left:8%">سفر</span>
+            <span class="cal-letter" style="top:30%;left:80%">راستہ</span>
+            <span class="cal-letter" style="top:50%;left:15%">پہاڑ</span>
+            <span class="cal-letter" style="top:20%;left:55%">بازار</span>
+            <span class="cal-letter" style="top:65%;left:70%">چائے</span>
+            <span class="cal-letter" style="top:40%;left:38%">دوست</span>
+            <span class="cal-letter" style="top:75%;left:50%">منزل</span>
+            <span class="cal-letter" style="top:55%;left:5%">مسافر</span>
+            <span class="cal-letter" style="top:85%;left:85%">خوش آمدید</span>
+        </div>
+    </div>
+
+    <nav id="navbar"></nav>
+
+    <section id="hero" class="section-hero">
+        <div class="hero-inner">
+            <p class="hero-tag">B2 à C1 · Pour les aventuriers et les explorateurs</p>
+            <h1 class="hero-title">
+                <span class="line">Ne vous contentez plus de vous débrouiller.</span> <span class="line">Allez <em>au fond des choses.</em></span>
+            </h1>
+            <p class="hero-subtitle">Vous savez déjà gérer l'essentiel sur la route. Atteignez maintenant l'aisance qui ouvre le vrai Pakistan : les longues conversations, les histoires, les invitations, ce pays qui n'existe qu'en ourdou.</p>
+            <a href="#pricing" class="hero-btn">Découvrez le vrai Pakistan</a>
+        </div>
+    </section>
+
+    <section id="problems" class="section">
+        <div class="section-content">
+            <div class="problem-grid">
+                <div class="problem-card" data-animate><div class="problem-emoji">🪧</div><h3>Vous lisez lentement et beaucoup vous échappe</h3><p>Vous déchiffrez les panneaux et les menus mais vous ne lisez pas couramment : les nuances vous échappent encore.</p></div>
+                <div class="problem-card" data-animate><div class="problem-emoji">🛺</div><h3>Vos conversations restent superficielles</h3><p>Vous savez commander et marchander mais vous ne tenez pas encore ces longues conversations détendues qui font d'un inconnu votre hôte.</p></div>
+                <div class="problem-card" data-animate><div class="problem-emoji">📱</div><h3>Vous saisissez des mots, pas des histoires</h3><p>Le récit du chauffeur de camion, l'histoire du chai wallah, les blagues locales : vous les devinez sans parvenir à les suivre jusqu'au bout.</p></div>
+                <div class="problem-card" data-animate><div class="problem-emoji">🚪</div><h3>Vous y êtes presque mais pas encore tout à fait</h3><p>Vous avez goûté au vrai Pakistan. Maintenant, vous voulez le vivre de l'intérieur, avec aisance, sans vous heurter à un plafond.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shift" class="section section-shift">
+        <div class="shift-content" data-animate>
+            <p class="shift-urdu">سفر</p>
+            <h2 class="shift-title">Et si le Pakistan <em>s'ouvrait pleinement</em> à vous ?</h2>
+            <p class="shift-subtitle">Lire d'un coup d'œil la destination du bus pour Hunza. Marchander à Anarkali comme un habitué. Passer une heure avec un chauffeur de camion sur la KKH à écouter toute sa vie. Le Pakistan que les guides ne peuvent pas vous montrer, celui qui ne s'ouvre qu'à ceux qui parlent couramment ourdou.</p>
+        </div>
+    </section>
+
+    <section id="journey" class="section">
+        <div class="section-header" data-animate><span class="section-tag">Votre boîte à outils avancée</span><h2 class="section-title">Ce que vous allez <em>maîtriser</em></h2></div>
+        <div class="journey-grid">
+            <div class="journey-card" data-animate><div class="journey-icon">🗺️</div><h3>Lire couramment sur la route</h3><p>Lisez panneaux, menus et affiches d'un coup d'œil, sans déchiffrer. Parcourez le pays comme si lire allait de soi.</p></div>
+            <div class="journey-card" data-animate><div class="journey-icon">💬</div><h3>Tenir de longues conversations</h3><p>Dépassez les simples échanges pratiques pour entrer dans la vraie discussion : opinions, histoires, débat, humour. Devenez l'étranger à qui les habitants se confient vraiment.</p></div>
+            <div class="journey-card" data-animate><div class="journey-icon">🤝</div><h3>Mériter les invitations</h3><p>Le chai, le dîner, le « venez voir mon village ». Tout cela s'offre à ceux qui savent vraiment converser, pas seulement commander.</p></div>
+            <div class="journey-card" data-animate><div class="journey-icon">ثقافت</div><h3>Comprendre la culture</h3><p>Politique, histoire, religion, fierté régionale. Parlez de ce qui compte pour les habitants, à leur manière.</p></div>
+        </div>
+    </section>
+
+    <section id="regions" class="section">
+        <div class="section-header" data-animate><span class="section-tag">Un pays, plusieurs mondes</span><h2 class="section-title">Cinq régions, une <em>langue</em></h2></div>
+        <p class="regions-intro" data-animate>Le Pakistan s'étend des déserts aux sommets de 8 000 m, des civilisations antiques aux mégapoles. L'ourdou est le fil qui les relie tous.</p>
+        <div class="regions-grid">
+            <div class="region-card" data-animate><div class="region-header"><span class="region-name">Gilgit-Baltistan et Hunza</span><span class="region-urdu">شمال</span></div><p>La route du Karakoram. Les treks vers le camp de base du K2. La vallée de la Hunza. L'altitude, les abricots et les gens les plus accueillants de la terre.</p><div class="region-tags"><span>KKH</span><span>Trekking</span><span>Montagnes</span></div></div>
+            <div class="region-card" data-animate><div class="region-header"><span class="region-name">Pendjab et Lahore</span><span class="region-urdu">پنجاب</span></div><p>L'héritage moghol, la capitale gastronomique. Le bazar d'Anarkali, la mosquée Badshahi, la cérémonie de la frontière de Wagah.</p><div class="region-tags"><span>Gastronomie</span><span>Histoire</span><span>Bazars</span></div></div>
+            <div class="region-card" data-animate><div class="region-header"><span class="region-name">Sindh et Karachi</span><span class="region-urdu">سندھ</span></div><p>La mégapole du Pakistan et Mohenjo-daro. La cuisine de rue de Karachi, la plage de Clifton, le chaos et la beauté de 20 millions d'habitants.</p><div class="region-tags"><span>Urbain</span><span>Littoral</span><span>Antique</span></div></div>
+            <div class="region-card" data-animate><div class="region-header"><span class="region-name">KPK et Peshawar</span><span class="region-urdu">سرحد</span></div><p>La frontière. La vieille ville de Peshawar, la vallée de Swat, Chitral. Ici, le pachto se parle aux côtés de l'ourdou.</p><div class="region-tags"><span>Frontière</span><span>Culture</span><span>Montagnes</span></div></div>
+            <div class="region-card" data-animate><div class="region-header"><span class="region-name">Baloutchistan</span><span class="region-urdu">بلوچستان</span></div><p>Le Far West du Pakistan. Quetta, la côte du Makran, le parc national de Hingol. Entièrement hors des sentiers battus.</p><div class="region-tags"><span>Désert</span><span>Isolé</span><span>Aventure</span></div></div>
+        </div>
+    </section>
+
+    <section id="route" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Un voyage, 45 leçons</span>
+            <h2 class="section-title">Suivez l'<em>itinéraire</em></h2>
+        </div>
+        <p class="regions-intro" data-animate>Ce cours est un seul et même voyage. Vous atterrissez à Karachi à minuit dans la leçon 1 et vous vous tenez au col de Khunjerab, à 4 700 mètres d'altitude, à la leçon 42. Chaque étape de cette carte est une leçon que vous vivrez en ourdou.</p>
+        <div class="route-wrap" data-animate>
+            <svg class="route-map-svg" viewBox="0 0 700 660" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map of Pakistan showing the course itinerary from Karachi to the Khunjerab Pass">
+                <path class="route-country" d="M44 557 L84 492 L36 437 L44 400 L72 363 L224 336 L248 276 L344 248 L368 152 L420 110 L436 41 L476 23 L520 18 L556 5 L588 14 L608 32 L652 78 L648 87 L608 120 L532 133 L544 175 L584 230 L552 244 L556 290 L524 363 L448 432 L384 432 L396 534 L324 616 L292 607 L252 575 L232 570 L132 566 L44 557 Z"/>
+                <path class="route-path-glow" d="M252 572 L289 577 L298 459 L286 500 L431 327 L487 307 L546 264 L494 166 L435 151 L466 116 L544 63 L558 45 L589 21 L558 45 L597 92"/>
+                <path id="routeLine" class="route-path" d="M252 572 L289 577 L298 459 L286 500 L431 327 L487 307 L546 264 L494 166 L435 151 L466 116 L544 63 L558 45 L589 21 L558 45 L597 92"/>
+                <g id="routeStops">
+                    <g class="route-stop is-capstone" transform="translate(252,572)" data-city="Karachi" data-lessons="Lessons 1 to 6 and 11 · Module 1">
+                        <circle class="halo" r="6"/><circle class="dot" r="6"/>
+                        <text x="-12" y="24" text-anchor="end">Karachi</text>
+                    </g>
+                    <g class="route-stop" transform="translate(289,577)" data-city="Thatta" data-lessons="Lesson 7 · The Makli Necropolis">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text class="minor" x="12" y="18">Thatta</text>
+                    </g>
+                    <g class="route-stop" transform="translate(298,459)" data-city="Mohenjo-daro" data-lessons="Lesson 8 · Talking to Five Thousand Years">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text x="14" y="4">Mohenjo-daro</text>
+                    </g>
+                    <g class="route-stop" transform="translate(286,500)" data-city="Sehwan Sharif" data-lessons="Lesson 9 · The Dhamaal">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text class="minor" x="-12" y="4" text-anchor="end">Sehwan Sharif</text>
+                    </g>
+                    <g class="route-stop" transform="translate(431,327)" data-city="Multan" data-lessons="Lessons 13 and 14 · Saints, halwa and blue pottery">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text x="-12" y="4" text-anchor="end">Multan</text>
+                    </g>
+                    <g class="route-stop" transform="translate(487,307)" data-city="Harappa" data-lessons="Lesson 15 · The Detour">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text class="minor" x="6" y="22">Harappa</text>
+                    </g>
+                    <g class="route-stop is-capstone" transform="translate(546,264)" data-city="Lahore" data-lessons="Lessons 16 to 22 and 45 · Modules 2 and 4">
+                        <circle class="halo" r="6"/><circle class="dot" r="6"/>
+                        <text x="14" y="5">Lahore</text>
+                    </g>
+                    <g class="route-stop" transform="translate(494,166)" data-city="Islamabad" data-lessons="Lessons 23 to 26 · Capital and Taxila">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text x="14" y="14">Islamabad</text>
+                    </g>
+                    <g class="route-stop is-capstone" transform="translate(435,151)" data-city="Peshawar" data-lessons="Lessons 28, 29 and 33 · Module 3 capstone">
+                        <circle class="halo" r="6"/><circle class="dot" r="6"/>
+                        <text x="-12" y="5" text-anchor="end">Peshawar</text>
+                    </g>
+                    <g class="route-stop" transform="translate(466,116)" data-city="Swat" data-lessons="Lessons 30 to 32 · Valley, lift and the Khan">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text x="-12" y="-6" text-anchor="end">Swat</text>
+                    </g>
+                    <g class="route-stop" transform="translate(544,63)" data-city="Gilgit" data-lessons="Lessons 34 to 37 · The KKH begins">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text class="minor" x="-12" y="14" text-anchor="end">Gilgit</text>
+                    </g>
+                    <g class="route-stop" transform="translate(558,45)" data-city="Hunza" data-lessons="Lessons 38 to 41 · The Apricot Kingdom">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text x="-14" y="-8" text-anchor="end">Hunza</text>
+                    </g>
+                    <g class="route-stop is-capstone" transform="translate(589,21)" data-city="Khunjerab Pass" data-lessons="Lesson 42 · The Top of the World, 4,700 m">
+                        <circle class="halo" r="6"/><circle class="dot" r="6"/>
+                        <text x="-70" y="-6" text-anchor="end">Khunjerab</text>
+                    </g>
+                    <g class="route-stop" transform="translate(597,92)" data-city="Skardu" data-lessons="Lesson 43 · Gateway to K2">
+                        <circle class="halo" r="5"/><circle class="dot" r="5"/>
+                        <text x="12" y="14">Skardu</text>
+                    </g>
+                </g>
+            </svg>
+            <div class="route-tooltip" id="routeTooltip"></div>
+        </div>
+        <div class="route-legend" data-animate>
+            <span><b>M1</b>Sindh : l'arrivée</span> <span><b>M2</b>Pendjab : bazars et poètes</span> <span><b>M3</b>Capitale et frontière</span> <span><b>M4</b>Le toit du monde</span>
+        </div>
+        <p class="route-stats" data-animate>14 étapes · 4 modules · du niveau de la mer à 4 700 mètres · une langue</p>
+    </section>
+
+    <section id="inside" class="section">
+        <div class="section-header" data-animate><span class="section-tag">La spécialisation</span><h2 class="section-title">Un parcours avancé : B2 à <em>C1</em></h2></div>
+        <div class="prereq-banner">
+            Il s'agit d'une spécialisation avancée. Elle suppose que vous avez déjà les bases (A1 à B1), acquises en voyage, dans la vie ou grâce à notre <strong>cours de fondations</strong>. Vous débutez en ourdou ? Choisissez l'offre groupée ci-dessous : les fondations sont incluses.
+        </div>
+        <div class="modules-grid">
+            <div class="module-card" data-animate><div class="module-level">Module 1</div><h3>À l'aise sur la route</h3><ul><li>Lire panneaux et menus d'un coup d'œil</li><li>Comprendre l'ourdou parlé rapide</li><li>Accents régionaux et argot</li><li>Actualités, annonces et réseaux sociaux</li><li>Fini le déchiffrage</li></ul></div>
+            <div class="module-card" data-animate><div class="module-level">Module 2</div><h3>De vraies conversations</h3><ul><li>De longues conversations détendues avec les habitants</li><li>Opinions, débat et humour</li><li>Raconter et écouter en profondeur</li><li>Gagner la confiance et les invitations</li><li>Parler naturellement, sans réciter</li></ul></div>
+            <div class="module-card" data-animate><div class="module-level">Module 3</div><h3>Culture et profondeur</h3><ul><li>Histoire, politique et religion</li><li>Fierté et identité régionales</li><li>Lire des récits et de la poésie du pays</li><li>Les sujets sensibles, abordés avec tact</li><li>Parler comme quelqu'un du pays</li></ul></div>
+            <div class="module-card" data-animate><div class="module-level">Module 4</div><h3>Régions et passerelle</h3><ul><li>Vocabulaire avancé des Territoires du Nord</li><li>Lahore, Karachi, KPK en profondeur</li><li>Marchandage et négociation avancés</li><li>Au-delà de la frontière : un ourdou courant en Inde</li><li>Aller là où les touristes n'arrivent jamais</li></ul></div>
+        </div>
+    </section>
+
+    <section id="phrases" class="section">
+        <div class="section-header" data-animate><span class="section-tag">Un aperçu du contenu</span><h2 class="section-title">Des phrases qui <em>changent tout</em></h2></div>
+        <div class="phrases-grid">
+            <div class="phrase-card" data-animate><p class="phrase-urdu">یہ کتنے کا ہے؟</p><p class="phrase-roman">Yeh kitne ka hai?</p><p class="phrase-en">Combien ça coûte ?</p></div>
+            <div class="phrase-card" data-animate><p class="phrase-urdu">بس اڈا کہاں ہے؟</p><p class="phrase-roman">Bus adda kahan hai?</p><p class="phrase-en">Où est la gare routière ?</p></div>
+            <div class="phrase-card" data-animate><p class="phrase-urdu">بھائی، تھوڑا کم کرو</p><p class="phrase-roman">Bhai, thora kam karo</p><p class="phrase-en">Mon frère, baissez un peu le prix</p></div>
+            <div class="phrase-card" data-animate><p class="phrase-urdu">کھانا بہت مزیدار ہے</p><p class="phrase-roman">Khana bohat mazaydar hai</p><p class="phrase-en">Le repas est délicieux</p></div>
+            <div class="phrase-card" data-animate><p class="phrase-urdu">ہنزہ جانے والی بس کون سی ہے؟</p><p class="phrase-roman">Hunza jane wali bus kaun si hai?</p><p class="phrase-en">Quel bus va à Hunza ?</p></div>
+            <div class="phrase-card" data-animate><p class="phrase-urdu">میں آپ کا ملک بہت پسند کرتا ہوں</p><p class="phrase-roman">Main aap ka mulk bohat pasand karta hoon</p><p class="phrase-en">J'adore votre pays</p></div>
+        </div>
+    </section>
+
+    <section id="beyond" class="section">
+        <div class="section-header" data-animate><span class="section-tag">Ce qu'un ourdou avancé vous ouvre</span><h2 class="section-title">Au-delà du <em>guide de voyage</em></h2></div>
+        <div class="beyond-grid">
+            <div class="beyond-item" data-animate><h3>Des invitations introuvables sur Google</h3><p>« Venez prendre le chai chez moi. » « Restez dans notre village ce soir. » « Laissez-moi vous montrer le vrai Lahore. » Ces invitations s'offrent à ceux qui savent vraiment converser.</p></div>
+            <div class="beyond-item" data-animate><h3>Les vrais prix</h3><p>Avec un ourdou courant, la taxe pour étrangers disparaît. Ce pashmina à 2 000 roupies passe à 600. Cette chambre d'hôtel vous est proposée « au tarif local ». Votre voyage coûte moitié moins cher.</p></div>
+            <div class="beyond-item" data-animate><h3>Les histoires de la route</h3><p>Le chauffeur de camion qui a franchi 200 fois le col de Khunjerab. Le chai wallah qui se souvient du temps où Swat était en paix. Leurs histoires ne s'ouvrent qu'à ceux qui parlent couramment ourdou.</p></div>
+            <div class="beyond-item" data-animate><h3>Des lieux que les touristes ne voient jamais</h3><p>La cascade cachée que le guide ne connaît pas. Le restaurant familial sans enseigne en anglais. L'ourdou est la carte du Pakistan qui n'existe pas en ligne.</p></div>
+        </div>
+    </section>
+
+    <section id="transformation" class="section">
+        <div class="section-header" data-animate><span class="section-tag">La différence</span><h2 class="section-title">Se débrouiller ou être <em>à l'aise</em></h2></div>
+        <div class="before-after">
+            <div class="ba-column ba-before" data-animate><h3 class="ba-label">Se débrouiller</h3><ul><li>Lit les panneaux lentement, sans les nuances</li><li>Gère les prix mais pas les vraies discussions</li><li>Suit des recommandations, pas des histoires</li><li>Saisit des mots, perd le sens</li><li>Mange bien mais reste en surface</li><li>Goûte au Pakistan. Ne le vit pas.</li></ul></div>
+            <div class="ba-divider" data-animate><div class="ba-arrow">→</div></div>
+            <div class="ba-column ba-after" data-animate><h3 class="ba-label">Voyageur à l'aise</h3><ul><li>Lit tout d'un coup d'œil</li><li>Tient de longues conversations détendues</li><li>Écoute et raconte des histoires entières</li><li>Comprend les blagues, l'histoire et la fierté</li><li>Va là où seul l'ourdou peut mener</li><li>Quitte le Pakistan avec des amis, pas seulement des photos.</li></ul></div>
+        </div>
+    </section>
+
+    <section id="india" class="section">
+        <div class="india-block" data-animate><span class="section-tag">Deux pays, une langue</span><h2 class="section-title">Valable aussi en <em>Inde</em></h2><p class="india-text">À l'oral, l'ourdou et le hindi se comprennent mutuellement. Avec un ourdou courant, vous pouvez vous repérer à Chandni Chowk à Delhi, explorer la culture nawabi de Lucknow, suivre en gourmand la route du biryani à Hyderabad et tisser des liens dans tout le nord de l'Inde. Deux pays pour le prix d'une seule spécialisation.</p></div>
+    </section>
+
+    <section id="faq" class="section">
+        <div class="section-header" data-animate><span class="section-tag">Questions</span><h2 class="section-title">Avant de <em>faire vos bagages</em></h2></div>
+        <div class="faq-list">
+            <div class="faq-item" data-animate><h3 class="faq-q">Je me débrouille déjà en ourdou. Est-ce pour moi ?</h3><p class="faq-a">Tout à fait. Cette spécialisation avancée vous emmène des bases de survie à une lecture fluide et à de vraies conversations approfondies : le niveau qui ouvre le pays.</p></div>
+            <div class="faq-item" data-animate><h3 class="faq-q">Dois-je d'abord suivre le cours de fondations ?</h3><p class="faq-a">Il s'agit d'une spécialisation avancée B2 à C1 : elle suppose les bases A1 à B1. Si vous avez voyagé et appris l'ourdou sur le terrain, vous les avez peut-être déjà. Sinon, choisissez l'offre groupée ci-dessous, qui comprend l'intégralité des fondations A1 à B1.</p></div>
+            <div class="faq-item" data-animate><h3 class="faq-q">Est-ce que cela fonctionne aussi en Inde ?</h3><p class="faq-a">Oui. À l'oral, l'ourdou et le hindi se comprennent mutuellement. Vous serez compris dans tout le Pakistan et dans la majeure partie du nord de l'Inde.</p></div>
+            <div class="faq-item" data-animate><h3 class="faq-q">Puis-je accéder aux leçons hors ligne ?</h3><p class="faq-a">Des supports téléchargeables sont inclus. Enregistrez-les sur votre téléphone avant de partir. Pas besoin de Wi-Fi en montagne.</p></div>
+            <div class="faq-item" data-animate><h3 class="faq-q">Quelle est la différence entre les deux formules ?</h3><p class="faq-a">La spécialisation seule (<span data-price="travelers"></span>) correspond au cours avancé B2 à C1. L'offre groupée (<span data-price="foundation_bundle"></span>) y ajoute l'intégralité des fondations A1 à B1 : idéal si vous en êtes plutôt à vos débuts.</p></div>
+            <div class="faq-item" data-animate><h3 class="faq-q">L'accès est-il vraiment à vie ?</h3><p class="faq-a">Oui. Un seul paiement, un accès à vie, toutes les futures mises à jour comprises. Pas d'abonnement.</p></div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <div class="section-header" data-animate><span class="section-tag">Choisissez votre voie</span><h2 class="section-title">Mettez la <em>langue</em> dans vos bagages</h2></div>
+        <div class="pricing-duo">
+            <div class="price-card" data-animate>
+                <h3>Spécialisation Voyageurs</h3>
+                <p class="lvl">B2 à C1 · cours avancé</p>
+                <div class="amount"><span class="strike" data-price-strike="travelers"></span><span data-price="travelers"></span></div>
+                <div class="save" data-launch-label="travelers"></div>
+                <div class="save">Pour ceux qui ont déjà les bases</div>
+                <ul>
+                    <li>Lire couramment sur la route</li>
+                    <li>Tenir de longues et vraies conversations</li>
+                    <li>Mériter les invitations des habitants</li>
+                    <li>Modules régionaux et passerelle vers l'Inde</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn outline" id="btn-spec" href="#">Obtenir la spécialisation</a>
+            </div>
+            <div class="price-card featured" data-animate>
+                <span class="price-ribbon">Meilleure offre · économisez <span data-price-save="foundation_bundle"></span></span>
+                <h3>Fondations + Voyageurs</h3>
+                <p class="lvl">A1 à B1 + B2 à C1 · le chemin complet</p>
+                <div class="amount"><span class="strike" data-price-strike="foundation_bundle"></span><span data-price="foundation_bundle"></span></div>
+                <div class="save">Tout, des bases au niveau avancé</div>
+                <ul>
+                    <li>Cours de fondations complet A1 à B1</li>
+                    <li>La spécialisation Voyageurs complète, B2 à C1</li>
+                    <li>Le nastaliq, du zéro absolu à l'aisance</li>
+                    <li>Modules régionaux et passerelle vers l'Inde</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-final">
+        <div class="final-cta" data-animate>
+            <p class="final-urdu">سفر کی زبان سیکھیں</p>
+            <h2>La route vous attend.</h2>
+            <p>Tous les voyageurs revenus du Pakistan disent la même chose : « J'aurais aimé apprendre davantage l'ourdou. » Ne soyez pas celui qui regrette. Soyez celui qui est allé jusqu'au bout.</p>
+            <a class="hero-btn" href="#pricing">Découvrez le vrai Pakistan</a>
+        </div>
+    </section>
+
+    <footer id="footer"></footer>
+
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'Regions', href: '#regions' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var spec = document.getElementById('btn-spec');
+        var bundle = document.getElementById('btn-bundle');
+        if (spec && p.travelers) spec.href = p.travelers;
+        if (bundle && p.travelers_bundle) bundle.href = p.travelers_bundle;
+      })();
+    </script>
+    <script src="/travelers/route-map.js"></script>
+    <script src="/travelers/travelers-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · L'ourdou pour les enfants (cours particuliers en direct)</title>
+    <meta name="description" content="Des cours particuliers d&#x27;ourdou ludiques et bienveillants pour les enfants jusqu&#x27;à 12 ans, avec Maria. Aidez votre enfant à lire, écrire et parler la langue de ses racines. Cours donnés en anglais.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/kids/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="ourdou pour enfants, cours d&#x27;ourdou pour enfants, apprendre l&#x27;ourdou enfant, professeur d&#x27;ourdou en ligne enfants, cours d&#x27;ourdou enfants, langue d&#x27;origine enfants">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour les enfants (cours particuliers en direct)">
+    <meta property="og:description" content="Des cours particuliers d&#x27;ourdou ludiques et bienveillants pour les enfants jusqu&#x27;à 12 ans, avec Maria. Cours donnés en anglais.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/kids/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : l&#x27;ourdou pour les enfants">
+    <meta name="twitter:description" content="Des cours particuliers d&#x27;ourdou ludiques et bienveillants pour les enfants, avec Maria.">
+    <meta name="twitter:image" content="https://learn-urdu.online/og-image.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour les enfants (cours particuliers en direct)",
+  "description": "Des cours particuliers d'ourdou en direct, ludiques et bienveillants, pour les enfants jusqu'à 12 ans, donnés par Maria, professeure d'ourdou diplômée.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/kids/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Children up to 12"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Baloo+2:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --k-bg: #fff8ef;
+        --k-bg2: #fff0e0;
+        --k-ink: #3a2e22;
+        --k-sun: #ffb22e;
+        --k-coral: #ff6b6b;
+        --k-teal: #2ec4b6;
+        --k-purple: #7c5cff;
+        --mascot-accent: #ff6b6b;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: 'Outfit', sans-serif; background: var(--k-bg); color: var(--k-ink); overflow-x: hidden; line-height: 1.6; }
+      h1, h2, h3 { font-family: 'Baloo 2', cursive; line-height: 1.15; }
+      #navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 900; display: flex; align-items: center; justify-content: space-between; padding: 16px 5%; transition: all .3s; }
+      #navbar.scrolled { background: rgba(255,248,239,0.95); box-shadow: 0 4px 20px rgba(0,0,0,0.06); backdrop-filter: blur(8px); }
+      .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--k-ink); }
+      .nav-logo .logo-urdu { font-family: 'Noto Nastaliq Urdu', serif; font-size: 1.4rem; color: var(--k-coral); }
+      .nav-logo .logo-text { font-family: 'Baloo 2', cursive; font-weight: 800; font-size: 1.25rem; }
+      .nav-links { display: flex; align-items: center; gap: 26px; }
+      .nav-links a { text-decoration: none; color: var(--k-ink); font-weight: 600; font-size: 0.98rem; }
+      .nav-links a:hover { color: var(--k-coral); }
+      .nav-cta { background: var(--k-sun); color: #fff !important; padding: 10px 20px; border-radius: 999px; }
+      .mobile-menu-btn { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; }
+      .mobile-menu-btn span { width: 26px; height: 3px; background: var(--k-ink); border-radius: 3px; transition: all .3s; }
+      @media (max-width: 880px) {
+        .nav-links {
+          position: fixed;
+          top: 64px; left: 0; right: 0;
+          flex-direction: column;
+          background: var(--k-bg);
+          padding: 20px;
+          gap: 16px;
+          transform: translateY(-150%);
+          transition: transform .3s;
+          box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+          max-height: calc(100vh - 64px);
+          max-height: calc(100dvh - 64px);
+          overflow-y: auto;
+          -webkit-overflow-scrolling: touch;
+        }
+        .nav-links.open { transform: translateY(0); }
+        .mobile-menu-btn { display: flex; }
+        /* backdrop-filter casse le position:fixed des enfants :
+           on le coupe sur mobile, le fond rgba à 0.95 suffit */
+        #navbar.scrolled {
+          backdrop-filter: none;
+          -webkit-backdrop-filter: none;
+        }
+      }
+      .wrap { max-width: 1100px; margin: 0 auto; padding: 0 5%; }
+      .k-hero { padding: 150px 0 90px; background: radial-gradient(circle at 75% 25%, var(--k-bg2), var(--k-bg)); position: relative; overflow: hidden; }
+      .k-hero-inner { max-width: 760px; }
+      .k-tag { display: inline-block; background: var(--k-teal); color: #fff; font-weight: 700; padding: 7px 16px; border-radius: 999px; font-size: 0.9rem; margin-bottom: 20px; }
+      .k-hero h1 { font-size: clamp(2.5rem, 5.5vw, 4rem); font-weight: 800; margin-bottom: 20px; }
+      .k-hero h1 .hl { color: var(--k-coral); }
+      .k-hero .lead { font-size: 1.2rem; max-width: 560px; margin-bottom: 30px; color: #5d4f40; }
+      .k-hero-urdu { font-family: 'Noto Nastaliq Urdu', serif; font-size: 2rem; color: var(--k-coral); margin-bottom: 24px; line-height: 2; }
+      .k-blob { position: absolute; border-radius: 50%; opacity: 0.4; z-index: 0; }
+      .k-blob.b1 { width: 160px; height: 160px; background: var(--k-sun); top: 12%; right: 8%; }
+      .k-blob.b2 { width: 110px; height: 110px; background: var(--k-teal); bottom: 16%; right: 22%; }
+      .k-blob.b3 { width: 70px; height: 70px; background: var(--k-purple); top: 40%; right: 40%; }
+      .k-btn { display: inline-block; background: var(--k-coral); color: #fff; font-family: 'Baloo 2', cursive; font-weight: 700; font-size: 1.1rem; padding: 15px 34px; border-radius: 999px; text-decoration: none; box-shadow: 0 10px 24px rgba(255,107,107,0.35); transition: transform .2s; cursor: pointer; border: none; }
+      .k-btn:hover { transform: translateY(-3px) scale(1.02); }
+      .k-btn.sun { background: var(--k-sun); box-shadow: 0 10px 24px rgba(255,178,46,0.4); }
+      .k-btn.outline { background: transparent; color: var(--k-coral); border: 2px solid var(--k-coral); box-shadow: none; }
+      .k-trial-note { display: block; margin-top: 14px; font-size: 0.95rem; color: var(--k-teal); font-weight: 700; }
+      .k-btn-row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+      .k-sec { padding: 72px 0; position: relative; }
+      .k-sec h2 { font-size: clamp(1.9rem, 4vw, 2.7rem); text-align: center; margin-bottom: 12px; }
+      .k-sec h2 .hl { color: var(--k-coral); }
+      .k-sec .sub { text-align: center; max-width: 580px; margin: 0 auto 46px; color: #6b5d4d; font-size: 1.08rem; }
+      .k-maryam { background: #fff; }
+      .k-maryam-card { max-width: 820px; margin: 0 auto; background: var(--k-bg2); border-radius: 28px; padding: 44px; }
+      .k-maryam-card h3 { font-size: 1.9rem; color: var(--k-coral); margin-bottom: 14px; }
+      .k-maryam-card p { color: #5d4f40; margin-bottom: 14px; font-size: 1.05rem; }
+      .k-badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+      .k-badge { display: inline-flex; align-items: center; gap: 7px; background: #fff; border: 2px solid var(--k-sun); color: var(--k-ink); font-weight: 700; padding: 8px 15px; border-radius: 999px; font-size: 0.9rem; }
+      .k-badge svg { width: 17px; height: 17px; }
+      .k-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+      .k-card { background: #fff; border-radius: 22px; padding: 30px 28px; box-shadow: 0 8px 24px rgba(0,0,0,0.05); transition: transform .2s; }
+      .k-card:hover { transform: translateY(-6px); }
+      .k-card .ic { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+      .k-card .ic svg { width: 28px; height: 28px; stroke: #fff; }
+      .k-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+      .k-card p { color: #6b5d4d; font-size: 0.98rem; }
+      .ic-coral { background: var(--k-coral); }
+      .ic-teal { background: var(--k-teal); }
+      .ic-sun { background: var(--k-sun); }
+      .ic-purple { background: var(--k-purple); }
+      .k-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+      .k-step { text-align: center; padding: 24px; }
+      .k-step .num { width: 56px; height: 56px; border-radius: 50%; background: var(--k-teal); color: #fff; font-family: 'Baloo 2', cursive; font-weight: 800; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+      .k-step h3 { font-size: 1.15rem; margin-bottom: 6px; }
+      .k-step p { color: #6b5d4d; font-size: 0.95rem; }
+      .k-parents { background: var(--k-purple); color: #fff; border-radius: 28px; padding: 48px 40px; }
+      .k-parents h2 { color: #fff; }
+      .k-parents h2 .hl { color: var(--k-sun); }
+      .k-parents .sub { color: rgba(255,255,255,0.85); }
+      .k-parents .k-card { background: rgba(255,255,255,0.1); box-shadow: none; }
+      .k-parents .k-card h3 { color: #fff; }
+      .k-parents .k-card p { color: rgba(255,255,255,0.85); }
+      .k-parents .k-card .ic { background: rgba(255,255,255,0.18); }
+      .k-faq-item { background: #fff; border-radius: 18px; padding: 22px 26px; margin-bottom: 14px; box-shadow: 0 6px 18px rgba(0,0,0,0.04); }
+      .k-faq-item h3 { font-size: 1.12rem; color: var(--k-coral); margin-bottom: 6px; }
+      .k-faq-item p { color: #6b5d4d; }
+      .k-final { text-align: center; padding: 84px 0; background: radial-gradient(circle at 50% 0%, var(--k-bg2), var(--k-bg)); }
+      .k-final .urdu { font-family: 'Noto Nastaliq Urdu', serif; font-size: 2rem; color: var(--k-coral); margin-bottom: 18px; line-height: 2; }
+      .k-final h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 16px; }
+      .k-final p { max-width: 520px; margin: 0 auto 28px; color: #6b5d4d; }
+      /* ============================================================
+         MOBILE OPTIMISATIONS — max-width: 640px
+         ============================================================ */
+      @media (max-width: 640px) {
+        .nav-links a {
+          min-height: 44px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          font-size: 1.05rem;
+        }
+        .mobile-menu-btn {
+          padding: 8px;
+        }
+        .k-hero {
+          padding: 108px 0 60px;
+        }
+        .k-hero h1 {
+          font-size: 2rem;
+          margin-bottom: 16px;
+        }
+        .k-hero-urdu {
+          font-size: 1.5rem;
+          margin-bottom: 18px;
+        }
+        .k-hero .lead {
+          font-size: 1rem;
+          margin-bottom: 26px;
+        }
+        .k-blob.b1 { display: none; }
+        .k-blob.b3 { display: none; }
+        .k-blob.b2 {
+          width: 70px;
+          height: 70px;
+          right: 6%;
+          bottom: 10%;
+        }
+        .k-btn {
+          display: block;
+          width: 100%;
+          text-align: center;
+          padding: 16px 24px;
+          font-size: 1.05rem;
+        }
+        .k-btn-row { flex-direction: column; }
+        .k-trial-note {
+          text-align: center;
+        }
+        .k-sec {
+          padding: 50px 0;
+        }
+        .k-sec .sub {
+          margin-bottom: 32px;
+          font-size: 1rem;
+        }
+        .k-grid {
+          grid-template-columns: 1fr;
+        }
+        .k-steps {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        .k-card {
+          padding: 24px 20px;
+        }
+        .k-step {
+          padding: 16px 12px;
+        }
+        .k-maryam-card {
+          padding: 28px 20px;
+          border-radius: 20px;
+        }
+        .k-maryam-card h3 {
+          font-size: 1.5rem;
+        }
+        .k-maryam-card p {
+          font-size: 1rem;
+        }
+        .k-badge {
+          font-size: 0.82rem;
+          padding: 7px 12px;
+        }
+        .k-parents {
+          padding: 32px 20px;
+          border-radius: 20px;
+        }
+        .k-faq-item {
+          padding: 18px 18px;
+        }
+        .k-final {
+          padding: 60px 0;
+        }
+        .k-final .urdu {
+          font-size: 1.5rem;
+        }
+      }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/kids/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/kids/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/kids/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+    <nav id="navbar"></nav>
+    <section class="k-hero">
+        <span class="k-blob b1"></span>
+        <span class="k-blob b2"></span>
+        <span class="k-blob b3"></span>
+        <div class="wrap">
+            <div class="k-hero-inner">
+                <span class="k-tag">Cours particuliers en direct · En anglais · Jusqu'à 12 ans</span>
+                <h1>Faites aimer l'<span class="hl">ourdou</span> à votre enfant</h1>
+                <p class="k-hero-urdu">آؤ اردو سیکھیں</p>
+                <p class="lead">Des cours particuliers ludiques et bienveillants avec Maria, une professeure d'ourdou douce et diplômée. Votre enfant apprend à lire, écrire et parler la langue de sa famille, une leçon joyeuse après l'autre. Les cours sont donnés en anglais.</p>
+                <a href="#book" class="k-btn">Réservez un cours</a>
+                <span class="k-trial-note">Commencez par un cours d'essai à tarif réduit</span>
+            </div>
+        </div>
+    </section>
+    <section class="k-sec">
+        <div class="wrap">
+            <h2>Pourquoi l'ourdou pour <span class="hl">votre enfant ?</span></h2>
+            <p class="sub">Une langue est un cadeau pour la vie. Voici ce que votre enfant y gagne.</p>
+            <div class="k-grid">
+                <div class="k-card">
+                    <div class="ic ic-coral"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3>Parler avec ses grands-parents</h3><p>De vraies conversations avec nana, nani, dada, dadi. Ce lien que seule leur propre langue peut créer.</p>
+                </div>
+                <div class="k-card">
+                    <div class="ic ic-teal"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+                    <h3>Lire et écrire</h3><p>La belle écriture nastaliq, apprise pas à pas, comme un jeu et non comme un devoir.</p>
+                </div>
+                <div class="k-card">
+                    <div class="ic ic-sun"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+                    <h3>Garder ses racines</h3><p>Grandir à l'étranger ne veut pas dire perdre son héritage. L'ourdou garde votre enfant relié à ce qu'il est.</p>
+                </div>
+                <div class="k-card">
+                    <div class="ic ic-purple"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2z"/></svg></div>
+                    <h3>Un esprit plus vif</h3><p>Les enfants bilingues développent une meilleure mémoire, une meilleure concentration et savent mieux résoudre les problèmes. Une deuxième langue est un cadeau pour la vie.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="k-sec k-maryam">
+        <div class="wrap">
+            <h2>Voici <span class="hl">Maria</span></h2>
+            <p class="sub">La guide douce et patiente de votre enfant vers la langue ourdoue.</p>
+            <div class="k-maryam-card">
+                <h3>Assalam o Alaikum, je suis Maria !</h3>
+                <p>Je suis professeure d'ourdou diplômée, titulaire d'un master d'ourdou, avec 10 ans d'expérience dans l'enseignement. L'ourdou et le pendjabi sont mes langues maternelles, tout droit venues du cœur du Pendjab.</p>
+                <p>J'adore enseigner aux enfants. Mes cours sont chaleureux, patients et remplis de petits jeux, d'histoires et de chansons, pour que votre enfant attende chaque cours avec impatience. Nous avançons à son rythme et nous fêtons ensemble chaque petite victoire.</p>
+                <div class="k-badges">
+                    <span class="k-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#ffb22e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Master d'ourdou</span>
+                    <span class="k-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#ffb22e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>10 ans d'enseignement</span>
+                    <span class="k-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#ffb22e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>Adore enseigner aux enfants</span>
+                    <span class="k-badge"><svg viewBox="0 0 24 24" fill="none" stroke="#ffb22e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h12M9 3v2M11 5c0 5-3 8-8 9M5 9c2 3 5 5 9 6M14 19l4-9 4 9M16.5 15h7"/></svg>Ourdou et pendjabi maternels</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="k-sec">
+        <div class="wrap">
+            <h2>Ce que votre enfant va <span class="hl">apprendre</span></h2>
+            <p class="sub">De vrais progrès, en s'amusant.</p>
+            <div class="k-grid">
+                <div class="k-card"><div class="ic ic-coral"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div><h3>L'alphabet en s'amusant</h3><p>Apprendre les lettres ourdoues par le jeu, les couleurs et une répétition qui reste vraiment en mémoire.</p></div>
+                <div class="k-card"><div class="ic ic-teal"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Les mots de tous les jours</h3><p>La famille, la nourriture, les animaux, les couleurs, les nombres. Les mots que les enfants utilisent chaque jour à la maison.</p></div>
+                <div class="k-card"><div class="ic ic-sun"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><h3>De petites histoires</h3><p>Des histoires simples et amusantes qui développent la lecture et l'amour de la langue.</p></div>
+                <div class="k-card"><div class="ic ic-purple"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Chansons et comptines</h3><p>Des comptines et des chansons ourdoues classiques qui rendent les nouveaux mots faciles et joyeux à retenir.</p></div>
+            </div>
+        </div>
+    </section>
+    <section class="k-sec">
+        <div class="wrap">
+            <h2>Comment ça <span class="hl">marche</span></h2>
+            <p class="sub">Simple, sûr et pensé pour votre enfant.</p>
+            <div class="k-steps">
+                <div class="k-step"><div class="num">1</div><h3>Réservez un cours</h3><p>Choisissez un horaire qui convient à votre famille. Commencez par un cours d'essai à tarif réduit.</p></div>
+                <div class="k-step"><div class="num">2</div><h3>Rendez-vous sur Zoom</h3><p>Un cours particulier convivial de 50 minutes, depuis le confort de la maison.</p></div>
+                <div class="k-step"><div class="num">3</div><h3>Apprendre et jouer</h3><p>Maria enseigne au rythme de votre enfant, avec des jeux, des histoires et des encouragements.</p></div>
+                <div class="k-step"><div class="num">4</div><h3>Le voir progresser</h3><p>Cours après cours, votre enfant lit, écrit et parle de plus en plus l'ourdou.</p></div>
+            </div>
+        </div>
+    </section>
+    <section class="k-sec">
+        <div class="wrap">
+            <div class="k-parents">
+                <h2>Pour les <span class="hl">parents</span></h2>
+                <p class="sub">Nous savons que vous voulez le meilleur pour votre enfant. Voici notre promesse.</p>
+                <div class="k-grid">
+                    <div class="k-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h3>Professeure diplômée</h3><p>Maria est titulaire d'un master d'ourdou et enseigne depuis 10 ans. Votre enfant est entre des mains expertes.</p></div>
+                    <div class="k-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div><h3>Parents bienvenus</h3><p>Vous pouvez assister aux cours, surtout au début. Beaucoup de parents apprennent aux côtés de leur enfant.</p></div>
+                    <div class="k-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3>Sûr et simple</h3><p>Les cours ont lieu sur Zoom, à heures fixes, depuis chez vous. C'est vous qui choisissez les horaires.</p></div>
+                    <div class="k-card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div><h3>Patiente et bienveillante</h3><p>Pas de pression, pas de stress. Simplement un espace chaleureux et encourageant où votre enfant prend plaisir à apprendre.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="k-sec">
+        <div class="wrap">
+            <h2>Les <span class="hl">questions</span> des parents</h2>
+            <p class="sub">Tout ce que vous pourriez vouloir savoir.</p>
+            <div class="k-faq-item"><h3>À quel âge s'adressent ces cours ?</h3><p>Les cours sont conçus pour les enfants jusqu'à 12 ans, filles et garçons. Pour les jeunes filles plus âgées et les femmes, découvrez nos cours « L'ourdou pour les femmes », eux aussi avec Maria.</p></div>
+            <div class="k-faq-item"><h3>Mon enfant ne connaît pas du tout l'ourdou. Est-ce un problème ?</h3><p>Pas du tout. Maria part du niveau de votre enfant, même de la toute première lettre. Les grands débutants sont les bienvenus. Les explications sont données en anglais : il est préférable que votre enfant le comprenne un peu.</p></div>
+            <div class="k-faq-item"><h3>Combien de temps dure un cours ?</h3><p>Chaque cours particulier dure 50 minutes. Il existe aussi un cours d'essai plus court, de 30 minutes, pour que votre enfant fasse d'abord la connaissance de Maria.</p></div>
+            <div class="k-faq-item"><h3>Combien ça coûte ?</h3><p>Votre premier cours d'essai est à un tarif découverte, pour essayer sans grand engagement. Les tarifs complets s'affichent au moment de la réservation.</p></div>
+            <div class="k-faq-item"><h3>De quoi avons-nous besoin ?</h3><p>Simplement un appareil avec Zoom (téléphone, tablette ou ordinateur) et un endroit calme. Maria fournit tous les supports de cours.</p></div>
+            <div class="k-faq-item"><h3>Puis-je être présent pendant le cours ?</h3><p>Oui, nous vous y encourageons même, surtout au début. Beaucoup de parents aiment apprendre aux côtés de leur enfant.</p></div>
+        </div>
+    </section>
+    <section class="k-final" id="book">
+        <div class="wrap">
+            <p class="urdu">آؤ سیکھنا شروع کریں</p>
+            <h2>Prêts à commencer l'aventure ?</h2>
+            <p>Réservez le premier cours de votre enfant avec Maria. Commencez par un cours d'essai à tarif réduit : une découverte chaleureuse et douce de la langue de ses racines.</p>
+            <div class="k-btn-row">
+                <a href="#" class="k-btn" id="btn-trial">Réserver un cours d'essai</a> <a href="#" class="k-btn sun" id="btn-lesson">Réserver un cours complet</a>
+            </div>
+            <span class="k-trial-note">Le cours d'essai est à un tarif découverte · Cours donnés en anglais</span>
+        </div>
+    </section>
+    <footer id="footer"></footer>
+    <script src="/config.js"></script>
+    <script>var NAV_HIDE_PRICING = true;</script>
+    <script src="/nav.js"></script>
+    <script src="/footer-light.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var trial = document.getElementById('btn-trial');
+        var lesson = document.getElementById('btn-lesson');
+        if (trial && p.kids_trial) trial.href = p.kids_trial;
+        if (lesson && p.kids_lesson) lesson.href = p.kids_lesson;
+      })();
+    </script>
+    <script>
+      var MASCOT_CONFIG = {
+        image: '/prof-chat.png',
+        bookHref: '#book',
+        productKey: 'kids_lesson',
+        messages: [
+          { ur: 'السلام علیکم', en: 'Assalam o Alaikum!' },
+          { ur: 'آؤ اردو سیکھیں', en: "Let's learn Urdu!" },
+          { ur: 'آج کیا سیکھیں گے؟', en: 'What shall we learn today?' },
+          { ur: 'شاباش!', en: 'Well done!' },
+          { ur: 'اردو بہت آسان ہے', en: 'Urdu is so easy!' },
+          { ur: 'تم بہت اچھے ہو', en: "You're doing great!" },
+          { ur: 'نانا نانی خوش ہوں گے', en: 'Grandparents will be so happy!' }
+        ]
+      };
+    </script>
+    <script src="/mascot.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrduAcademy · Pour les fans de séries et de films (B2 à C1)</title>
+    <meta name="description" content="Vous comprenez déjà un peu l&#x27;ourdou ? Atteignez une aisance avancée et profitez des séries pakistanaises, des films et de Coke Studio à vitesse réelle, sans sous-titres. Une spécialisation B2 à C1.">
+    <link rel="canonical" href="https://learn-urdu.online/fr/media/">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="séries en ourdou niveau avancé, ourdou B2 C1 séries et films, comprendre les séries pakistanaises, paroles Coke Studio ourdou, Bollywood sans sous-titres, ourdou à vitesse réelle">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="UrduAcademy : l&#x27;ourdou pour les fans de séries et de films (B2 à C1)">
+    <meta property="og:description" content="Atteignez une aisance avancée et profitez des séries pakistanaises, des films et de Coke Studio à vitesse réelle, sans sous-titres.">
+    <meta property="og:url" content="https://learn-urdu.online/fr/media/">
+    <meta property="og:site_name" content="UrduAcademy">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:image" content="https://learn-urdu.online/media/og-media.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UrduAcademy : l&#x27;ourdou pour les fans de séries et de films (B2 à C1)">
+    <meta name="twitter:description" content="Profitez des séries pakistanaises et de Coke Studio à vitesse réelle, sans sous-titres.">
+    <meta name="twitter:image" content="https://learn-urdu.online/media/og-media.jpg">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "L'ourdou pour les fans de séries et de films (B2 à C1)",
+  "description": "Une spécialisation avancée B2 à C1 pour profiter des séries pakistanaises, des films, de la musique et des contenus en ligne à vitesse réelle, sans sous-titres.",
+  "provider": {
+    "@type": "Organization",
+    "name": "UrduAcademy",
+    "url": "https://learn-urdu.online/fr/"
+  },
+  "url": "https://learn-urdu.online/fr/media/",
+  "inLanguage": "fr",
+  "teaches": "Langue ourdoue",
+  "educationalLevel": "Avancé (B2 à C1)",
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Pakistani drama and Coke Studio fans"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "249",
+    "priceCurrency": "GBP",
+    "availability": "https://schema.org/InStock"
+  }
+}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="/media/media-styles.css">
+    <link rel="stylesheet" href="/audience-mobile.css">
+    <style>
+      .prereq-banner {
+        max-width: 760px;
+        margin: 0 auto 40px;
+        background: rgba(212,168,83,0.08);
+        border: 1px solid rgba(212,168,83,0.4);
+        border-radius: 12px;
+        padding: 18px 22px;
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+      .prereq-banner strong { color: #d4a853; }
+      .pricing-duo {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        justify-content: center;
+        align-items: stretch;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+      .price-card {
+        flex: 1 1 340px;
+        max-width: 420px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 16px;
+        padding: 34px 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card.featured {
+        border-color: #d4a853;
+        box-shadow: 0 0 0 1px #d4a853, 0 16px 40px rgba(0,0,0,0.3);
+      }
+      .price-ribbon {
+        display: inline-block;
+        align-self: flex-start;
+        background: #d4a853;
+        color: #14121a;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.04em;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+      .price-card h3 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin-bottom: 6px; }
+      .price-card .lvl { font-size: 0.85rem; opacity: 0.7; margin-bottom: 18px; letter-spacing: 0.03em; }
+      .price-card .amount { font-size: 2.6rem; font-weight: 700; margin-bottom: 4px; }
+      .price-card .amount .strike { font-size: 1.3rem; font-weight: 400; opacity: 0.55; text-decoration: line-through; margin-right: 10px; }
+      .price-card .save { font-size: 0.9rem; color: #d4a853; margin-bottom: 18px; }
+      .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; }
+      .price-card li { padding: 7px 0 7px 26px; position: relative; font-size: 0.96rem; line-height: 1.5; }
+      .price-card li::before { content: "✓"; position: absolute; left: 0; color: #d4a853; font-weight: 700; }
+      .price-btn {
+        margin-top: auto;
+        display: block;
+        text-align: center;
+        background: #d4a853;
+        color: #14121a;
+        font-weight: 700;
+        font-size: 1.05rem;
+        padding: 15px 20px;
+        border-radius: 999px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        transition: transform .2s, box-shadow .2s;
+      }
+      .price-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(212,168,83,0.3); }
+      .price-btn.outline { background: transparent; color: #d4a853; border: 1px solid #d4a853; }
+    </style>
+<!-- i18n:debut -->
+<link rel="alternate" hreflang="en" href="https://learn-urdu.online/media/">
+<link rel="alternate" hreflang="fr" href="https://learn-urdu.online/fr/media/">
+<link rel="alternate" hreflang="x-default" href="https://learn-urdu.online/media/">
+<script>window.I18N_LANG="fr";window.I18N_LANGS={"en": "English", "fr": "Français"};</script>
+<!-- i18n:fin -->
+</head>
+<body>
+    <div class="bg-layer">
+        <div class="bg-photo bg-photo-1" id="bg-photo-1">
+            <img src="/media/screen.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-photo bg-photo-2" id="bg-photo-2">
+            <img src="/media/music.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-photo bg-photo-3" id="bg-photo-3">
+            <img src="/media/audience.jpg" alt="" loading="eager">
+            <div class="bg-photo-overlay"></div>
+        </div>
+        <div class="bg-pattern" id="bg-pattern"></div>
+        <div class="bg-calligraphy" id="bg-calligraphy">
+            <span class="cal-letter" style="top:10%;left:8%">ڈرامہ</span>
+            <span class="cal-letter" style="top:28%;left:80%">گانا</span>
+            <span class="cal-letter" style="top:45%;left:15%">فلم</span>
+            <span class="cal-letter" style="top:20%;left:55%">موسیقی</span>
+            <span class="cal-letter" style="top:62%;left:70%">کہانی</span>
+            <span class="cal-letter" style="top:38%;left:40%">آواز</span>
+            <span class="cal-letter" style="top:75%;left:50%">جذبات</span>
+            <span class="cal-letter" style="top:55%;left:5%">تماشا</span>
+        </div>
+    </div>
+    <nav id="navbar"></nav>
+    <section id="hero" class="section-hero">
+        <div class="hero-inner">
+            <p class="hero-tag">B2 à C1 · Pour les fans de séries et les amoureux de musique</p>
+            <h1 class="hero-title">
+                <span class="line">Oubliez les</span> <span class="line"><em>sous-titres.</em></span>
+            </h1>
+            <p class="hero-subtitle">Les séries et les chansons vous ont déjà appris un peu d'ourdou. Atteignez maintenant le niveau où vous ressentez chaque mot : les blagues tombent au bon moment, la poésie touche juste, l'émotion arrive sans filtre. Regardez à vitesse réelle, sans sous-titres.</p>
+            <a href="#pricing" class="hero-btn">Atteindre l'ourdou à vitesse réelle</a>
+        </div>
+    </section>
+    <section id="gap" class="section">
+        <div class="section-content">
+            <div class="problem-grid">
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">📺</div>
+                    <h3>Vous avez encore besoin des sous-titres</h3>
+                    <p>Vous comprenez beaucoup de choses mais dès que vous enlevez les sous-titres, les dialogues rapides et les expressions idiomatiques vous laissent sur place.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">🎵</div>
+                    <h3>Les paroles vous échappent encore à moitié</h3>
+                    <p>Coke Studio, Atif, Rahat. Vous ressentez la mélodie et saisissez quelques mots mais la poésie et les métaphores vous échappent encore.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">😂</div>
+                    <h3>L'humour arrive en retard</h3>
+                    <p>Jeux de mots, doubles sens, références culturelles. Vous comprenez les blagues évidentes mais vous passez à côté des plus fines, celles qui font rire les locuteurs natifs.</p>
+                </div>
+                <div class="problem-card" data-animate>
+                    <div class="problem-emoji">💔</div>
+                    <h3>Vous plafonnez en dessous de la vitesse réelle</h3>
+                    <p>Vous suivez une scène lente et claire mais les dialogues rapides et chargés d'émotion, les talk-shows et le stand-up vont encore trop vite.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="shift" class="section section-shift">
+        <div class="shift-content" data-animate>
+            <p class="shift-urdu">ڈرامہ</p>
+            <h2 class="shift-title">Et si vous pouviez <em>ressentir</em> chaque mot ?</h2>
+            <p class="shift-subtitle">Regardez Humsafar et comprenez chaque réplique murmurée. Chantez Tajdar-e-Haram en sachant ce que signifie chaque vers. Saisissez la blague avant les rires. Suivez un talk-show ou un spectacle de stand-up à pleine vitesse. Ne plus regarder des contenus en ourdou. Les vivre.</p>
+        </div>
+    </section>
+    <section id="journey" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Votre boîte à outils avancée</span>
+            <h2 class="section-title">Ce que vous allez <em>maîtriser</em></h2>
+        </div>
+        <div class="journey-grid">
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🎭</div>
+                <h3>Les dialogues rapides des séries</h3>
+                <p>Suivez à pleine vitesse les disputes familiales, les scènes romantiques et les confrontations en saisissant le sous-texte, pas seulement la surface.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">🎶</div>
+                <h3>Paroles et poésie, décryptées</h3>
+                <p>Comprenez ce que chantent vraiment Nusrat, Atif et Ali Sethi. Le vocabulaire du ghazal, la métaphore et la tradition poétique derrière la musique d'aujourd'hui.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">😄</div>
+                <h3>Humour et jeux de mots</h3>
+                <p>Sarcasme, jeux de mots, références culturelles et stand-up. Cette couche subtile et intraduisible qui fait rire 200 millions de personnes.</p>
+            </div>
+            <div class="journey-card" data-animate>
+                <div class="journey-icon">📱</div>
+                <h3>Talk-shows et ourdou d'internet</h3>
+                <p>Débats d'actualité, talk-shows politiques, YouTube, Twitter et mèmes. L'ourdou rapide, vrai et actuel de la culture médiatique pakistanaise.</p>
+            </div>
+        </div>
+    </section>
+    <section id="unlocks" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Un univers de contenus</span>
+            <h2 class="section-title">Ce que l'ourdou avancé <em>vous ouvre</em></h2>
+        </div>
+        <div class="unlocks-grid">
+            <div class="unlock-card" data-animate>
+                <h3>Séries pakistanaises</h3>
+                <p>Humsafar, Zindagi Gulzar Hai, Mere Paas Tum Ho, Parizaad. La télévision pakistanaise vit un âge d'or. Ces séries explorent la famille, les classes sociales, l'amour et la morale avec une profondeur qui n'a rien à envier aux plus grandes séries de prestige. À vitesse réelle, c'est une tout autre expérience.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Bollywood et Lollywood</h3>
+                <p>Le hindi et l'ourdou se comprennent mutuellement. Avec un ourdou avancé, vous comprenez les dialogues de Bollywood, pas seulement les danses. Et l'industrie du cinéma pakistanais grandit vite, elle aussi.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Coke Studio et la musique</h3>
+                <p>Coke Studio Pakistan est un phénomène mondial. Mais « Tajdar-e-Haram », « Afreen Afreen » ou « Pasoori » ne vous touchent pas de la même façon quand vous comprenez chaque mot. Les paroles sont de la poésie. Vous méritez de les entendre.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>YouTube et podcasts</h3>
+                <p>Le YouTube pakistanais est en plein essor : sketchs comiques, vlogs, commentaires politiques, émissions de cuisine, tests high-tech. Des millions d'heures de contenu. Presque tout en ourdou.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Stand-up</h3>
+                <p>Le stand-up pakistanais est incisif, politique et très ancré dans sa culture. Des humoristes comme Shehzad Ghias, Akbar Chaudry et d'autres jouent en ourdou. La scène comique explose et elle est intraduisible.</p>
+            </div>
+            <div class="unlock-card" data-animate>
+                <h3>Actualités et talk-shows</h3>
+                <p>Talk-shows politiques, débats d'actualité, magazines d'information. Si vous suivez la politique ou la culture pakistanaises, le vrai débat se tient sur Geo, ARY et Hum News. Tout en ourdou.</p>
+            </div>
+        </div>
+    </section>
+    <section id="inside" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La spécialisation</span>
+            <h2 class="section-title">Un parcours avancé : B2 à <em>C1</em></h2>
+        </div>
+        <div class="prereq-banner">
+            Il s'agit d'une spécialisation avancée. Elle suppose que vous avez déjà les bases (A1 à B1), acquises devant vos écrans, dans la vie ou grâce à notre <strong>cours de fondations</strong>. Vous débutez en ourdou ? Choisissez l'offre groupée ci-dessous : les fondations y sont incluses.
+        </div>
+        <div class="modules-grid">
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 1</div>
+                <h3>Les séries à pleine vitesse</h3>
+                <ul>
+                    <li>Suivre des dialogues rapides et naturels</li>
+                    <li>Sous-texte émotionnel et ton</li>
+                    <li>Lire le jeu des acteurs, pas les sous-titres</li>
+                    <li>Intrigues complexes à plusieurs personnages</li>
+                    <li>Accents régionaux et registres</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 2</div>
+                <h3>Paroles et poésie</h3>
+                <ul>
+                    <li>Décrypter Coke Studio et les ghazals</li>
+                    <li>Métaphores et vocabulaire poétique</li>
+                    <li>Lire les paroles en nastaliq</li>
+                    <li>La tradition derrière les chansons d'aujourd'hui</li>
+                    <li>Chanter en comprenant le sens</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 3</div>
+                <h3>Humour et argot</h3>
+                <ul>
+                    <li>Jeux de mots, calembours et doubles sens</li>
+                    <li>Stand-up et satire</li>
+                    <li>Argot d'internet et mèmes</li>
+                    <li>Les références culturelles décryptées</li>
+                    <li>Saisir la blague sur le moment</li>
+                </ul>
+            </div>
+            <div class="module-card" data-animate>
+                <div class="module-level">Module 4</div>
+                <h3>Actualités, débats et web</h3>
+                <ul>
+                    <li>Suivre les talk-shows et les débats</li>
+                    <li>L'ourdou de l'actualité et de l'information</li>
+                    <li>YouTube, podcasts et vlogs</li>
+                    <li>L'ourdou de Twitter et des réseaux sociaux</li>
+                    <li>Prendre part aux conversations en ligne</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="phrases" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Vu à l'écran</span>
+            <h2 class="section-title">Des répliques que vous <em>reconnaîtrez</em></h2>
+        </div>
+        <div class="phrases-grid">
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">تم مجھے یوں بھلا نہیں سکتے</p>
+                <p class="phrase-en">Tu ne peux pas m'oublier si facilement</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">میں نے کہا تھا نا</p>
+                <p class="phrase-en">Je te l'avais bien dit</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">یہ کیا ہو رہا ہے؟</p>
+                <p class="phrase-en">Qu'est-ce qui se passe ?</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">مجھے اکیلا چھوڑ دو</p>
+                <p class="phrase-en">Laisse-moi tranquille</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">تمہیں کوئی حق نہیں</p>
+                <p class="phrase-en">Tu n'as aucun droit</p>
+            </div>
+            <div class="phrase-card" data-animate>
+                <p class="phrase-urdu">سب ٹھیک ہو جائے گا</p>
+                <p class="phrase-en">Tout va s'arranger</p>
+            </div>
+        </div>
+    </section>
+    <section id="numbers" class="section">
+        <div class="stats-row">
+            <div class="stat-item" data-animate>
+                <span class="stat-number">80+</span> <span class="stat-label">nouvelles séries pakistanaises par an</span>
+            </div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number">1 Md+</span> <span class="stat-label">de vues de Coke Studio sur YouTube</span>
+            </div>
+            <div class="stat-item" data-animate>
+                <span class="stat-number">230 M+</span> <span class="stat-label">de locuteurs de l'ourdou dans le monde</span>
+            </div>
+        </div>
+    </section>
+    <section id="beyond" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Pourquoi c'est important</span>
+            <h2 class="section-title">Au-delà des <em>sous-titres</em></h2>
+        </div>
+        <div class="beyond-grid">
+            <div class="beyond-item" data-animate>
+                <h3>Tout est question de tempo</h3>
+                <p>Comédie, drame, romance : tout repose sur le tempo. Quand vous lisez des sous-titres, vous avez toujours un temps de retard. Comprendre directement, c'est rire, pleurer et retenir son souffle au bon moment.</p>
+            </div>
+            <div class="beyond-item" data-animate>
+                <h3>Le jeu de la voix disparaît à l'écrit</h3>
+                <p>La façon dont un acteur dit « theek hai » peut vouloir dire dix choses différentes selon le ton, le rythme et le contexte. Les sous-titres les réduisent toutes à « d'accord ». Vous perdez le jeu de l'acteur.</p>
+            </div>
+            <div class="beyond-item" data-animate>
+                <h3>Les couches culturelles restent invisibles</h3>
+                <p>Quand un personnage passe de l'ourdou soutenu à l'ourdou familier, cela signale la classe sociale, l'éducation, le respect ou la rébellion. Les sous-titres ne peuvent pas le montrer. Il faut la langue pour voir ces couches.</p>
+            </div>
+            <div class="beyond-item" data-animate>
+                <h3>La musique devient poésie</h3>
+                <p>Quand vous comprenez les paroles, un morceau de Coke Studio n'est plus une « jolie mélodie » : c'est une expérience émotionnelle profonde. Les mots portent des siècles de tradition poétique. Voilà ce qui vous manque.</p>
+            </div>
+        </div>
+    </section>
+    <section id="transformation" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">La différence</span>
+            <h2 class="section-title">Avant et <em>après</em></h2>
+        </div>
+        <div class="before-after">
+            <div class="ba-column ba-before" data-animate>
+                <h3 class="ba-label">Vous aujourd'hui</h3>
+                <ul>
+                    <li>Vous dépendez encore des sous-titres pour suivre</li>
+                    <li>Vous saisissez les blagues évidentes, pas les plus fines</li>
+                    <li>Vous fredonnez Coke Studio en comprenant les paroles à moitié</li>
+                    <li>Vous suivez les scènes lentes mais perdez les dialogues rapides</li>
+                    <li>Vous manquez les jeux de mots, les références et les changements de registre</li>
+                    <li>Vous vivez les contenus en ourdou juste en dessous du niveau natif</li>
+                </ul>
+            </div>
+            <div class="ba-divider" data-animate>
+                <div class="ba-arrow">→</div>
+            </div>
+            <div class="ba-column ba-after" data-animate>
+                <h3 class="ba-label">Vous dans 6 mois</h3>
+                <ul>
+                    <li>Regardez les acteurs, pas le texte</li>
+                    <li>Vous saisissez chaque blague sur le moment</li>
+                    <li>Chantez en pensant chaque mot</li>
+                    <li>Vous suivez les talk-shows et le stand-up à pleine vitesse</li>
+                    <li>Vous saisissez chaque référence, chaque niveau de sens</li>
+                    <li>Vivez les œuvres telles qu'elles ont été pensées</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section id="faq" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Questions</span>
+            <h2 class="section-title">Avant d'<em>appuyer sur lecture</em></h2>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Les séries m'ont déjà appris un peu d'ourdou. Est-ce fait pour moi ?</h3>
+                <p class="faq-a">Tout à fait. Cette spécialisation avancée vous fait passer d'une compréhension partielle, aidée par les sous-titres, à une compréhension complète à vitesse réelle : dialogues rapides, humour, paroles de chansons et talk-shows.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Dois-je d'abord suivre le cours de fondations ?</h3>
+                <p class="faq-a">Il s'agit d'une spécialisation avancée B2 à C1 : elle suppose que vous avez les bases A1 à B1. Si vous avez beaucoup assimilé au fil de vos années de visionnage, vous les avez peut-être déjà. Sinon, choisissez l'offre groupée ci-dessous, qui comprend les fondations complètes A1 à B1.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Est-ce que cela m'aidera aussi à comprendre Bollywood ?</h3>
+                <p class="faq-a">Oui. À l'oral, l'ourdou et le hindi se comprennent mutuellement. Avec un ourdou avancé, vous comprenez les dialogues, les chansons et les interviews de Bollywood. Deux industries pour le prix d'une.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">L'ourdou des séries est-il différent du vrai ourdou ?</h3>
+                <p class="faq-a">L'ourdou des séries est un ourdou parlé naturel, légèrement poli. C'est même l'une des meilleures façons d'apprendre, parce qu'il reflète la manière dont les gens parlent vraiment. Le cours enseigne ce même registre.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">Quelle est la différence entre les deux formules ?</h3>
+                <p class="faq-a">La spécialisation seule (<span data-price="media"></span>) correspond au cours avancé B2 à C1. L'offre groupée (<span data-price="foundation_bundle"></span>) y ajoute les fondations complètes A1 à B1 : idéal si vous partez de plus près du début.</p>
+            </div>
+            <div class="faq-item" data-animate>
+                <h3 class="faq-q">L'accès est-il vraiment à vie ?</h3>
+                <p class="faq-a">Oui. Un seul paiement, un accès à vie, toutes les futures mises à jour comprises. Pas d'abonnement.</p>
+            </div>
+        </div>
+    </section>
+    <section id="pricing" class="section">
+        <div class="section-header" data-animate>
+            <span class="section-tag">Choisissez votre voie</span>
+            <h2 class="section-title">Appuyez sur <em>lecture</em></h2>
+        </div>
+        <div class="pricing-duo">
+            <div class="price-card" data-animate>
+                <h3>Spécialisation Séries et films</h3>
+                <p class="lvl">B2 à C1 · cours avancé</p>
+                <div class="amount"><span class="strike" data-price-strike="media"></span><span data-price="media"></span></div>
+                <div class="save" data-launch-label="media"></div>
+                <div class="save">Pour ceux qui ont déjà les bases</div>
+                <ul>
+                    <li>Suivez les séries à pleine vitesse</li>
+                    <li>Décryptez les paroles et la poésie</li>
+                    <li>Saisissez l'humour et les jeux de mots</li>
+                    <li>Talk-shows, actualités et ourdou d'internet</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn outline" id="btn-spec" href="#">Obtenir la spécialisation</a>
+            </div>
+            <div class="price-card featured" data-animate>
+                <span class="price-ribbon">Meilleure offre · économisez <span data-price-save="foundation_bundle"></span></span>
+                <h3>Fondations + Séries et films</h3>
+                <p class="lvl">A1 à B1 + B2 à C1 · le chemin complet</p>
+                <div class="amount"><span class="strike" data-price-strike="foundation_bundle"></span><span data-price="foundation_bundle"></span></div>
+                <div class="save">Tout, des bases au niveau avancé</div>
+                <ul>
+                    <li>Cours de fondations complet A1 à B1</li>
+                    <li>La spécialisation Séries et films B2 à C1 complète</li>
+                    <li>Le nastaliq, du zéro absolu à l'aisance</li>
+                    <li>Modules séries, paroles, humour et débats</li>
+                    <li>Accès à vie et mises à jour</li>
+                </ul>
+                <a class="price-btn" id="btn-bundle" href="#">Obtenir l'offre groupée complète</a>
+            </div>
+        </div>
+    </section>
+    <section class="section section-final">
+        <div class="final-cta" data-animate>
+            <p class="final-urdu">سنیں، سمجھیں، محسوس کریں</p>
+            <h2>Écoutez. Comprenez. Ressentez.</h2>
+            <p>Jusqu'ici, vous regardiez à travers une vitre. Les séries, la musique, l'humour, la culture. Tout est là, juste devant vous. Il ne vous reste qu'à l'entendre vraiment. Fini les sous-titres. Fini les suppositions. Rien que l'authentique.</p>
+            <a class="hero-btn" href="#pricing">Atteindre l'ourdou à vitesse réelle</a>
+        </div>
+    </section>
+    <footer id="footer"></footer>
+    <script src="/config.js"></script>
+    <script>var NAV_SECTION = { text: 'What It Unlocks', href: '#unlocks' };</script>
+    <script src="/nav.js"></script>
+    <script src="/footer.js"></script>
+    <script>
+      (function(){
+        var p = (typeof SITE_CONFIG !== 'undefined' && SITE_CONFIG.products) || {};
+        var spec = document.getElementById('btn-spec');
+        var bundle = document.getElementById('btn-bundle');
+        if (spec && p.media) spec.href = p.media;
+        if (bundle && p.media_bundle) bundle.href = p.media_bundle;
+      })();
+    </script>
+    <script src="/media/media-script.js"></script>
+    <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<!-- i18n:debut -->
+<script src="/i18n/dict.fr.js"></script>
+<script src="/i18n/runtime.js"></script>
+<!-- i18n:fin -->
+</body>
+</html>
