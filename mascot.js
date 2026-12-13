@@ -36,7 +36,7 @@
     wrap.className = 'mascot-wrap';
     wrap.innerHTML = ''
         + '<div class="mascot-bubble" id="mascot-bubble"></div>'
-        + '<img src="' + img + '" alt="Maryam mascot">';
+        + '<img src="' + img + '" alt="Maria mascot">';
     document.body.appendChild(wrap);
 
     var bubble = document.getElementById('mascot-bubble');

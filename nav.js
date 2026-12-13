@@ -92,8 +92,8 @@
             + '  <span class="nav-dropdown" id="nav-live">'
             + '    <a class="nav-drop-toggle">Live Lessons</a>'
             + '    <span class="nav-drop-menu">'
-            + '      <a href="' + home + '/kids/">Urdu for Kids<span class="drop-sub">1-on-1 with Maryam, ages up to 12</span></a>'
-            + '      <a href="' + home + '/women/">Urdu for Women<span class="drop-sub">For women &amp; girls, with Maryam</span></a>'
+            + '      <a href="' + home + '/kids/">Urdu for Kids<span class="drop-sub">1-on-1 with Maria, ages up to 12</span></a>'
+            + '      <a href="' + home + '/women/">Urdu for Women<span class="drop-sub">For women &amp; girls, with Maria</span></a>'
             + '    </span>'
             + '  </span>'
             +    pricingLink
