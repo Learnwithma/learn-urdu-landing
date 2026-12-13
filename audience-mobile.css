@@ -300,3 +300,15 @@
         transition: transform 0.1s ease;
     }
 }
+
+
+/* ============================================
+   Pas de débordement horizontal
+   Les blocs qui arrivent en glissant depuis le côté (cartes, colonnes
+   avant / après) dépassaient de l'écran avant leur animation : sur
+   téléphone la page entière était alors affichée plus large que l'écran.
+   ============================================ */
+html { overflow-x: hidden; }
+@supports (overflow-x: clip) {
+    html, body { overflow-x: clip; }
+}

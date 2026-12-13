@@ -73,7 +73,8 @@
         + '.nav-drop-menu a:hover { background: ' + ddHoverBg + '; color: ' + ddHoverTx + '; }'
         + '.nav-drop-menu .drop-sub { display: block; font-size: 0.78rem; opacity: 0.6; margin-top: 2px; }'
         + '@media (max-width: 880px) {'
-        + '  .nav-dropdown { display: block; width: 100%; }'
+        + '  .nav-dropdown { display: block; width: 100%; text-align: center; }'
+        + '  .nav-drop-menu a { white-space: normal; text-align: center; padding-left: 20px; padding-right: 20px; }'
         + '  .nav-drop-menu { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none !important; border: none !important; background: ' + ddMobile + '; margin-top: 6px; padding: 0 !important; }'
         + '}';
     document.head.appendChild(navStyle);

@@ -103,7 +103,7 @@ a:hover { color: var(--color-gold-light); }
 .pricing-features { list-style: none; text-align: left; margin-bottom: 32px; }
 .pricing-features li { padding: 10px 0; color: var(--color-text-muted); font-size: 0.92rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-left: 26px; position: relative; }
 .pricing-features li::before { content: '\2726'; position: absolute; left: 0; color: var(--color-gold); font-size: 0.7rem; }
-.pricing-btn { width: 100%; padding: 16px 0; background: var(--color-gold); color: var(--color-bg); border: none; font-family: var(--font-body); font-size: 1rem; font-weight: 700; border-radius: 10px; cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.pricing-btn { display: block; box-sizing: border-box; text-align: center; text-decoration: none; width: 100%; padding: 16px 12px; background: var(--color-gold); color: var(--color-bg); border: none; font-family: var(--font-body); font-size: 1rem; font-weight: 700; border-radius: 10px; cursor: pointer; transition: transform 0.3s ease, box-shadow 0.3s ease; }
 .pricing-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 35px rgba(212, 168, 83, 0.35); }
 /* PUNJABI UPSELL */
 .punjabi-teaser { max-width: 520px; margin: 0 auto; text-align: center; border: 1px solid rgba(212, 168, 83, 0.2); border-radius: 16px; padding: 36px; }
