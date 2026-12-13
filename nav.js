@@ -51,6 +51,11 @@
             return lum > 128;
         } catch (e) { return true; }
     }
+    /* Pages de cours en direct (enfants, femmes) : le bouton du menu mène à la réservation
+       en bas de la page, pas au cours enregistré A1 à B1. */
+    var pageLive = /(^|\/)(kids|women)\/(index\.html)?$/.test(location.pathname);
+    var ctaHref = pageLive ? '#book' : courseUrl;
+    var ctaText = pageLive ? 'Book a lesson' : 'Start Now';
     var isLight = (typeof NAV_LIGHT !== 'undefined') ? !!NAV_LIGHT : pageIsLight();
     var imp       = isLight ? ' !important' : '';
     var ddBg      = (isLight ? '#ffffff' : '#1a1622') + imp;
@@ -98,7 +103,7 @@
             + '    </span>'
             + '  </span>'
             +    pricingLink
-            + '  <a href="' + courseUrl + '" class="nav-cta">Start Now</a>'
+            + '  <a href="' + ctaHref + '" class="nav-cta">' + ctaText + '</a>'
             + '</div>'
             + '<button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">'
             + '  <span></span><span></span><span></span>'
