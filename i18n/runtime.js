@@ -40,7 +40,10 @@
         if (!href || href.charAt(0) === '#' || /^(mailto|tel|javascript):/.test(href)) return;
         var u; try { u = new URL(href, location.href); } catch (e) { return; }
         if (u.host === ECOLE) {
-            if (LANG !== 'en' && !u.searchParams.has('lang')) { u.searchParams.set('lang', LANG); a.setAttribute('href', u.toString()); }
+            // L'école reçoit la langue de la page. En anglais (langue par défaut de l'école) on ne l'ajoute que si la
+            // personne a déjà choisi une langue à la main : sinon l'école garderait en mémoire son ancien choix.
+            var choisi = null; try { choisi = localStorage.getItem('ua_lang'); } catch (e) {}
+            if ((LANG !== 'en' || choisi) && !u.searchParams.has('lang')) { u.searchParams.set('lang', LANG); a.setAttribute('href', u.toString()); }
             return;
         }
         if (SITE_HOSTS.indexOf(u.host) === -1 || a.hasAttribute('data-lang')) return;
