@@ -33,6 +33,7 @@
             + '    <a href="' + (u.terms || '#') + '">Terms of Service</a>'
             + '    <a href="' + (u.privacy || '#') + '">Privacy Policy</a>'
             + '    <a href="' + (u.refund || '#') + '">Refund Policy</a>'
+            + '    <a href="' + (u.sources || '#') + '">Sources</a>'
             + '  </div>'
             + '  <div class="footer-col">'
             + '    <h4>Connect</h4>'

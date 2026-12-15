@@ -6,6 +6,7 @@
    2. Envoie les liens internes vers la version de la langue en cours,
       et les liens vers l'école avec la même langue.
    3. Ajoute le sélecteur de langue dans le menu et mémorise le choix.
+   4. Ajoute la signature du logo dans le menu des versions traduites.
 
    Les pages fixes sont déjà traduites à la fabrication (i18n/build.py) :
    ce script ne s'occupe que de ce qui est écrit après coup.
@@ -123,7 +124,34 @@
         }
     }
 
-    function tout() { passe(document.body); selecteur(); noteCours(); }
+    /* Signature sous le nom de marque dans le menu (versions traduites seulement) : « Urdu Academy · cours d'ourdou en ligne ».
+       Le texte vient de DICT['__logo_tagline'] (i18n/extra.<langue>.json). Les pages anglaises ne reçoivent rien.
+       Grand écran : sur la même ligne après un point médian. Écran moyen et téléphone : sous le nom. Très petit écran : masquée. */
+    function signature() {
+        var txt = DICT['__logo_tagline'];
+        if (LANG === 'en' || !txt) return;
+        [].forEach.call(document.querySelectorAll('.nav-logo .logo-text'), function (nom) {
+            if (nom.querySelector('.logo-tagline')) return;
+            var s = document.createElement('span');
+            s.className = 'logo-tagline';
+            var pt = document.createElement('span');
+            pt.className = 'logo-tagline-pt';
+            pt.setAttribute('aria-hidden', 'true');
+            pt.textContent = ' · ';
+            s.appendChild(pt);
+            s.appendChild(document.createTextNode(txt));
+            nom.appendChild(s);
+        });
+        if (!document.getElementById('logo-tagline-css')) {
+            var st = document.createElement('style'); st.id = 'logo-tagline-css';
+            st.textContent = '.logo-tagline{font-family:"Outfit",system-ui,sans-serif;font-size:.74rem;font-weight:400;letter-spacing:.03em;opacity:.7;white-space:nowrap}'
+                + '@media (max-width:1399px){.nav-logo .logo-text{line-height:1.15}.logo-tagline{display:block;font-size:.64rem;line-height:1.3;margin-top:1px}.logo-tagline-pt{display:none}}'
+                + '@media (max-width:379px){.logo-tagline{display:none}}';
+            document.head.appendChild(st);
+        }
+    }
+
+    function tout() { passe(document.body); selecteur(); noteCours(); signature(); }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tout); else tout();
     window.addEventListener('load', tout);
@@ -134,7 +162,7 @@
                 if (m.type === 'characterData') texte(m.target);
                 [].forEach.call(m.addedNodes || [], passe);
             });
-            selecteur();
+            selecteur(); signature();
         }).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
     }
 })();

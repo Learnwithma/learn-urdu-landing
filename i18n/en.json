@@ -87,6 +87,13 @@
   ],
   "s": "Sound out texts but can't read them fluently"
  },
+ "00f75d233f": {
+  "g": "html",
+  "p": [
+   "refund/index.html"
+  ],
+  "s": "Refund Policy · Urdu Academy"
+ },
  "011f345463": {
   "g": "html",
   "p": [
@@ -163,6 +170,13 @@
    "couples/index.html"
   ],
   "s": "Already speak some Urdu with your partner's family? Reach advanced fluency and truly belong. A B2 to C1 specialization for mixed couples."
+ },
+ "037d04854a": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>850 million+ Urdu and Hindi speakers combined</strong> <span class=\"src\">Our calculation: Hindi, 611 million speakers + Urdu, 246 million speakers (Urdu figure: Ethnologue, 2026).</span>"
  },
  "0397112325": {
   "g": "js",
@@ -388,12 +402,26 @@
   ],
   "s": "Warm, 1-on-1 Urdu lessons for women and girls, with Maria."
  },
+ "06f5078b9e": {
+  "g": "html",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "This Privacy Policy explains how Urdu Academy collects, uses, and protects your personal data when you visit our website at learn-urdu.online, use our learning platform at class.learn-urdu.online, or purchase a course. We are committed to handling your data responsibly and transparently."
+ },
  "070fe8c58c": {
   "g": "js",
   "p": [
    "map.js"
   ],
   "s": "\"Beta, Urdu seekho\" — every British Pakistani parent."
+ },
+ "072355e96c": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Sources: Ethnologue 2026 · <a href=\"/sources/\">See all sources</a>"
  },
  "074374477c": {
   "g": "html",
@@ -665,6 +693,13 @@
   ],
   "s": "You catch the gist, but the jokes, the nuance, the warmth between the words still need translating."
  },
+ "0c13372a42": {
+  "g": "html",
+  "p": [
+   "terms/index.html"
+  ],
+  "s": "All content within the Service, including lessons, text, audio, video, illustrations, the Nastaliq materials, course structure, branding, and the Urdu Academy name and logo, is owned by us or our licensors and is protected by copyright and other laws. You receive only the limited licence described in these Terms, and all other rights are reserved."
+ },
  "0c4df619e6": {
   "g": "js",
   "p": [
@@ -702,6 +737,16 @@
   ],
   "s": "Terms of Service"
  },
+ "0cb81413ec": {
+  "g": "html",
+  "p": [
+   "privacy/index.html",
+   "refund/index.html",
+   "sources/index.html",
+   "terms/index.html"
+  ],
+  "s": "<span class=\"ur\">اردو</span> <span class=\"nm\">Urdu Academy</span>"
+ },
  "0d085f0d84": {
   "g": "html",
   "p": [
@@ -729,6 +774,13 @@
    "media/index.html"
   ],
   "s": "Before you <em>press play</em>"
+ },
+ "0d5e8e1869": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>K2, 8,611 m: the second-highest mountain on Earth</strong> <span class=\"src\">Standard reference figure, taken from secondary sources.</span>"
  },
  "0d74676f0a": {
   "g": "json",
@@ -786,6 +838,13 @@
   ],
   "s": "Read and write fast business Urdu"
  },
+ "0e76515b95": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "1. The Urdu language"
+ },
  "0e8877b0c5": {
   "g": "html",
   "p": [
@@ -806,13 +865,6 @@
    "privacy/index.html"
   ],
   "s": "send you marketing emails about our courses, only where you have agreed to receive them, with the ability to unsubscribe at any time;"
- },
- "0efbfd4626": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "<span class=\"stat-number\">$38.3B</span><span class=\"stat-label\">Sent home by overseas Pakistanis in FY2025: a record</span>"
  },
  "0f002982fc": {
   "g": "html",
@@ -855,6 +907,13 @@
    "terms/index.html"
   ],
   "s": "Our courses are provided for educational purposes. Language learning depends heavily on your own effort, practice, and circumstances. While we work hard to provide high-quality materials, we do not and cannot guarantee any specific level of fluency, examination result, or other outcome."
+ },
+ "0f9a8fd8d9": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>The Khunjerab Pass, 4,700 metres up</strong> <span class=\"src\">The pass stands at 4,693 m. The figure is rounded on this site.</span>"
  },
  "0fa21c787d": {
   "g": "html",
@@ -940,6 +999,13 @@
   ],
   "s": "Speaking the living Urdu of today's Pakistan"
  },
+ "1097f1e7ed": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>300,000+ Pakistani-Canadians</strong> <span class=\"src\">Census of Canada, 2021: 303,260.</span>"
+ },
  "10e7b6c557": {
   "g": "html",
   "p": [
@@ -995,6 +1061,13 @@
    "kids/index.html"
   ],
   "s": "Well done!"
+ },
+ "125464d049": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>64% of the population is under 30</strong> <span class=\"src\">UNDP Pakistan, National Human Development Report.</span>"
  },
  "126ada1ca7": {
   "g": "html",
@@ -1074,13 +1147,6 @@
   ],
   "s": "Lahore's old city, rural villages, the food culture. When you speak Punjabi in Punjab, the warmth multiplies. You go from respected guest to family member instantly."
  },
- "13fc4504e4": {
-  "g": "html",
-  "p": [
-   "terms/index.html"
-  ],
-  "s": "Terms of Service · UrduAcademy"
- },
  "145901534d": {
   "g": "html",
   "p": [
@@ -1108,6 +1174,20 @@
    "diaspora/index.html"
   ],
   "s": "Feel the poetry in qawwalis, the weight of a ghazal, the philosophy behind the verses your elders quoted. Reconnect through culture."
+ },
+ "1556c08e48": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>A record $38.3 billion sent home by overseas Pakistanis in fiscal year 2025</strong> <span class=\"src\">State Bank of Pakistan, as reported in the press.</span>"
+ },
+ "1574a09aca": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Everything you need to go from zero to confident. One payment, no subscription. This is the foundation every specialization builds on."
  },
  "15a7a1eaae": {
   "g": "html",
@@ -1271,6 +1351,13 @@
   ],
   "s": "<span class=\"stat-number\">246M</span><span class=\"stat-label\">Speakers worldwide (native + second language)</span>"
  },
+ "194342db31": {
+  "g": "html",
+  "p": [
+   "terms/index.html"
+  ],
+  "s": "Terms of Service · Urdu Academy"
+ },
  "197e20cc51": {
   "g": "html",
   "p": [
@@ -1330,6 +1417,13 @@
   ],
   "s": "Mughal heritage, the food capital. Anarkali Bazaar, Badshahi Mosque, Wagah Border ceremony."
  },
+ "1ad7afde57": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Tere Bin: the first Pakistani drama to pass 5 billion YouTube views</strong> <span class=\"src\">Press reports only. We could not confirm this figure with a primary source.</span>"
+ },
  "1ae020cef6": {
   "g": "html",
   "p": [
@@ -1350,6 +1444,13 @@
    "map.js"
   ],
   "s": "Home to 5 of the world's 14 peaks above 8,000m"
+ },
+ "1b68436dfa": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Coke Studio Pakistan: 7 billion+ views and 18 million subscribers on YouTube</strong> <span class=\"src\">vidIQ, reading of 14 December 2026: 7.23 billion views, 17.9 million subscribers.</span>"
  },
  "1bcd044b67": {
   "g": "html",
@@ -1511,6 +1612,13 @@
    "travelers/index.html"
   ],
   "s": "Pakistan's megacity and Mohenjo-daro. Karachi's street food scene, Clifton Beach, the chaos and beauty of 20 million people."
+ },
+ "20c306e1bf": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>1.8 million Pakistanis in Saudi Arabia</strong> <span class=\"src\">Saudi Census 2022: 1,814,678.</span>"
  },
  "20cd3a829d": {
   "g": "html",
@@ -1997,8 +2105,9 @@
   "s": "Family Punjabi"
  },
  "2b67024599": {
-  "g": "js",
+  "g": "html",
   "p": [
+   "sources/index.html",
    "footer.js",
    "footer-light.js"
   ],
@@ -2031,13 +2140,6 @@
    "poetry/index.html"
   ],
   "s": "Joining the tradition, not just admiring it"
- },
- "2c04ab8c8d": {
-  "g": "attr",
-  "p": [
-   "women/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Women"
  },
  "2c4c10f2ea": {
   "g": "html",
@@ -2073,6 +2175,13 @@
    "index.html"
   ],
   "s": "For the Diaspora"
+ },
+ "2cf7bb8efa": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "3. Pakistan"
  },
  "2d248c0099": {
   "g": "html",
@@ -2136,6 +2245,14 @@
    "travelers/index.html"
   ],
   "s": "<span class=\"region-name\">Punjab &amp; Lahore</span><span class=\"region-urdu\">پنجاب</span>"
+ },
+ "2eb56be3c2": {
+  "g": "js",
+  "p": [
+   "footer.js",
+   "footer-light.js"
+  ],
+  "s": "Sources"
  },
  "2ed8f50075": {
   "g": "html",
@@ -2313,6 +2430,13 @@
   ],
   "s": "Conduct real fieldwork interviews"
  },
+ "329a2ca044": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>942,000 Punjabi speakers in Canada</strong> <span class=\"src\">Statistics Canada, Census 2021.</span>"
+ },
  "32a562c9e8": {
   "g": "html",
   "p": [
@@ -2354,6 +2478,13 @@
    "punjabi/index.html"
   ],
   "s": "<span class=\"stat-number\">120M+</span><span class=\"stat-label\">Native speakers across Pakistan and India</span>"
+ },
+ "336b380167": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>The ghazal: a form born in 7th-century Arabia, written in Urdu for 400+ years</strong> <span class=\"src\">Academy of American Poets, <a href=\"https://poets.org/glossary/ghazal\" target=\"_blank\" rel=\"noopener\">poets.org/glossary/ghazal</a>.</span>"
  },
  "336c1ded46": {
   "g": "html",
@@ -2418,6 +2549,20 @@
    "footer.js"
   ],
   "s": "Professionals"
+ },
+ "34ea96194c": {
+  "g": "attr",
+  "p": [
+   "women/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Women"
+ },
+ "34fb99fdaf": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>4th fastest-growing freelance market in the world, #1 in Asia</strong> <span class=\"src\">Payoneer, Global Gig Economy Index, second quarter of 2019. This ranking is several years old.</span>"
  },
  "3506b3c400": {
   "g": "html",
@@ -2565,6 +2710,13 @@
    "muslims/index.html"
   ],
   "s": "One of the most followed Islamic speakers in the world. His bayans on spirituality, character, and faith move millions. Almost entirely in Urdu."
+ },
+ "37ca625711": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "Sources of the figures on this site"
  },
  "3819c232aa": {
   "g": "html",
@@ -2756,6 +2908,13 @@
   ],
   "s": "In preparation · B2 to C1 · For drama fans and music lovers"
  },
+ "3bbbc0f8e9": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>6 UNESCO World Heritage sites, from Mohenjo-daro to Lahore Fort</strong> <span class=\"src\">UNESCO World Heritage Centre, <a href=\"https://whc.unesco.org/\" target=\"_blank\" rel=\"noopener\">whc.unesco.org</a>.</span>"
+ },
  "3bd2f12613": {
   "g": "html",
   "p": [
@@ -2862,6 +3021,13 @@
   ],
   "s": "Urdu Academy : Urdu for Mixed Couples (B2 to C1)"
  },
+ "3e43ba794f": {
+  "g": "attr",
+  "p": [
+   "terms/index.html"
+  ],
+  "s": "Urdu Academy Terms of Service. The rules and conditions for using our courses and website."
+ },
  "3e4619b76e": {
   "g": "html",
   "p": [
@@ -2918,13 +3084,6 @@
   ],
   "s": "Family, culture, and belonging modules"
  },
- "3f2d95e8c2": {
-  "g": "html",
-  "p": [
-   "terms/index.html"
-  ],
-  "s": "All content within the Service, including lessons, text, audio, video, illustrations, the Nastaliq materials, course structure, branding, and the UrduAcademy name and logo, is owned by us or our licensors and is protected by copyright and other laws. You receive only the limited licence described in these Terms, and all other rights are reserved."
- },
  "3f6e29f8c2": {
   "g": "html",
   "p": [
@@ -2946,19 +3105,19 @@
   ],
   "s": "Signalling flexibility and firmness"
  },
- "4083f47f16": {
-  "g": "attr",
-  "p": [
-   "kids/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Kids"
- },
  "40af2f6094": {
   "g": "html",
   "p": [
    "terms/index.html"
   ],
   "s": "16. Contact"
+ },
+ "40bb0653a0": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>246 million speakers worldwide: 78 million native speakers, 168 million more as a second language</strong> <span class=\"src\">Ethnologue, 2026, as cited in Wikipedia, “List of languages by total number of speakers”.</span>"
  },
  "4132d35ac8": {
   "g": "js",
@@ -3184,6 +3343,27 @@
   ],
   "s": "Regional variations (Lahori, Potohari, Multani)"
  },
+ "45e6198dc7": {
+  "g": "html",
+  "p": [
+   "couples/index.html",
+   "diaspora/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html",
+   "travelers/index.html"
+  ],
+  "s": "You keep access for as long as Urdu Academy operates the service. One payment, no subscription. See our <a href=\"https://learn-urdu.online/terms/\">Terms of Service</a>."
+ },
+ "45e692dd38": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Karachi's 20 million people</strong> <span class=\"src\">Census of Pakistan, 2023: 20.38 million, as reported in the press.</span>"
+ },
  "45f448ed9c": {
   "g": "html",
   "p": [
@@ -3239,6 +3419,21 @@
    "travelers/index.html"
   ],
   "s": "<span class=\"region-name\">Sindh &amp; Karachi</span><span class=\"region-urdu\">سندھ</span>"
+ },
+ "4690f39b84": {
+  "g": "html",
+  "p": [
+   "index.html",
+   "couples/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "punjabi/index.html",
+   "students/index.html",
+   "travelers/index.html"
+  ],
+  "s": "Unlimited access · one payment, no subscription"
  },
  "469dd42485": {
   "g": "html",
@@ -3402,6 +3597,13 @@
   ],
   "s": "Read WhatsApp threads slowly"
  },
+ "4a351cd765": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Sources: ONS Census 2021 · GOV.UK · Pew Research Center, 2025 · Statistics Canada, Census 2021 · <a href=\"/sources/\">See all sources</a>"
+ },
  "4a53bfbc7a": {
   "g": "html",
   "p": [
@@ -3415,6 +3617,16 @@
    "media/index.html"
   ],
   "s": "Catch obvious jokes, miss the clever ones"
+ },
+ "4a825645e1": {
+  "g": "html",
+  "p": [
+   "privacy/index.html",
+   "refund/index.html",
+   "sources/index.html",
+   "terms/index.html"
+  ],
+  "s": "← Back to Urdu Academy"
  },
  "4a94aa14cb": {
   "g": "html",
@@ -3443,13 +3655,6 @@
    "muslims/index.html"
   ],
   "s": "The great Urdu Islamic library"
- },
- "4b5c73c7ba": {
-  "g": "attr",
-  "p": [
-   "kids/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Kids (Live 1-on-1)"
  },
  "4b8adb1fe9": {
   "g": "html",
@@ -3597,6 +3802,13 @@
    "poetry/index.html"
   ],
   "s": "The Persian-Urdu connection"
+ },
+ "4e9f36e628": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Sources: Academy of American Poets · <a href=\"/sources/\">See all sources</a>"
  },
  "4f3917a119": {
   "g": "attr",
@@ -3879,6 +4091,13 @@
   ],
   "s": "Urdu has a rich tradition of seerah literature and Islamic history writing. Works by Shibli Nomani, Syed Sulaiman Nadvi, and others are foundational texts in Islamic scholarship."
  },
+ "55ead8a4fa": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Punjab: 127 million people, more than half of Pakistan</strong> <span class=\"src\">Census of Pakistan, 2023: 127.7 million out of 241.5 million, which is 52.9% (our calculation).</span>"
+ },
  "55ffb284af": {
   "g": "html",
   "p": [
@@ -3990,6 +4209,13 @@
    "diaspora/index.html"
   ],
   "s": "What you'll <em>reclaim</em>"
+ },
+ "5827f7624d": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Sources: vidIQ, Dec 2026 · Coca-Cola, Sept 2026 · Ethnologue 2026 · <a href=\"/sources/\">See all sources</a>"
  },
  "583d69f4e7": {
   "g": "html",
@@ -4197,13 +4423,6 @@
    "index.html"
   ],
   "s": "B2 to C1 · <span data-price-inline=\"diaspora\"></span>"
- },
- "5c50fccd72": {
-  "g": "attr",
-  "p": [
-   "women/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Women, with Maria"
  },
  "5c8112ea00": {
   "g": "html",
@@ -4422,6 +4641,13 @@
   ],
   "s": "Both languages, from the start"
  },
+ "602fd1fe43": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Sources: World Bank 2025 · UNDP Pakistan · Payoneer 2019 · <a href=\"/sources/\">See all sources</a>"
+ },
  "60a4cc2121": {
   "g": "js",
   "p": [
@@ -4470,6 +4696,14 @@
    "professionals/index.html"
   ],
   "s": "Formal Urdu for meetings and presentations"
+ },
+ "6188781dc9": {
+  "g": "html",
+  "p": [
+   "privacy/index.html",
+   "terms/index.html"
+  ],
+  "s": "© 2026 Urdu Academy. All rights reserved. Payments processed by Paddle.com as Merchant of Record."
  },
  "61a5e5c2cf": {
   "g": "html",
@@ -4534,6 +4768,13 @@
   ],
   "s": "A friendly 50-minute lesson, one-on-one, from the comfort of home."
  },
+ "628a012e87": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Sources: UNESCO World Heritage Centre · Pakistan Census 2023 · Ethnologue 2026 · <a href=\"/sources/\">See all sources</a>"
+ },
  "62c04911fd": {
   "g": "json",
   "p": [
@@ -4576,6 +4817,13 @@
   ],
   "s": "Read the family group chat fluently. Write a WhatsApp message, an Eid card, a heartfelt note in proper Urdu script."
  },
+ "641e0c20b7": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "2. Punjabi"
+ },
  "6444dd2b99": {
   "g": "html",
   "p": [
@@ -4596,6 +4844,13 @@
    "index.html"
   ],
   "s": "Express opinions, narrate stories, formal vs informal registers, poetry."
+ },
+ "650271e7bc": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "Sources of the figures on this site · Urdu Academy"
  },
  "6515331796": {
   "g": "html",
@@ -4707,13 +4962,6 @@
    "punjabi/index.html"
   ],
   "s": "Urdu + Punjabi"
- },
- "66f54d9c87": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "One payment, no subscriptions. Access is provided on a lifetime basis, meaning for as long as we continue to operate the Service. See our <a href=\"https://learn-urdu.online/terms/\">Terms of Service</a>."
  },
  "675f43fe65": {
   "g": "html",
@@ -5121,6 +5369,13 @@
   ],
   "s": "Emotion, nuance, and humour"
  },
+ "714bd74ea4": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "Figures checked in December 2026. Population, GDP and view counts change every year."
+ },
  "7170b59d42": {
   "g": "attr",
   "p": [
@@ -5191,6 +5446,13 @@
    "media/index.html"
   ],
   "s": "Sarcasm, puns, cultural references, and stand-up comedy. The clever, untranslatable layer that makes 200 million people laugh."
+ },
+ "7391b4ab7b": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>227 million Muslims: the world's 2nd-largest Muslim population</strong> <span class=\"src\">Pew Research Center, figure for 2020, published on 10 June 2025.</span>"
  },
  "73bf702270": {
   "g": "html",
@@ -5355,6 +5617,13 @@
   ],
   "s": "Nasheeds, naats, and hamd traditions"
  },
+ "75f4808b01": {
+  "g": "html",
+  "p": [
+   "refund/index.html"
+  ],
+  "s": "This Refund Policy explains the terms that apply to purchases from Urdu Academy. Our courses are digital products delivered instantly, and this policy reflects that. It applies alongside our <a href=\"https://learn-urdu.online/terms/\">Terms of Service</a>. Please read it carefully before buying."
+ },
  "7605c0d518": {
   "g": "html",
   "p": [
@@ -5382,13 +5651,6 @@
    "kids/index.html"
   ],
   "s": "Urdu for kids, Urdu lessons for children, learn Urdu child, online Urdu tutor kids, Urdu classes children, heritage language kids"
- },
- "7702d9e8a3": {
-  "g": "attr",
-  "p": [
-   "privacy/index.html"
-  ],
-  "s": "UrduAcademy Privacy Policy. How we collect, use, and protect your personal data."
  },
  "7728558d1c": {
   "g": "js",
@@ -5505,13 +5767,6 @@
    "travelers/index.html"
   ],
   "s": "This course is one continuous journey. You land in Karachi at midnight in lesson 1 and stand at the Khunjerab Pass, 4,700 metres up, by lesson 42. Every stop on this map is a lesson you'll live in Urdu."
- },
- "797029e1a7": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Everything you need to go from zero to confident. One payment. No subscriptions. Yours forever. This is the foundation every specialization builds on."
  },
  "798852bc9e": {
   "g": "html",
@@ -5895,6 +6150,20 @@
   ],
   "s": "I'm a qualified Urdu teacher with a Master's degree in Urdu and 10 years of teaching experience. Urdu and Punjabi are my mother tongues, from the heart of Punjab."
  },
+ "825d2dd2d9": {
+  "g": "attr",
+  "p": [
+   "kids/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Kids (Live 1-on-1)"
+ },
+ "82a7a398e1": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>400+ years of written poetry</strong> <span class=\"src\">Muhammad Quli Qutb Shah (1565–1612) was the first Urdu poet to leave a divan, a collected volume of poems.</span>"
+ },
  "82c5e6bf82": {
   "g": "html",
   "p": [
@@ -6023,15 +6292,6 @@
   ],
   "s": "78 million native speakers, 168 million more as a second language. One of the 10 most spoken languages in the world (Ethnologue 2026). Speak Urdu and you can talk with Hindi speakers too: 850 million+ people between the two."
  },
- "852e0c0e06": {
-  "g": "html",
-  "p": [
-   "privacy/index.html",
-   "refund/index.html",
-   "terms/index.html"
-  ],
-  "s": "<span class=\"ur\">اردو</span> <span class=\"nm\">UrduAcademy</span>"
- },
  "8564ecd5b3": {
   "g": "html",
   "p": [
@@ -6150,6 +6410,13 @@
   ],
   "s": "You today"
  },
+ "8916fa9b39": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "Sources: Ethnologue 2026 · Pew Research Center, 2025 · Saudi Census 2022 · <a href=\"/sources/\">See all sources</a>"
+ },
  "891997d352": {
   "g": "attr",
   "p": [
@@ -6261,6 +6528,13 @@
    "muslims/index.html"
   ],
   "s": "I'm not Pakistani. Is this for me?"
+ },
+ "8b210d2229": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Urdu is the mother tongue of 9% of Pakistanis and the common language of all 241 million</strong> <span class=\"src\">Census of Pakistan, 2023.</span>"
  },
  "8b314cf9bf": {
   "g": "html",
@@ -6394,6 +6668,13 @@
    "women/index.html"
   ],
   "s": "Yes. All lessons are taught by Maria, a qualified female Urdu teacher. Many women prefer this, and we're glad to offer it."
+ },
+ "8d992fdc24": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Pasoori: the first Pakistani music video to pass 1 billion YouTube views</strong> <span class=\"src\">Coca-Cola press release, 8 September 2026.</span>"
  },
  "8d9f516b2a": {
   "g": "html",
@@ -6656,6 +6937,13 @@
   ],
   "s": "Read Iqbal, Ghalib, and Faiz in their original beauty, and unlock the ghazal tradition."
  },
+ "924836aef7": {
+  "g": "attr",
+  "p": [
+   "women/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Women, with Maria"
+ },
  "925607ebfc": {
   "g": "html",
   "p": [
@@ -6691,6 +6979,13 @@
    "muslims/index.html"
   ],
   "s": "Follow fragments of the khutbah"
+ },
+ "937cb46e0f": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>415,000 Urdu speakers in Canada</strong> <span class=\"src\">Statistics Canada, Census 2021.</span>"
  },
  "9389b8cffd": {
   "g": "html",
@@ -6873,6 +7168,13 @@
   ],
   "s": "When a word means both \"wound\" and \"flower,\" the couplet works on two levels. Catching that needs advanced vocabulary and instinct."
  },
+ "989f579393": {
+  "g": "html",
+  "p": [
+   "refund/index.html"
+  ],
+  "s": "© 2026 Urdu Academy. All rights reserved. Payments and refunds processed by Paddle.com as Merchant of Record."
+ },
  "98d6f7a932": {
   "g": "html",
   "p": [
@@ -6951,6 +7253,13 @@
   ],
   "s": "The language families actually speak at home. Punjabi is Pakistan's most widely spoken mother tongue: 37% of the country. Built for Urdu speakers, on the vocabulary and grammar you already know. Available on its own or bundled with the A1 to B1 foundation."
  },
+ "9a53eabd48": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>The language that makes 200 million people laugh</strong> <span class=\"src\">Ethnologue, 2026 (246 million speakers in total).</span>"
+ },
  "9b1e5e741a": {
   "g": "html",
   "p": [
@@ -7014,6 +7323,13 @@
   ],
   "s": "Learning the Urdu letters through games, colours, and repetition that actually sticks."
  },
+ "9be0b82e28": {
+  "g": "html",
+  "p": [
+   "women/index.html"
+  ],
+  "s": "Urdu Academy · Urdu for Women (Live 1-on-1 with Maria)"
+ },
  "9c0cef5b1d": {
   "g": "html",
   "p": [
@@ -7027,6 +7343,13 @@
    "muslims/index.html"
   ],
   "s": "It's time for prayer"
+ },
+ "9c5c5096b8": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>270,000 people in England and Wales speak Urdu as their main language. Urdu is the 4th most common main language after English.</strong> <span class=\"src\">Office for National Statistics (ONS), Census 2021.</span>"
  },
  "9d00221a41": {
   "g": "html",
@@ -7084,13 +7407,6 @@
    "muslims/index.html"
   ],
   "s": "A hidden connection"
- },
- "9e5b291c02": {
-  "g": "html",
-  "p": [
-   "privacy/index.html"
-  ],
-  "s": "This Privacy Policy explains how UrduAcademy collects, uses, and protects your personal data when you visit our website at learn-urdu.online, use our learning platform at class.learn-urdu.online, or purchase a course. We are committed to handling your data responsibly and transparently."
  },
  "9e5d4231b1": {
   "g": "html",
@@ -7204,6 +7520,13 @@
   ],
   "s": "Absolutely. This is for any Muslim of any background who wants access to Urdu Islamic content. Many Arab, African, Southeast Asian, and convert Muslims learn Urdu specifically for its Islamic literature and community access."
  },
+ "a109a3c3dd": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Mohenjo-daro's 4,500 years</strong> <span class=\"src\">UNESCO: the city dates from the 3rd millennium BC.</span>"
+ },
  "a13b8d6eea": {
   "g": "html",
   "p": [
@@ -7217,6 +7540,13 @@
    "map.js"
   ],
   "s": "Explore the Travelers track"
+ },
+ "a14cb1e251": {
+  "g": "attr",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "Urdu Academy Privacy Policy. How we collect, use, and protect your personal data."
  },
  "a16536d78d": {
   "g": "js",
@@ -7436,6 +7766,13 @@
   ],
   "s": "You must be at least 18 years old, or the age of majority in your jurisdiction, to purchase a course. If you are under that age, you may use the Service only with the involvement and consent of a parent or legal guardian. By using the Service, you confirm that the information you provide is accurate and that you have the right and capacity to enter into these Terms."
  },
+ "a6249ef59f": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>A $400B+ economy</strong> <span class=\"src\">World Bank, indicator NY.GDP.MKTP.CD: $407.3 billion in 2025.</span>"
+ },
  "a67ed176aa": {
   "g": "html",
   "p": [
@@ -7481,7 +7818,14 @@
  "a7785a2a00": {
   "g": "html",
   "p": [
-   "diaspora/index.html"
+   "couples/index.html",
+   "diaspora/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html",
+   "travelers/index.html"
   ],
   "s": "How long do I keep access?"
  },
@@ -7646,13 +7990,6 @@
   ],
   "s": "boss, kidhar jaana hai?"
  },
- "aabb384132": {
-  "g": "html",
-  "p": [
-   "terms/index.html"
-  ],
-  "s": "Welcome to UrduAcademy. These Terms of Service (\"Terms\") govern your access to and use of the UrduAcademy website at learn-urdu.online, the learning platform at class.learn-urdu.online and all courses, content and materials we provide (together, the \"Service\"). By accessing or using the Service, you agree to be bound by these Terms. If you do not agree, please do not use the Service."
- },
  "aac61b0fc7": {
   "g": "attr",
   "p": [
@@ -7680,6 +8017,13 @@
    "students/index.html"
   ],
   "s": "Fieldwork still needs a translator"
+ },
+ "ab7afaa21c": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Sources: Pakistan Census 2023 · Census of India 2011 · Coca-Cola, Sept 2026 · <a href=\"/sources/\">See all sources</a>"
  },
  "ab9a09af8b": {
   "g": "html",
@@ -7912,19 +8256,19 @@
   ],
   "s": "For any question about this policy, contact us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a>. The Service is operated by XMathpro Ltd, 7 Sir Virgil Naz Street, Port Louis, Mauritius."
  },
+ "b074646480": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "Have you spotted a figure that is out of date or a source that is wrong? Write to us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a> and we will correct it."
+ },
  "b078c05538": {
   "g": "html",
   "p": [
    "muslims/index.html"
   ],
   "s": "In preparation · B2 to C1 · For Muslims seeking knowledge"
- },
- "b08fc082f3": {
-  "g": "html",
-  "p": [
-   "kids/index.html"
-  ],
-  "s": "UrduAcademy · Urdu for Kids (Live 1-on-1)"
  },
  "b0eaa94c59": {
   "g": "html",
@@ -8071,26 +8415,12 @@
   ],
   "s": "A taste of what's inside"
  },
- "b42d547575": {
-  "g": "html",
-  "p": [
-   "refund/index.html"
-  ],
-  "s": "© 2026 UrduAcademy. All rights reserved. Payments and refunds processed by Paddle.com as Merchant of Record."
- },
  "b46fa02c0c": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "Follow recitation and say \"wah wah\" with feeling"
- },
- "b4bf07da26": {
-  "g": "attr",
-  "p": [
-   "terms/index.html"
-  ],
-  "s": "UrduAcademy Terms of Service. The rules and conditions for using our courses and website."
  },
  "b4d51ec236": {
   "g": "json",
@@ -8147,6 +8477,13 @@
    "index.html"
   ],
   "s": "<span data-price=\"foundation\"></span><span> once</span>"
+ },
+ "b5f46ae6b7": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "4. The diasporas"
  },
  "b5fee5d140": {
   "g": "html",
@@ -8295,13 +8632,6 @@
    "students/index.html"
   ],
   "s": "An advanced B2 to C1 specialization to read primary sources, conduct fieldwork, and engage with literature in South Asian studies."
- },
- "b8d322e3c4": {
-  "g": "html",
-  "p": [
-   "refund/index.html"
-  ],
-  "s": "This Refund Policy explains the terms that apply to purchases from UrduAcademy. Our courses are digital products delivered instantly, and this policy reflects that. It applies alongside our <a href=\"https://learn-urdu.online/terms/\">Terms of Service</a>. Please read it carefully before buying."
  },
  "b90e189730": {
   "g": "html",
@@ -8493,6 +8823,13 @@
   ],
   "s": "You are not starting from zero. Your Urdu foundation does most of the heavy lifting. How fast you progress depends on your practice."
  },
+ "be4c57f5f5": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>One of the 10 most spoken languages in the world</strong> <span class=\"src\">Ethnologue, 2026: Urdu ranks 10th.</span>"
+ },
  "be6560084b": {
   "g": "js",
   "p": [
@@ -8500,19 +8837,19 @@
   ],
   "s": "London & UK"
  },
- "be6c123a6e": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Lifetime Access"
- },
  "be83febf6c": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
   "s": "Manages prices but not real talk"
+ },
+ "beb13a9144": {
+  "g": "html",
+  "p": [
+   "terms/index.html"
+  ],
+  "s": "Welcome to Urdu Academy. These Terms of Service (\"Terms\") govern your access to and use of the Urdu Academy website at learn-urdu.online, the learning platform at class.learn-urdu.online and all courses, content and materials we provide (together, the \"Service\"). By accessing or using the Service, you agree to be bound by these Terms. If you do not agree, please do not use the Service."
  },
  "bf2dc192f5": {
   "g": "html",
@@ -8619,19 +8956,6 @@
   ],
   "s": "The sources are waiting."
  },
- "c0979270d5": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
-   "travelers/index.html"
-  ],
-  "s": "Yes. One payment, lifetime access, including all future updates. No subscriptions."
- },
  "c0a9bb2824": {
   "g": "html",
   "p": [
@@ -8720,6 +9044,13 @@
    "privacy/index.html"
   ],
   "s": "Depending on your location, you may have the right to access the personal data we hold about you, to correct it, to request its deletion, to object to or restrict certain processing, to withdraw consent, and to receive a copy of your data in a portable format. To exercise any of these rights, contact us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a>. You may also have the right to lodge a complaint with your local data protection authority."
+ },
+ "c1d19beaca": {
+  "g": "html",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "Privacy Policy · Urdu Academy"
  },
  "c2939bf99a": {
   "g": "html",
@@ -8904,6 +9235,13 @@
    "couples/index.html"
   ],
   "s": "Humour and storytelling"
+ },
+ "c6676c3fad": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "Every figure shown on the Urdu Academy website is listed below with its source and its year, grouped by theme. Where we read a figure in a secondary source that cites the original, or worked it out ourselves from sourced numbers, we say so."
  },
  "c6729fc674": {
   "g": "html",
@@ -9251,13 +9589,6 @@
   ],
   "s": "Many women feel most at ease learning with another woman. With Maria, you have exactly that: a patient, understanding female teacher, a private one-on-one setting, and the freedom to learn without pressure. Whether you're a complete beginner or brushing up, you're welcome here."
  },
- "ce0ab917ab": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "<span class=\"stat-number\">300,000+</span><span class=\"stat-label\">Pakistani-Canadians (Census 2021)</span>"
- },
  "ce4cb395d3": {
   "g": "json",
   "p": [
@@ -9307,6 +9638,13 @@
   ],
   "s": "Khyber Pakhtunkhwa"
  },
+ "cf478c4de6": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "5. Culture and media"
+ },
  "cf480072b7": {
   "g": "html",
   "p": [
@@ -9320,6 +9658,13 @@
    "poetry/index.html"
   ],
   "s": "On desires that are never fulfilled"
+ },
+ "d014891f55": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>120M+ native speakers across Pakistan and India</strong> <span class=\"src\">Our calculation: about 89 million in Pakistan (Census of Pakistan, 2023) + about 33 million in India (Census of India, 2011).</span>"
  },
  "d07014d94f": {
   "g": "html",
@@ -9482,13 +9827,6 @@
    "diaspora/index.html"
   ],
   "s": "An advanced B2 to C1 specialization for the Pakistani diaspora. Move from inherited, family Urdu to a full, cultured command of your heritage language you can pass on."
- },
- "d3beeacea0": {
-  "g": "html",
-  "p": [
-   "refund/index.html"
-  ],
-  "s": "Refund Policy · UrduAcademy"
  },
  "d3d9672c57": {
   "g": "html",
@@ -9708,6 +10046,13 @@
   ],
   "s": "<span class=\"stat-number\">415,000</span><span class=\"stat-label\">Urdu speakers in Canada (Census 2021)</span>"
  },
+ "d788d0a392": {
+  "g": "html",
+  "p": [
+   "kids/index.html"
+  ],
+  "s": "Urdu Academy · Urdu for Kids (Live 1-on-1)"
+ },
  "d7c3353499": {
   "g": "html",
   "p": [
@@ -9715,20 +10060,19 @@
   ],
   "s": "The beautiful Urdu script, taught step by step, at a pace that suits you."
  },
+ "d7c57db1e4": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>680,000 Pakistani Americans. 68% speak Urdu at home.</strong> <span class=\"src\">Pew Research Center, figures for 2023, published on 1 May 2025.</span>"
+ },
  "d7f9d85147": {
   "g": "html",
   "p": [
    "terms/index.html"
   ],
   "s": "record, download (except where a download is expressly offered), or screen-capture lessons for redistribution;"
- },
- "d81e37602c": {
-  "g": "html",
-  "p": [
-   "privacy/index.html",
-   "terms/index.html"
-  ],
-  "s": "© 2026 UrduAcademy. All rights reserved. Payments processed by Paddle.com as Merchant of Record."
  },
  "d841defd34": {
   "g": "html",
@@ -9835,6 +10179,13 @@
    "muslims/index.html"
   ],
   "s": "Words like <span class=\"highlight-word\">صبر</span> (patience), <span class=\"highlight-word\">رحمت</span> (mercy), <span class=\"highlight-word\">علم</span> (knowledge), <span class=\"highlight-word\">تقویٰ</span> (God-consciousness), <span class=\"highlight-word\">ایمان</span> (faith), and <span class=\"highlight-word\">نور</span> (light) are used in Urdu with the same meanings as in the Quran. Learning Urdu doesn't replace Arabic study, but it creates a bridge that makes Arabic vocabulary feel familiar."
+ },
+ "da55633072": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "Sources: Ethnologue 2026 · literary history: Muhammad Quli Qutb Shah (1565–1612) · <a href=\"/sources/\">See all sources</a>"
  },
  "da6af39b52": {
   "g": "html",
@@ -10017,6 +10368,13 @@
    "diaspora/index.html"
   ],
   "s": "That is exactly the starting point this course is designed for. Most of the diaspora speaks a warm but limited Urdu: family, food, feelings. This specialization fills the gaps your family never covered (ideas, opinions, culture) and lifts you to a complete adult command."
+ },
+ "dfb892efaf": {
+  "g": "attr",
+  "p": [
+   "refund/index.html"
+  ],
+  "s": "Urdu Academy Refund Policy. Digital products, immediate access, and your rights."
  },
  "dfc28869a1": {
   "g": "html",
@@ -10207,20 +10565,6 @@
   ],
   "s": "You can already handle the basics on the road. Now reach the fluency that opens the real Pakistan: the long conversations, the stories, the invitations, the country that only exists in Urdu."
  },
- "e442d11edf": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "punjabi/index.html",
-   "students/index.html",
-   "travelers/index.html"
-  ],
-  "s": "Lifetime access and updates"
- },
  "e44cdca4cd": {
   "g": "js",
   "p": [
@@ -10269,19 +10613,6 @@
    "muslims/index.html"
   ],
   "s": "Tafheem ul-Quran, Bahishti Zewar, the great seerah works. You can sound out the words, but reading them fluently and fully is another level."
- },
- "e4ca9c25aa": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
-   "travelers/index.html"
-  ],
-  "s": "Is access really for life?"
  },
  "e4e8838faf": {
   "g": "html",
@@ -10375,6 +10706,13 @@
   ],
   "s": "Earn the Invitations"
  },
+ "e6dfc37c6d": {
+  "g": "attr",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "Where the figures on the Urdu Academy website come from: every statistic about Urdu, Punjabi, Pakistan and the diasporas, with its source and year."
+ },
  "e6e6a1cdf4": {
   "g": "js",
   "p": [
@@ -10396,6 +10734,13 @@
    "couples/index.html"
   ],
   "s": "Participating in real family decisions"
+ },
+ "e71424c68b": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>5 of the world's 14 peaks above 8,000 m</strong> <span class=\"src\">K2, Nanga Parbat, Gasherbrum I, Broad Peak and Gasherbrum II.</span>"
  },
  "e72458f94f": {
   "g": "html",
@@ -10588,15 +10933,6 @@
   ],
   "s": "Women come to Urdu for all kinds of reasons. Maria meets you wherever you are."
  },
- "eb4ddfb57b": {
-  "g": "html",
-  "p": [
-   "privacy/index.html",
-   "refund/index.html",
-   "terms/index.html"
-  ],
-  "s": "← Back to UrduAcademy"
- },
  "eb72781773": {
   "g": "html",
   "p": [
@@ -10751,6 +11087,13 @@
   ],
   "s": "What awaits you in the <em>original</em>"
  },
+ "ed7698f689": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>Pakistan's most widely spoken mother tongue: 37% of the country</strong> <span class=\"src\">Census of Pakistan, 2023: 36.98%.</span>"
+ },
  "ed9c8a5071": {
   "g": "html",
   "p": [
@@ -10792,6 +11135,13 @@
    "media/index.html"
   ],
   "s": "Lyrics &amp; Poetry"
+ },
+ "eed1d08867": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>1.2M+ Pakistani residents in the United Arab Emirates</strong> <span class=\"src\">An unofficial minimum estimate. No official figure by nationality is published.</span>"
  },
  "eef36d8054": {
   "g": "html",
@@ -10849,13 +11199,6 @@
   ],
   "s": "What advanced Urdu <em>unlocks</em>"
  },
- "f0e982db58": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "All future updates included"
- },
  "f0f4470ee0": {
   "g": "html",
   "p": [
@@ -10897,6 +11240,13 @@
    "muslims/index.html"
   ],
   "s": "The khutbah, beginning to end"
+ },
+ "f1ce3a04e7": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>1.6 million people of Pakistani heritage in England and Wales: 2.7% of the population</strong> <span class=\"src\">GOV.UK, from the Census 2021.</span>"
  },
  "f215e48f56": {
   "g": "html",
@@ -10968,20 +11318,6 @@
    "students/index.html"
   ],
   "s": "Lean on English-language media for Pakistan"
- },
- "f33932004d": {
-  "g": "html",
-  "p": [
-   "privacy/index.html"
-  ],
-  "s": "Privacy Policy · UrduAcademy"
- },
- "f34283e3e8": {
-  "g": "html",
-  "p": [
-   "women/index.html"
-  ],
-  "s": "UrduAcademy · Urdu for Women (Live 1-on-1 with Maria)"
  },
  "f3548522b4": {
   "g": "html",
@@ -11081,13 +11417,6 @@
    "travelers/index.html"
   ],
   "s": "\"Come have chai at my house.\" \"Stay in our village tonight.\" \"Let me show you the real Lahore.\" These come to people who can truly converse."
- },
- "f51a3e0ef4": {
-  "g": "attr",
-  "p": [
-   "refund/index.html"
-  ],
-  "s": "UrduAcademy Refund Policy. Digital products, immediate access, and your rights."
  },
  "f564d174e6": {
   "g": "html",
@@ -11272,6 +11601,13 @@
    "travelers/index.html"
   ],
   "s": "Go past transactions into real talk: opinions, stories, debate, humour. Become the foreigner locals actually open up to."
+ },
+ "faacb727fc": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Unlimited access"
  },
  "fadcdb7a43": {
   "g": "html",
@@ -11521,6 +11857,13 @@
   ],
   "s": "Negotiate Like an Insider"
  },
+ "ff157c56e4": {
+  "g": "html",
+  "p": [
+   "sources/index.html"
+  ],
+  "s": "<strong>255 million people: the world's 5th most populous country</strong> <span class=\"src\">World Bank, indicator SP.POP.TOTL: 255.2 million in 2025.</span>"
+ },
  "ff325d7d9f": {
   "g": "html",
   "p": [
@@ -11534,6 +11877,13 @@
    "media/index.html"
   ],
   "s": "I already follow some Urdu from dramas. Is this for me?"
+ },
+ "ff5486e87f": {
+  "g": "attr",
+  "p": [
+   "kids/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Kids"
  },
  "ff86636967": {
   "g": "html",

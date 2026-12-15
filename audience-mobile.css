@@ -312,3 +312,8 @@ html { overflow-x: hidden; }
 @supports (overflow-x: clip) {
     html, body { overflow-x: clip; }
 }
+
+/* --- SOURCES DES CHIFFRES : ligne discrète sous une rangée de statistiques --- */
+.stats-sources { max-width: 640px; margin: 22px auto 0; padding: 0 12px; text-align: center; font-size: 0.75rem; line-height: 1.6; font-weight: 300; letter-spacing: 0.02em; text-transform: none; color: var(--text-muted, #8a8f78); overflow-wrap: anywhere; }
+.stats-sources a { color: var(--gold, #d4a853); white-space: nowrap; }
+.stats-sources a:hover { text-decoration: underline; }

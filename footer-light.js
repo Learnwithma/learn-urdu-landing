@@ -1,5 +1,5 @@
 /* ============================================
-   UrduAcademy — FOOTER CLAIR (Kids / Women)
+   Urdu Academy — FOOTER CLAIR (Kids / Women)
    Footer autonome avec son propre CSS clair.
 ============================================= */
 (function() {
@@ -45,6 +45,7 @@
             + '    <a href="' + (u.terms || '#') + '">Terms</a>'
             + '    <a href="' + (u.privacy || '#') + '">Privacy</a>'
             + '    <a href="' + (u.refund || '#') + '">Refund</a>'
+            + '    <a href="' + (u.sources || '#') + '">Sources</a>'
             + '  </div>'
             + '  <div class="fl-col">'
             + '    <h4>Connect</h4>'

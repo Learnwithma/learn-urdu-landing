@@ -83,6 +83,7 @@ var SITE_CONFIG = {
         terms:          'https://learn-urdu.online/terms/',
         privacy:        'https://learn-urdu.online/privacy/',
         refund:         'https://learn-urdu.online/refund/',
+        sources:        'https://learn-urdu.online/sources/',
         tiktok:         'https://www.tiktok.com/@urduacademyofficial',
         email:          'mailto:learnurduwithma@gmail.com'
     },

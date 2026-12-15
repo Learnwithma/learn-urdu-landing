@@ -1,5 +1,5 @@
 /* ============================================
-   UrduAcademy — MASCOTTE BALADEUSE
+   Urdu Academy — MASCOTTE BALADEUSE
    Partagée par /kids/ et /women/.
    Chaque page définit AVANT ce script :
    <script>

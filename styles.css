@@ -309,3 +309,8 @@ body::after { content: ''; position: fixed; top: 0; left: 0; width: 100%; height
     .feature-card:active, .audience-card:active { transform: scale(0.98); transition: transform 0.1s ease; }
     .pricing-btn:active, .hero-btn:active { transform: scale(0.97); transition: transform 0.1s ease; }
 }
+
+/* --- SOURCES DES CHIFFRES : ligne discrète sous une rangée de statistiques --- */
+.stats-sources { max-width: 640px; margin: 22px auto 0; padding: 0 12px; text-align: center; font-size: 0.75rem; line-height: 1.6; font-weight: 300; letter-spacing: 0.02em; text-transform: none; color: var(--color-text-muted); overflow-wrap: anywhere; }
+.stats-sources a { color: var(--color-gold); white-space: nowrap; }
+.stats-sources a:hover { text-decoration: underline; }
