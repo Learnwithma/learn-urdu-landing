@@ -112,7 +112,7 @@ a { color: var(--amber-light); text-decoration: none; transition: color 0.3s eas
 
 /* STATS */
 .stats-row { display: flex; justify-content: center; gap: clamp(30px, 6vw, 80px); flex-wrap: wrap; max-width: var(--container-width); margin: 0 auto; text-align: center; }
-.stat-item { min-width: 130px; }
+.stat-item { min-width: 130px; max-width: 210px; }
 .stat-number { display: block; font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 700; color: var(--gold); line-height: 1.2; }
 .stat-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); line-height: 1.4; }
 

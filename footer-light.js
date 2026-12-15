@@ -26,7 +26,7 @@
             + '<div class="fl-grid">'
             + '  <div class="fl-brand">'
             + '    <span class="logo-urdu">\u0627\u0631\u062F\u0648</span>'
-            + '    <span class="logo-text">UrduAcademy</span>'
+            + '    <span class="logo-text">Urdu Academy</span>'
             + '    <p class="fl-tag">Making Urdu accessible to the world.</p>'
             + '  </div>'
             + '  <div class="fl-col">'
@@ -53,7 +53,7 @@
             + '  </div>'
             + '</div>'
             + '<div class="fl-bottom">'
-            + '  <p>&copy; 2026 UrduAcademy. All rights reserved.</p>'
+            + '  <p>&copy; 2026 Urdu Academy. All rights reserved.</p>'
             + '</div>';
     }
 })();

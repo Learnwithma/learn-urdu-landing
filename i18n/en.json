@@ -52,19 +52,19 @@
   ],
   "s": "Reading at research speed"
  },
- "00c239fd0d": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "A complete beginner needs 6-8 months for Urdu. An Urdu speaker needs 6-8 weeks for conversational Punjabi. Your Urdu foundation does most of the heavy lifting."
- },
  "00ccd41882": {
   "g": "html",
   "p": [
    "privacy/index.html"
   ],
   "s": "7. Data retention"
+ },
+ "00cdf907e1": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The Karakoram Highway from Rawalpindi to Gilgit"
  },
  "00d088e551": {
   "g": "html",
@@ -143,19 +143,19 @@
   ],
   "s": "Lesson by lesson, you read, write, and speak more, with a teacher who believes in you."
  },
- "0313a6b861": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Region &amp; Crossover"
- },
  "03288297e1": {
   "g": "html",
   "p": [
    "kids/index.html"
   ],
   "s": "How it <span class=\"hl\">works</span>"
+ },
+ "0329abd0d2": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "How is this different from the Poetry specialization?"
  },
  "034328b0dc": {
   "g": "attr",
@@ -171,6 +171,13 @@
    "nav.js"
   ],
   "s": "Regions"
+ },
+ "0398bddb49": {
+  "g": "attr",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Urdu Academy : Punjabi After Urdu"
  },
  "03a395f88f": {
   "g": "html",
@@ -193,13 +200,6 @@
   ],
   "s": "Saadat Hasan Manto, Ismat Chughtai, Faiz Ahmed Faiz, Qurratulain Hyder. One of the world's great literary traditions."
  },
- "03bf32a41c": {
-  "g": "attr",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Poetry Lovers (B2 to C1)"
- },
  "043bbedce8": {
   "g": "html",
   "p": [
@@ -220,20 +220,6 @@
    "professionals/index.html"
   ],
   "s": "Can my company expense this?"
- },
- "0480ac1123": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "News, notices, and social media"
- },
- "048ae441da": {
-  "g": "attr",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Mixed Couples (B2 to C1)"
  },
  "0494a618b2": {
   "g": "html",
@@ -257,8 +243,14 @@
   "s": "Following rapid, natural dialogue"
  },
  "04d2fd852a": {
-  "g": "js",
+  "g": "html",
   "p": [
+   "couples/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html",
    "config.js"
   ],
   "s": "Coming Soon"
@@ -276,6 +268,13 @@
    "couples/index.html"
   ],
   "s": "Urdu for Mixed Couples (B2 to C1)"
+ },
+ "0531d72d29": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Swat and Malam Jabba, then the capstone: Frontier Stories"
  },
  "053b821f9b": {
   "g": "html",
@@ -346,6 +345,13 @@
    "kids/index.html"
   ],
   "s": "Fun, gentle 1-on-1 Urdu lessons for children up to 12, with Maria. Help your child read, write, and speak the language of their heritage."
+ },
+ "06070e3ec4": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "What you'll be able <em>to do</em>"
  },
  "06078b2932": {
   "g": "html",
@@ -435,6 +441,13 @@
   ],
   "s": "Diaspora"
  },
+ "07a219194e": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "In preparation · B2 to C1 · For lovers of poetry"
+ },
  "07e540bc7a": {
   "g": "html",
   "p": [
@@ -484,12 +497,12 @@
   ],
   "s": "Political Science"
  },
- "097b9a6e64": {
+ "0926d32ba6": {
   "g": "html",
   "p": [
-   "professionals/index.html"
+   "travelers/index.html"
   ],
-  "s": "B2 to C1 · For business professionals"
+  "s": "Punjab: Bazaars and Poets"
  },
  "097d3b94d1": {
   "g": "html",
@@ -504,13 +517,6 @@
    "muslims/index.html"
   ],
   "s": "An advanced B2 to C1 specialization to access Islamic literature, bayans, khutbahs, and the global Ummah in the original Urdu."
- },
- "098f75f294": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "Understand a bayan in full, feeling every word. Read Maududi and Thanvi in the original. Follow the khutbah from beginning to end. Discuss deep matters of faith in the language that binds the largest Muslim community on earth."
  },
  "09dc5d3801": {
   "g": "html",
@@ -547,6 +553,13 @@
   ],
   "s": "The Ummah speaks Urdu"
  },
+ "0a717511b6": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Wagah, a wedding, then the capstone: The Tea House Debate"
+ },
  "0a8bda055d": {
   "g": "html",
   "p": [
@@ -567,6 +580,13 @@
    "travelers/index.html"
   ],
   "s": "Follow the <em>route</em>"
+ },
+ "0aeec7633f": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "300,000+ Pakistani-Canadians (Census 2021)"
  },
  "0afa6a6db7": {
   "g": "html",
@@ -589,6 +609,13 @@
   ],
   "s": "Real conversations with nana, nani, dada, dadi. The connection that only their own language can create."
  },
+ "0b31c48a7c": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Speaking Urdu with your children at home"
+ },
  "0b375aa799": {
   "g": "html",
   "p": [
@@ -596,12 +623,12 @@
   ],
   "s": "The masters"
  },
- "0b5b91bfa5": {
+ "0b463aea48": {
   "g": "html",
   "p": [
-   "punjabi/index.html"
+   "diaspora/index.html"
   ],
-  "s": "Punjab is 60% of Pakistan"
+  "s": "Urdu Academy · Urdu for the Diaspora (B2 to C1)"
  },
  "0b5f63f7cb": {
   "g": "html",
@@ -609,6 +636,20 @@
    "diaspora/index.html"
   ],
   "s": "Your journey home"
+ },
+ "0b6cd1dbcc": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The Nanga Parbat viewpoint at Raikot and the Gilgit bazaar"
+ },
+ "0b763f6b80": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "An evening in Saddar"
  },
  "0ba4b2c7dc": {
   "g": "html",
@@ -661,13 +702,6 @@
   ],
   "s": "Terms of Service"
  },
- "0ce2b18cb4": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "<span class=\"stat-number\">130M+</span><span class=\"stat-label\">Punjabi speakers worldwide</span>"
- },
  "0d085f0d84": {
   "g": "html",
   "p": [
@@ -717,6 +751,13 @@
   ],
   "s": "Move past family talk into ideas, opinions, emotion and abstraction. Hold a real conversation about anything, not just the everyday."
  },
+ "0e02180202": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "How much is this ajrak?"
+ },
  "0e0528a3c7": {
   "g": "html",
   "p": [
@@ -745,13 +786,6 @@
   ],
   "s": "Read and write fast business Urdu"
  },
- "0e6dc73d40": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Cross-border: fluent Urdu in India"
- },
  "0e8877b0c5": {
   "g": "html",
   "p": [
@@ -766,19 +800,19 @@
   ],
   "s": "Invitations you can't Google"
  },
- "0eb65a2c6a": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"media\"></span>"
- },
  "0ecc8f334a": {
   "g": "html",
   "p": [
    "privacy/index.html"
   ],
   "s": "send you marketing emails about our courses, only where you have agreed to receive them, with the ability to unsubscribe at any time;"
+ },
+ "0efbfd4626": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "<span class=\"stat-number\">$38.3B</span><span class=\"stat-label\">Sent home by overseas Pakistanis in FY2025: a record</span>"
  },
  "0f002982fc": {
   "g": "html",
@@ -793,6 +827,13 @@
    "professionals/index.html"
   ],
   "s": "Yes. Urdu and Hindi are mutually intelligible in conversation. Your Urdu works in Delhi, Mumbai, Hyderabad, Lucknow, and across northern India's business landscape."
+ },
+ "0f435f08b2": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "pehle Multan, phir Lahore. poora Punjab dekhna hai. aur aap log?"
  },
  "0f4cffa6f5": {
   "g": "html",
@@ -864,6 +905,13 @@
   ],
   "s": "advanced Urdu academic, Urdu B2 C1 research, Urdu South Asian studies, Urdu primary sources, read Manto Urdu, Urdu fieldwork, Urdu dissertation"
  },
+ "1051c21ece": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "A village homestay in rural Sindh, then the capstone: Retelling Sindh"
+ },
  "105665e58b": {
   "g": "html",
   "p": [
@@ -891,6 +939,13 @@
    "diaspora/index.html"
   ],
   "s": "Speaking the living Urdu of today's Pakistan"
+ },
+ "10e7b6c557": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "For those who already speak Urdu"
  },
  "11137b9933": {
   "g": "html",
@@ -920,13 +975,6 @@
   ],
   "s": "Will this work for India too?"
  },
- "1187f99c05": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Going where tourists never reach"
- },
  "11b9b142ac": {
   "g": "html",
   "p": [
@@ -934,19 +982,19 @@
   ],
   "s": "You manage headlines, but full editorials in Jang, Express, or Geo, the texts that shape opinion, move too fast."
  },
+ "1202859c1e": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "<span class=\"stat-number\">18M</span> <span class=\"stat-label\">Subscribers to Coke Studio Pakistan on YouTube (2026)</span>"
+ },
  "12532d83ae": {
   "g": "js",
   "p": [
    "kids/index.html"
   ],
   "s": "Well done!"
- },
- "126a2f36ce": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Opinions, debate, and humour"
  },
  "126ada1ca7": {
   "g": "html",
@@ -984,12 +1032,12 @@
   ],
   "s": "Poets you'll finally <em>read</em>"
  },
- "12f611cc0f": {
+ "1306cb7675": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
-  "s": "How much is this?"
+  "s": "Don't stay at the surface of the journey. Be the one who went all the way."
  },
  "130df30f23": {
   "g": "html",
@@ -998,6 +1046,13 @@
   ],
   "s": "Poetry, music, cuisine, history. Language lives in culture, and we teach both."
  },
+ "130e891a86": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The course is set entirely in Pakistan, from Karachi to the Khunjerab Pass."
+ },
  "1349b8c0ab": {
   "g": "html",
   "p": [
@@ -1005,12 +1060,12 @@
   ],
   "s": "You read slowly and miss a lot"
  },
- "13765cf11d": {
+ "13892e7723": {
   "g": "html",
   "p": [
-   "muslims/index.html"
+   "travelers/index.html"
   ],
-  "s": "In East London mosques. In Houston Islamic centres. In Dubai's Pakistani community. In Madinah during Hajj season. Wherever Muslims gather in significant numbers, Urdu is spoken. Learning it doesn't just give you access to books and lectures. It gives you access to people, to brotherhood, to a global network of faith that speaks one language."
+  "s": "45 lessons from Karachi to the Khunjerab Pass"
  },
  "1395207018": {
   "g": "html",
@@ -1032,13 +1087,6 @@
    "couples/index.html"
   ],
   "s": "Family dinners still slip past you"
- },
- "146287c9b6": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "No more sounding it out"
  },
  "14930ce2b9": {
   "g": "html",
@@ -1075,12 +1123,12 @@
   ],
   "s": "Lesson by lesson, your child reads, writes, and speaks more Urdu."
  },
- "161d067a18": {
+ "15d5054de3": {
   "g": "html",
   "p": [
-   "punjabi/index.html"
+   "index.html"
   ],
-  "s": "4 complete modules"
+  "s": "Advanced real-world Urdu for navigating Pakistan with true confidence."
  },
  "1635e5ebff": {
   "g": "html",
@@ -1103,6 +1151,13 @@
    "women/index.html"
   ],
   "s": "Start with a trial at a special price"
+ },
+ "16c3c149b8": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Real dialogues from daily life in Pakistan. Speak naturally, not textbook phrases."
  },
  "16c5a8ac67": {
   "g": "html",
@@ -1181,13 +1236,6 @@
   ],
   "s": "I can already get by in Urdu. Is this for me?"
  },
- "184278d037": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "I love your country"
- },
  "1869e10fa4": {
   "g": "html",
   "p": [
@@ -1202,12 +1250,12 @@
   ],
   "s": "10. International transfers"
  },
- "18e5d537d6": {
-  "g": "html",
+ "18b9830c85": {
+  "g": "js",
   "p": [
-   "travelers/index.html"
+   "map.js"
   ],
-  "s": "Culture &amp; Depth"
+  "s": "270,000 people in England and Wales speak Urdu as their main language (Census 2021)"
  },
  "18edc572b1": {
   "g": "html",
@@ -1216,12 +1264,12 @@
   ],
   "s": "Speak warmly with your partner's family, your in-laws, and the community in the language of their hearts."
  },
- "192ead9471": {
+ "193a5b8255": {
   "g": "html",
   "p": [
-   "professionals/index.html"
+   "students/index.html"
   ],
-  "s": "The market is 240 million people. The language is learnable. The ROI is every meeting, every negotiation, every relationship you build from here on out."
+  "s": "<span class=\"stat-number\">246M</span><span class=\"stat-label\">Speakers worldwide (native + second language)</span>"
  },
  "197e20cc51": {
   "g": "html",
@@ -1230,19 +1278,19 @@
   ],
   "s": "<span>Frontier</span><span>Culture</span><span>Mountains</span>"
  },
+ "199c7d6f8f": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "<span class=\"stat-number\">246M</span> <span class=\"stat-label\">Urdu speakers worldwide (native + second language)</span>"
+ },
  "19f1037bd6": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "Form, imagery, and the masters"
- },
- "19f4e92f5a": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Lifetime access to 4 complete modules, Sufi poetry readings, music lyric breakdowns, downloadable materials, and all future updates. One payment, no subscriptions."
  },
  "1a81df9a57": {
   "g": "html",
@@ -1282,19 +1330,19 @@
   ],
   "s": "Mughal heritage, the food capital. Anarkali Bazaar, Badshahi Mosque, Wagah Border ceremony."
  },
+ "1ae020cef6": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Ideal if you don't speak Urdu yet"
+ },
  "1ae149e356": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "The poets are waiting."
- },
- "1b4ffeaaf8": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "<span class=\"stat-number\">#1</span><span class=\"stat-label\">Most spoken language among Muslims after Arabic</span>"
  },
  "1b5d56ec3c": {
   "g": "js",
@@ -1338,6 +1386,13 @@
   ],
   "s": "I love teaching children. My lessons are warm, patient, and full of little games, stories, and songs, so your child looks forward to every class. We go at their pace, and we celebrate every small win together."
  },
+ "1dca768ba1": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Boss, where to?"
+ },
  "1def176b43": {
   "g": "html",
   "p": [
@@ -1380,13 +1435,6 @@
   ],
   "s": "Book your first lesson with Maria. Start with a trial at a special price: a warm, comfortable introduction to the beautiful Urdu language, woman to woman."
  },
- "1f1ade90d4": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "At 3 to 4 hours per week, expect to reach a confident, cultured command in about 6 months. Because you already speak, progress is faster than you think. Every lesson builds on Urdu you already carry."
- },
  "1f4d234a96": {
   "g": "html",
   "p": [
@@ -1421,13 +1469,6 @@
    "map.js"
   ],
   "s": "From cab driver to CEO, Urdu opens doors."
- },
- "204d1247a1": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Sentence structure, verb conjugation, postpositions. The grammar is close enough that you'll feel at home immediately. The differences are learnable in weeks, not months."
  },
  "206635cdb9": {
   "g": "html",
@@ -1485,13 +1526,6 @@
   ],
   "s": "Command the Meeting"
  },
- "210870f804": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Yes. Urdu and Hindi are mutually intelligible in spoken form. You'll be understood across Pakistan and most of northern India."
- },
  "216b117e10": {
   "g": "html",
   "p": [
@@ -1512,13 +1546,6 @@
    "terms/index.html"
   ],
   "s": "10. Availability and changes"
- },
- "218f802d70": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "On the paradox of expression"
  },
  "219e425b04": {
   "g": "html",
@@ -1541,19 +1568,12 @@
   ],
   "s": "Your Urdu froze the year your family left. Modern Pakistan speaks, jokes and writes in ways you half-recognise."
  },
- "22379ecebf": {
-  "g": "attr",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Professionals (B2 to C1)"
- },
- "2246729ee0": {
+ "21c4f2a93c": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
-  "s": "Traveller Specialization"
+  "s": "Module 1 · Lessons 1–11"
  },
  "225da13d26": {
   "g": "html",
@@ -1561,6 +1581,13 @@
    "students/index.html"
   ],
   "s": "Decode simple Urdu but read literature slowly"
+ },
+ "225f9ee734": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Punjabi Sounds and Tones"
  },
  "229608a8d0": {
   "g": "html",
@@ -1590,6 +1617,13 @@
   ],
   "s": "A method rooted in <em>beauty</em>"
  },
+ "230864527f": {
+  "g": "html",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "In preparation · B2 to C1 · For couples bridging two worlds"
+ },
  "231ca22431": {
   "g": "html",
   "p": [
@@ -1618,6 +1652,13 @@
   ],
   "s": "Interview subjects in their own language"
  },
+ "235374bbfb": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "<span class=\"stat-number\">7B+</span> <span class=\"stat-label\">Views on Coke Studio Pakistan's YouTube channel (2026)</span>"
+ },
  "2357dbfb05": {
   "g": "html",
   "p": [
@@ -1638,6 +1679,13 @@
    "poetry/index.html"
   ],
   "s": "Urdu for Poetry Lovers (B2 to C1)"
+ },
+ "241e42214b": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "680,000 Pakistani-Americans (2023)"
  },
  "246135f11a": {
   "g": "html",
@@ -1674,12 +1722,12 @@
   ],
   "s": "Urdu alphabet, basic greetings, numbers, simple sentences."
  },
- "251d944ea8": {
+ "251071404d": {
   "g": "html",
   "p": [
-   "professionals/index.html"
+   "punjabi/index.html"
   ],
-  "s": "<span class=\"stat-number\">240M+</span><span class=\"stat-label\">Population (5th largest)</span>"
+  "s": "A head start"
  },
  "253e996efc": {
   "g": "html",
@@ -1717,26 +1765,6 @@
   ],
   "s": "Citation and transliteration"
  },
- "25cda71bc3": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"professionals\"></span>"
- },
- "266d2ba3a4": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html"
-  ],
-  "s": "You in 6 months"
- },
  "267db97cca": {
   "g": "html",
   "p": [
@@ -1750,6 +1778,13 @@
    "couples/index.html"
   ],
   "s": "Emotion &amp; Nuance"
+ },
+ "26d2fdfd89": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Centuries of ghazals, nazms, marsiyas. You've stepped in. Now you want to read it fluently, the way the tradition is meant to be read."
  },
  "26d8bc8786": {
   "g": "html",
@@ -1771,13 +1806,6 @@
    "punjabi/index.html"
   ],
   "s": "Come on, let's go!"
- },
- "2703c3250d": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "1.5M+ Urdu speakers in the UK"
  },
  "273a014079": {
   "g": "js",
@@ -1807,20 +1835,6 @@
   ],
   "s": "We want to work with you"
  },
- "2783b3f154": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "B2 to C1 · For drama fans and music lovers"
- },
- "27a429e817": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Urdu and Hindi are mutually intelligible in conversation. With fluent Urdu, you can navigate Delhi's Chandni Chowk, explore Lucknow's nawabi culture, eat your way through Hyderabad's biryani trail, and connect across northern India. Two countries for the price of one specialization."
- },
  "27b3605c8a": {
   "g": "html",
   "p": [
@@ -1834,6 +1848,13 @@
    "women/index.html"
   ],
   "s": "Choose a time that suits you. Start with a trial at a special price."
+ },
+ "27e8aa5495": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "<span class=\"stat-number\">850M+</span><span class=\"stat-label\">Urdu and Hindi speakers combined. Spoken Urdu is understood by Hindi speakers too.</span>"
  },
  "2821947e96": {
   "g": "html",
@@ -1891,6 +1912,13 @@
   ],
   "s": "Enter the <em>tradition</em>"
  },
+ "2904ce2a2e": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "<span class=\"stat-number\">4th</span><span class=\"stat-label\">Fastest-growing freelance market in the world, #1 in Asia (Payoneer, 2019)</span>"
+ },
  "2908d38de8": {
   "g": "html",
   "p": [
@@ -1933,13 +1961,6 @@
   ],
   "s": "Structured Progress"
  },
- "2a3b874087": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Which bus goes to Hunza?"
- },
  "2a3df7efe9": {
   "g": "html",
   "p": [
@@ -1978,7 +1999,8 @@
  "2b67024599": {
   "g": "js",
   "p": [
-   "footer.js"
+   "footer.js",
+   "footer-light.js"
   ],
   "s": "© 2026 Urdu Academy. All rights reserved."
  },
@@ -2003,13 +2025,6 @@
   ],
   "s": "9. Educational purpose and no guarantee of results"
  },
- "2bd48eb82c": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Punjabi alone (£99) assumes you already know Urdu. The bundle (£349) adds the complete A1 to B1 Urdu foundation, ideal if you want both languages from the start and save compared to buying them separately."
- },
  "2bf1c38075": {
   "g": "html",
   "p": [
@@ -2024,19 +2039,19 @@
   ],
   "s": "UrduAcademy : Urdu for Women"
  },
- "2c22da1e6d": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "<span class=\"stat-number\">1000s</span> <span class=\"stat-label\">Of published divans</span>"
- },
  "2c4c10f2ea": {
   "g": "html",
   "p": [
    "privacy/index.html"
   ],
   "s": "5. Sharing your data"
+ },
+ "2c95520f1e": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Haggling at Empress Market, the bun kebab, rickshaw philosophy"
  },
  "2cb895cf91": {
   "g": "html",
@@ -2065,6 +2080,13 @@
    "travelers/index.html"
   ],
   "s": "The road is waiting."
+ },
+ "2d257b6dbc": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "<span class=\"stat-number\">400+</span> <span class=\"stat-label\">Years of ghazals written in Urdu</span>"
  },
  "2d796b963d": {
   "g": "html",
@@ -2143,13 +2165,6 @@
   ],
   "s": "You catch the gist of an Urdu lecture but miss the depth, the subtlety, the moments that move millions. The nuance still escapes you."
  },
- "2f38785b0d": {
-  "g": "attr",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "UrduAcademy : Punjabi After Urdu"
- },
  "2f3b1fb2d6": {
   "g": "html",
   "p": [
@@ -2186,12 +2201,12 @@
   ],
   "s": "How are you?"
  },
- "30719676b7": {
-  "g": "html",
+ "30b7a11f93": {
+  "g": "attr",
   "p": [
-   "punjabi/index.html"
+   "poetry/index.html"
   ],
-  "s": "Most everyday words are the same or very similar. You already know thousands of Punjabi words without realising it. The course focuses on the 30% that's different."
+  "s": "Urdu Academy : Read Urdu Poetry in the Original (B2 to C1)"
  },
  "30c33710dd": {
   "g": "html",
@@ -2284,6 +2299,13 @@
   ],
   "s": "Blessed Ramadan to you"
  },
+ "3289d451e9": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Lessons are studied online, on phone or computer. Offline downloads are not available."
+ },
  "3291ee4c2c": {
   "g": "html",
   "p": [
@@ -2305,12 +2327,33 @@
   ],
   "s": "Negotiate directly and get better terms"
  },
+ "32cfbd2015": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Coke Studio Pakistan: 18 million subscribers, 7 billion+ views on YouTube (2026). But \"Tajdar-e-Haram,\" \"Afreen Afreen,\" \"Pasoori\" hit differently when you understand every word. The lyrics are poetry. You deserve to hear them."
+ },
  "3321d064fe": {
   "g": "html",
   "p": [
    "professionals/index.html"
   ],
   "s": "Advanced Negotiation"
+ },
+ "332ef37e13": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Urdu Academy · For Media Lovers (B2 to C1)"
+ },
+ "33694c0118": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "<span class=\"stat-number\">120M+</span><span class=\"stat-label\">Native speakers across Pakistan and India</span>"
  },
  "336c1ded46": {
   "g": "html",
@@ -2333,13 +2376,6 @@
   ],
   "s": "Join the tradition, not just admire it"
  },
- "33a4720c3d": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Bus adda kahan hai?"
- },
  "33e9a0ea93": {
   "g": "html",
   "p": [
@@ -2353,13 +2389,6 @@
    "index.html"
   ],
   "s": "Complete Urdu A1 to B1"
- },
- "345d2bbe4e": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Khana bohat mazaydar hai"
  },
  "347e6f94d9": {
   "g": "html",
@@ -2378,13 +2407,7 @@
  "34b5e1e34f": {
   "g": "html",
   "p": [
-   "couples/index.html",
    "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
    "travelers/index.html"
   ],
   "s": "Best value · save <span data-price-save=\"foundation_bundle\"></span>"
@@ -2424,6 +2447,20 @@
   ],
   "s": "From decoding to true reading"
  },
+ "358f239fed": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "1.8M Pakistanis in Saudi Arabia (Census 2022)"
+ },
+ "35cbe9b3b5": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Speaking Urdu to children"
+ },
  "3611887858": {
   "g": "html",
   "p": [
@@ -2444,6 +2481,13 @@
    "women/index.html"
   ],
   "s": "Grow with confidence"
+ },
+ "363a32917e": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "The market is 255 million people (2025). The language is learnable. The ROI is every meeting, every negotiation, every relationship you build from here on out."
  },
  "367864ac66": {
   "g": "html",
@@ -2487,6 +2531,13 @@
   ],
   "s": "The full Students B2 to C1 specialization"
  },
+ "37576cedfb": {
+  "g": "attr",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Poetry Lovers (B2 to C1)"
+ },
  "375c1b8692": {
   "g": "html",
   "p": [
@@ -2494,12 +2545,12 @@
   ],
   "s": "The course teaches the Urdu language with Islamic content and context woven in naturally. It's respectful of all schools of thought and focused on the language itself, not on promoting any particular interpretation."
  },
- "3780c9f68c": {
-  "g": "js",
+ "378bd11586": {
+  "g": "html",
   "p": [
-   "map.js"
+   "punjabi/index.html"
   ],
-  "s": "2M+ Pakistanis in Saudi Arabia"
+  "s": "Imagine understanding every word when the family switches to Punjabi. Singing along to Nusrat. Making your father-in-law laugh in his own language. You already have the foundation. Urdu and Punjabi share much of their grammar, vocabulary, and script. You are not starting from zero."
  },
  "379eb91266": {
   "g": "html",
@@ -2514,13 +2565,6 @@
    "muslims/index.html"
   ],
   "s": "One of the most followed Islamic speakers in the world. His bayans on spirituality, character, and faith move millions. Almost entirely in Urdu."
- },
- "37d188a980": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Regional pride and identity"
  },
  "3819c232aa": {
   "g": "html",
@@ -2571,20 +2615,6 @@
   ],
   "s": "You manage greetings and small talk, but you can't yet hold your own in a real, fast, emotional conversation."
  },
- "3935f747ec": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Sounding natural, not scripted"
- },
- "399177e752": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Punjabi in Pakistan uses Shahmukhi, which is essentially the same Nastaliq script you already read. You can read Punjabi from day one. No new alphabet to learn."
- },
  "399b64ecab": {
   "g": "html",
   "p": [
@@ -2598,13 +2628,6 @@
    "index.html"
   ],
   "s": "For Professionals"
- },
- "39fcd19b9a": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Understanding rapid spoken Urdu"
  },
  "3a0a59b850": {
   "g": "html",
@@ -2620,12 +2643,12 @@
   ],
   "s": "3. Courses and licence"
  },
- "3a2f68c65c": {
-  "g": "attr",
+ "3a373da780": {
+  "g": "html",
   "p": [
-   "travelers/index.html"
+   "muslims/index.html"
   ],
-  "s": "UrduAcademy : Urdu for Travelers (B2 to C1)"
+  "s": "Understand a bayan in full, feeling every word. Read Maududi and Thanvi in the original. Follow the khutbah from beginning to end. Discuss deep matters of faith in the language of Pakistan, the world's 2nd-largest Muslim population."
  },
  "3a6be7ceee": {
   "g": "html",
@@ -2633,6 +2656,13 @@
    "punjabi/index.html"
   ],
   "s": "Read Iqbal but not Bulleh Shah"
+ },
+ "3a728404af": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Many everyday words are the same or very similar. You already know many Punjabi words without realising it. The course focuses on the vocabulary that's different."
  },
  "3a8cade67d": {
   "g": "html",
@@ -2662,13 +2692,6 @@
    "kids/index.html"
   ],
   "s": "Ready to start the journey?"
- },
- "3abda44820": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Mastery: holding your own with any native speaker"
  },
  "3ac362718f": {
   "g": "attr",
@@ -2726,6 +2749,13 @@
   ],
   "s": "Reading Islamic Texts"
  },
+ "3b892e2072": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "In preparation · B2 to C1 · For drama fans and music lovers"
+ },
  "3bd2f12613": {
   "g": "html",
   "p": [
@@ -2761,6 +2791,13 @@
   ],
   "s": "8. Acceptable use"
  },
+ "3c35e0aaae": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Foundation + Traveler"
+ },
  "3c7002994f": {
   "g": "html",
   "p": [
@@ -2781,6 +2818,13 @@
    "media/index.html"
   ],
   "s": "What is happening?"
+ },
+ "3d33a03d74": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "You turned out to be one of our own!"
  },
  "3d8b43f8f6": {
   "g": "html",
@@ -2804,12 +2848,19 @@
   ],
   "s": "New York"
  },
- "3e0e21b46b": {
+ "3dfabc8a39": {
   "g": "html",
   "p": [
-   "punjabi/index.html"
+   "travelers/index.html"
   ],
-  "s": "<span class=\"stat-number\">70%</span><span class=\"stat-label\">Vocabulary shared with Urdu</span>"
+  "s": "<span class=\"stat-number\">6</span><span class=\"stat-label\">UNESCO World Heritage sites, from Mohenjo-daro to Lahore Fort</span>"
+ },
+ "3e077ddeca": {
+  "g": "attr",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Mixed Couples (B2 to C1)"
  },
  "3e4619b76e": {
   "g": "html",
@@ -2839,33 +2890,12 @@
   ],
   "s": "The Soul of Your Roots"
  },
- "3e8c1407f6": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "70% shared vocabulary"
- },
  "3e9ea24fb6": {
   "g": "html",
   "p": [
    "media/index.html"
   ],
   "s": "Stand-up comedy and satire"
- },
- "3ea4bf3a9d": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "UrduAcademy · For Professionals (B2 to C1)"
- },
- "3ed8297180": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "<span class=\"stat-number\">6-8</span><span class=\"stat-label\">Weeks to conversational</span>"
  },
  "3ede1b1edd": {
   "g": "html",
@@ -3000,19 +3030,19 @@
   ],
   "s": "Maria teaches at your child's pace, with games, stories, and encouragement."
  },
+ "425872343d": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "<span class=\"stat-number\">241M</span><span class=\"stat-label\">Pakistanis share Urdu as their common language. Mother tongue of 9%.</span>"
+ },
  "42984215d9": {
   "g": "html",
   "p": [
    "professionals/index.html"
   ],
   "s": "The real conversation happens in Urdu"
- },
- "42ffed8a21": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "A language of <em>230 million</em> Muslims"
  },
  "4343256ea7": {
   "g": "html",
@@ -3028,12 +3058,12 @@
   ],
   "s": "Probing, following, and clarifying"
  },
- "43669f9d70": {
+ "43751365fb": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
-  "s": "Yeh kitne ka hai?"
+  "s": "Then you tell one too! A tale, one of your grandfather's."
  },
  "437900a5aa": {
   "g": "html",
@@ -3041,13 +3071,6 @@
    "punjabi/index.html"
   ],
   "s": "Get respect in Lahore but not warmth"
- },
- "43e7f0b62b": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "The specialization alone (<span data-price=\"poetry\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
  },
  "43f7587514": {
   "g": "html",
@@ -3069,6 +3092,13 @@
    "privacy/index.html"
   ],
   "s": "Our website may use cookies and similar technologies to make the site work, remember your preferences, and understand how the site is used. You can control cookies through your browser settings. Some features may not work properly if you disable cookies."
+ },
+ "444dd7a14f": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Shared vocabulary"
  },
  "444fa346bc": {
   "g": "js",
@@ -3111,6 +3141,13 @@
    "kids/index.html"
   ],
   "s": "Patient and kind"
+ },
+ "4554cfbb91": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "<span class=\"stat-number\">400+</span><span class=\"stat-label\">Years of written poetry</span>"
  },
  "457e9b7da2": {
   "g": "html",
@@ -3210,6 +3247,20 @@
   ],
   "s": "Industry-specific vocabulary"
  },
+ "46c4f98fab": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "20 written lessons in 4 modules, with vocabulary tables and practice exercises, including lessons on Sufi poetry and song lyrics. The lessons contain no audio recordings and no downloadable files. One payment, no subscriptions."
+ },
+ "4705eee495": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The Harappa detour"
+ },
  "4754fc1755": {
   "g": "attr",
   "p": [
@@ -3223,13 +3274,6 @@
    "travelers/index.html"
   ],
   "s": "Understands jokes, history, and pride"
- },
- "478969bfcb": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "<span class=\"stat-number\">200+</span><span class=\"stat-label\">Years of literary tradition</span>"
  },
  "479f641e05": {
   "g": "html",
@@ -3252,6 +3296,13 @@
    "poetry/index.html"
   ],
   "s": "Living tradition"
+ },
+ "47c5727dc9": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "<span class=\"stat-number\">64%</span><span class=\"stat-label\">Of the population is under 30 (UNDP)</span>"
  },
  "47e233c24d": {
   "g": "js",
@@ -3323,13 +3374,6 @@
   ],
   "s": "May Allah bless you"
  },
- "4952d905e9": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "UrduAcademy · For Travelers (B2 to C1)"
- },
  "498643743b": {
   "g": "html",
   "p": [
@@ -3357,6 +3401,13 @@
    "professionals/index.html"
   ],
   "s": "Read WhatsApp threads slowly"
+ },
+ "4a53bfbc7a": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Feeling the layers of Mir, Iqbal and Ghalib"
  },
  "4a5be497f4": {
   "g": "html",
@@ -3393,13 +3444,6 @@
   ],
   "s": "The great Urdu Islamic library"
  },
- "4b5071fd19": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "230 million speakers"
- },
  "4b5c73c7ba": {
   "g": "attr",
   "p": [
@@ -3435,6 +3479,13 @@
   ],
   "s": "The way an actor says \"theek hai\" can mean ten different things depending on tone, pace, and context. Subtitles flatten all of them to \"okay.\" You lose the performance."
  },
+ "4c0e5ff93d": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Holding your own in real conversation"
+ },
  "4c17e17df5": {
   "g": "html",
   "p": [
@@ -3448,6 +3499,13 @@
    "refund/index.html"
   ],
   "s": "5. Technical problems and defective content"
+ },
+ "4c3c0b8643": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Punjabi in Pakistan uses Shahmukhi, which is essentially the same Nastaliq script you already read. One lesson covers the few extra letters and the tone marker that Punjabi adds."
  },
  "4cc6bce1ae": {
   "g": "html",
@@ -3463,12 +3521,26 @@
   ],
   "s": "Read texts and press fluently"
  },
+ "4d405151e0": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Traveler Specialization"
+ },
  "4d49977739": {
   "g": "html",
   "p": [
    "diaspora/index.html"
   ],
   "s": "An Adult Voice"
+ },
+ "4d70a812bb": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Hunza and Karimabad: a night with the Baig family, Baltit Fort"
  },
  "4d71a4dc4a": {
   "g": "html",
@@ -3491,13 +3563,6 @@
   ],
   "s": "Common spelling and grammar traps"
  },
- "4da724366f": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Works in <em>India</em> too"
- },
  "4dc34b8e69": {
   "g": "html",
   "p": [
@@ -3512,12 +3577,12 @@
   ],
   "s": "K2, Hunza Valley, the Karakoram Highway. The most beautiful mountains on earth, and the most hospitable people."
  },
- "4e482b8a71": {
+ "4e3eca40fd": {
   "g": "html",
   "p": [
-   "punjabi/index.html"
+   "travelers/index.html"
   ],
-  "s": "Lahore, Faisalabad, Rawalpindi, Multan. The heartland. You can get by with Urdu, but you connect with Punjabi. The warmth changes completely when you speak their language."
+  "s": "First Multan and then Lahore. I want to see all of Punjab. And you?"
  },
  "4e52bb7d19": {
   "g": "html",
@@ -3582,13 +3647,6 @@
   ],
   "s": "Phrases that <em>change everything</em>"
  },
- "4fafa1d02d": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Regional accents and slang"
- },
  "501da4e082": {
   "g": "html",
   "p": [
@@ -3610,13 +3668,6 @@
   ],
   "s": "Contemporary slang, humour and references"
  },
- "508c4a3a92": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Fluent traveller"
- },
  "50f7737e05": {
   "g": "html",
   "p": [
@@ -3630,13 +3681,6 @@
    "muslims/index.html"
   ],
   "s": "Mufti Taqi Usmani"
- },
- "51264150fd": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Three levels of 40 lessons each. Every lesson builds on the one before and is a little harder than the last."
  },
  "515ac9afbe": {
   "g": "html",
@@ -3674,20 +3718,6 @@
   ],
   "s": "11. Children's privacy"
  },
- "5236ddc4fc": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Raising children who answer you in Urdu"
- },
- "5286eb3b53": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "For those who already speak and read Urdu"
- },
  "52c8c4eaf7": {
   "g": "html",
   "p": [
@@ -3701,6 +3731,13 @@
    "kids/index.html"
   ],
   "s": "Keep their roots"
+ },
+ "52e162b113": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "The heartland. Lahore's food streets, Mughal heritage, and 127 million people who believe their province is the best."
  },
  "53055effa4": {
   "g": "html",
@@ -3743,13 +3780,6 @@
    "muslims/index.html"
   ],
   "s": "Deepen Your Vocabulary"
- },
- "53c4e0deec": {
-  "g": "attr",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Students (B2 to C1)"
  },
  "53dcefdff8": {
   "g": "attr",
@@ -3842,13 +3872,6 @@
   ],
   "s": "What if you could deal <em>directly?</em>"
  },
- "55264575eb": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Fluent Urdu and the foreigner tax disappears. That 2000-rupee pashmina becomes 600. That hotel room gets \"the local rate.\" Your trip costs half as much."
- },
  "55dcdc1909": {
   "g": "html",
   "p": [
@@ -3898,12 +3921,12 @@
   ],
   "s": "Millions of Muslims watch these lectures on YouTube every day. With advanced Urdu, you join them fully."
  },
- "56d563722f": {
+ "56df80dacf": {
   "g": "html",
   "p": [
-   "punjabi/index.html"
+   "travelers/index.html"
   ],
-  "s": "UrduAcademy · Punjabi After Urdu"
+  "s": "pandrah sau. udhar vaala itne meñ de raha tha."
  },
  "57235c3a90": {
   "g": "html",
@@ -3918,20 +3941,6 @@
    "professionals/index.html"
   ],
   "s": "Still pay the \"foreigner premium\""
- },
- "574df730b6": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "<span class=\"stat-number\">1B+</span> <span class=\"stat-label\">Coke Studio views on YouTube</span>"
- },
- "57689bd0b6": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Same script"
  },
  "578c9814f4": {
   "g": "attr",
@@ -3961,13 +3970,6 @@
   ],
   "s": "You can follow a clear, slow scene, but rapid emotional dialogue, talk shows, and stand-up still move too fast."
  },
- "57f5a6bb81": {
-  "g": "html",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "UrduAcademy · For Mixed Couples (B2 to C1)"
- },
  "5804f9bc0e": {
   "g": "html",
   "p": [
@@ -3996,26 +3998,12 @@
   ],
   "s": "Your research has a language ceiling"
  },
- "58ce4ed7a0": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "B2 to C1 · For students and researchers"
- },
  "58eceb3e73": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "Imagery &amp; Wordplay"
- },
- "596393b460": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "UrduAcademy · For Students (B2 to C1)"
  },
  "596585592c": {
   "g": "html",
@@ -4112,6 +4100,20 @@
   ],
   "s": "Read signs, menus, and notices at a glance, no sounding out. Move through the country as if you can't not read it."
  },
+ "5b0f4d4e64": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Overseas Pakistanis sent home a record $38.3 billion in FY2025. The UK Pakistani diaspora invests heavily in property back home. Dubai-based investors target Lahore and Islamabad. Real estate agents, lawyers, developers. Urdu is the language of the deal."
+ },
+ "5b1d78f494": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Best value · save <span data-price-save=\"punjabi_bundle\"></span>"
+ },
  "5b2137cf9a": {
   "g": "html",
   "p": [
@@ -4160,13 +4162,6 @@
    "index.html"
   ],
   "s": "Already speak Urdu? Unlock <em>Punjabi</em>"
- },
- "5ba9529aa7": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Will this work in India too?"
  },
  "5badc83a0b": {
   "g": "html",
@@ -4287,6 +4282,13 @@
   ],
   "s": "Azad Jammu and Kashmir"
  },
+ "5dcb9e8757": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Where is the course set?"
+ },
  "5dec873f42": {
   "g": "html",
   "p": [
@@ -4308,6 +4310,13 @@
   ],
   "s": "ثقافت<small>culture</small>"
  },
+ "5e32de3bb4": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The full Traveler B2 to C1 specialization"
+ },
  "5e79a54041": {
   "g": "html",
   "p": [
@@ -4321,13 +4330,6 @@
    "punjabi/index.html"
   ],
   "s": "The Real Punjab"
- },
- "5eb5794afe": {
-  "g": "json",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization for travellers to Pakistan and India. Go beyond the guidebook into the real country."
  },
  "5f0a38a6af": {
   "g": "html",
@@ -4343,19 +4345,19 @@
   ],
   "s": "Urdu and Hindi are mutually intelligible. Your investment works across the entire South Asian market: Pakistan, India, and diaspora communities in the Gulf, UK, and North America."
  },
- "5f1362a0ed": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "UrduAcademy · Urdu for the Diaspora (B2 to C1)"
- },
  "5f28849d5d": {
   "g": "html",
   "p": [
    "women/index.html"
   ],
   "s": "Live 1-on-1 · For women &amp; girls (13+)"
+ },
+ "5f4a254019": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "246 million speakers"
  },
  "5f4a92d599": {
   "g": "html",
@@ -4398,6 +4400,13 @@
    "students/index.html"
   ],
   "s": "Engaging critically with texts"
+ },
+ "5fdc147bc8": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "<span class=\"stat-number\">246M</span><span class=\"stat-label\">Urdu speakers worldwide (native + second language)</span>"
  },
  "5ffb0b080d": {
   "g": "html",
@@ -4525,13 +4534,6 @@
   ],
   "s": "A friendly 50-minute lesson, one-on-one, from the comfort of home."
  },
- "62be75b8d5": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Ideal if you cannot yet read the script"
- },
  "62c04911fd": {
   "g": "json",
   "p": [
@@ -4546,26 +4548,12 @@
   ],
   "s": "We'll learn together"
  },
- "631f29c4d1": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Feeling every layer of Faiz and Ghalib"
- },
  "63511da4e4": {
   "g": "html",
   "p": [
    "women/index.html"
   ],
   "s": "Completely. Maria starts from the very first letter and builds up gently. Total beginners are very welcome."
- },
- "6393719272": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "The curriculum"
  },
  "63a8009b18": {
   "g": "html",
@@ -4601,13 +4589,6 @@
    "poetry/index.html"
   ],
   "s": "The greatest ghazal poet in Urdu literature. His couplets are puzzles, paradoxes, and philosophical depths compressed into two lines. Quoted daily across South Asia 200 years later. Reading Ghalib in the original is the single best reason to learn Urdu."
- },
- "64a1f14b79": {
-  "g": "attr",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Already have travel basics? Reach advanced Urdu and unlock the real Pakistan and India. A B2 to C1 specialization for travellers."
  },
  "64e73e4120": {
   "g": "html",
@@ -4658,12 +4639,12 @@
   ],
   "s": "Little stories"
  },
- "65a2a9a43a": {
+ "65cbf92800": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
-  "s": "Lahore, Karachi, KPK deep dives"
+  "s": "Module 4 · Lessons 34–45"
  },
  "65de0668d1": {
   "g": "html",
@@ -4699,6 +4680,13 @@
   ],
   "s": "Allusion, paradox, and compression"
  },
+ "664a9a983e": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Karachi: Jinnah Airport after dark, the Seaview morning"
+ },
  "668440260b": {
   "g": "html",
   "p": [
@@ -4720,6 +4708,13 @@
   ],
   "s": "Urdu + Punjabi"
  },
+ "66f54d9c87": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "One payment, no subscriptions. Access is provided on a lifetime basis, meaning for as long as we continue to operate the Service. See our <a href=\"https://learn-urdu.online/terms/\">Terms of Service</a>."
+ },
  "675f43fe65": {
   "g": "html",
   "p": [
@@ -4733,13 +4728,6 @@
    "diaspora/index.html"
   ],
   "s": "From inherited Urdu to a command of your heritage you can pass on."
- },
- "67811e4c54": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "On love and solitude"
  },
  "6784064b8f": {
   "g": "html",
@@ -4783,6 +4771,13 @@
   ],
   "s": "Toronto & Canada"
  },
+ "6812ef0208": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Taxila: Buddhas and guides"
+ },
  "687b0441a3": {
   "g": "html",
   "p": [
@@ -4790,12 +4785,12 @@
   ],
   "s": "Your competitors deal directly"
  },
- "69183ef466": {
+ "68f137d506": {
   "g": "html",
   "p": [
-   "professionals/index.html"
+   "punjabi/index.html"
   ],
-  "s": "<span class=\"stat-number\">#1</span><span class=\"stat-label\">Fastest growing freelance market</span>"
+  "s": "<span class=\"stat-number\">127M</span><span class=\"stat-label\">People in Punjab, more than half of Pakistan (Census 2023)</span>"
  },
  "694d9688ea": {
   "g": "html",
@@ -4831,6 +4826,20 @@
    "media/index.html"
   ],
   "s": "Wordplay, puns, and double meanings"
+ },
+ "69a6089199": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "<span class=\"stat-number\">1B+</span><span class=\"stat-label\">YouTube views for Pasoori, the first Pakistani music video to pass 1 billion (Sept 2026)</span>"
+ },
+ "69b339241e": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "The tones that don't exist in Urdu. The sounds that change the meaning. A written lesson explains how they work, with minimal pairs and the common mistakes Urdu speakers make. The lessons are written: there are no audio recordings."
  },
  "6a2e294d01": {
   "g": "html",
@@ -4909,6 +4918,13 @@
   ],
   "s": "Go beyond basics into the warm, intimate language of your partner's family and home."
  },
+ "6b327fa612": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Sindh: The Arrival"
+ },
  "6b3e1cc754": {
   "g": "js",
   "p": [
@@ -4944,6 +4960,13 @@
   ],
   "s": "2. Immediate access and waiver of the withdrawal right"
  },
+ "6d02ddd72a": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Four regions, one <em>language</em>"
+ },
  "6d16c743cd": {
   "g": "html",
   "p": [
@@ -4958,12 +4981,12 @@
   ],
   "s": "For any question about this Privacy Policy or your personal data, contact us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a>."
  },
- "6dea102210": {
+ "6dd4fa5354": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "media/index.html"
   ],
-  "s": "Two countries, one language"
+  "s": "Humsafar, Zindagi Gulzar Hai, Mere Paas Tum Ho, Parizaad. Pakistani TV is having a golden age: press reports credit Tere Bin as the first Pakistani drama to pass 5 billion YouTube views. These shows explore family, class, love, and morality with depth that rivals any prestige TV. At native speed, they're a different experience entirely."
  },
  "6df77c2d80": {
   "g": "html",
@@ -4975,8 +4998,7 @@
  "6e1d2059e1": {
   "g": "html",
   "p": [
-   "couples/index.html",
-   "diaspora/index.html"
+   "couples/index.html"
   ],
   "s": "Six months from <em>now</em>"
  },
@@ -5000,6 +5022,20 @@
    "diaspora/index.html"
   ],
   "s": "For diaspora Pakistanis who already speak Urdu, fluently or nearly so, but feel it stopped growing at the family level. If you can hold a conversation but struggle with ideas, culture and depth, this is built for you. It takes your inherited Urdu and makes it a full, adult command of the language."
+ },
+ "6e7120dfeb": {
+  "g": "attr",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Professionals (B2 to C1)"
+ },
+ "6e824ebac2": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Punjab: more than half of Pakistan"
  },
  "6e9e61a60f": {
   "g": "attr",
@@ -5029,13 +5065,6 @@
   ],
   "s": "Can I be there during the lesson?"
  },
- "6f43a377b9": {
-  "g": "json",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Urdu for the Diaspora (B2 to C1)"
- },
  "6f49c31192": {
   "g": "js",
   "p": [
@@ -5050,13 +5079,6 @@
   ],
   "s": "Reading at the pace of appreciation"
  },
- "6fdf0ad6e9": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Raising children who truly speak the language"
- },
  "70260f537d": {
   "g": "html",
   "p": [
@@ -5067,8 +5089,7 @@
    "poetry/index.html",
    "professionals/index.html",
    "punjabi/index.html",
-   "students/index.html",
-   "travelers/index.html"
+   "students/index.html"
   ],
   "s": "Module 4"
  },
@@ -5078,13 +5099,6 @@
    "nav.js"
   ],
   "s": "For women & girls, with Maria"
- },
- "708875d72a": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "<span>Desert</span><span>Remote</span><span>Adventure</span>"
  },
  "70de2b22d7": {
   "g": "html",
@@ -5143,13 +5157,6 @@
   ],
   "s": "Jaun Elia"
  },
- "722343711a": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "The specialization alone (<span data-price=\"muslims\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
- },
  "7285cd2d71": {
   "g": "html",
   "p": [
@@ -5184,13 +5191,6 @@
    "media/index.html"
   ],
   "s": "Sarcasm, puns, cultural references, and stand-up comedy. The clever, untranslatable layer that makes 200 million people laugh."
- },
- "7390bab159": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Punjabi Pronunciation"
  },
  "73bf702270": {
   "g": "html",
@@ -5236,6 +5236,13 @@
   ],
   "s": "Fluent Academic Reading"
  },
+ "74641610db": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Reach advanced Urdu and unlock the real Pakistan."
+ },
  "7467a8c622": {
   "g": "html",
   "p": [
@@ -5271,6 +5278,13 @@
   ],
   "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've absorbed a lot from your partner's family, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
  },
+ "74c76ca994": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The night train from Karachi to Multan"
+ },
  "74cc80271f": {
   "g": "html",
   "p": [
@@ -5284,6 +5298,13 @@
    "students/index.html"
   ],
   "s": "Access primary sources in South Asian studies at an advanced level."
+ },
+ "74f563f1c1": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Fifteen hundred. The one over there was giving it for that much."
  },
  "750355261b": {
   "g": "html",
@@ -5334,6 +5355,13 @@
   ],
   "s": "Nasheeds, naats, and hamd traditions"
  },
+ "7605c0d518": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "<span class=\"stat-number\">227M</span><span class=\"stat-label\">Muslims in Pakistan: the world's 2nd-largest Muslim population (Pew 2020)</span>"
+ },
  "7622860ecc": {
   "g": "html",
   "p": [
@@ -5361,6 +5389,20 @@
    "privacy/index.html"
   ],
   "s": "UrduAcademy Privacy Policy. How we collect, use, and protect your personal data."
+ },
+ "7728558d1c": {
+  "g": "js",
+  "p": [
+   "config.js"
+  ],
+  "s": "In preparation"
+ },
+ "776114efe9": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Punjabi works across the border. Amritsar, Chandigarh, the Sikh community worldwide. One language connects you to 120M+ native speakers across Pakistan and India, and to 942,000 Punjabi speakers in Canada (Census 2021)."
  },
  "779d9df221": {
   "g": "html",
@@ -5415,13 +5457,6 @@
   ],
   "s": "Live Lessons"
  },
- "7885559f4c": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Real dialogues from daily life in Pakistan and India. Speak naturally, not textbook phrases."
- },
  "788a321384": {
   "g": "html",
   "p": [
@@ -5442,13 +5477,6 @@
    "muslims/index.html"
   ],
   "s": "Urdu Islamic vocabulary has no English equivalent"
- },
- "78af301f9e": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "B2 to C1 · For Muslims seeking knowledge"
  },
  "78bc7e6bf0": {
   "g": "js",
@@ -5491,13 +5519,6 @@
    "index.html"
   ],
   "s": "Writing exercises and pronunciation guides"
- },
- "79974b3468": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Advanced real-world Urdu for navigating Pakistan and India with true confidence."
  },
  "79cecb6419": {
   "g": "attr",
@@ -5562,19 +5583,12 @@
   ],
   "s": "<span class=\"line\">Throw away the</span> <span class=\"line\"><em>subtitles.</em></span>"
  },
- "7ba150d2c5": {
+ "7bb542f6ba": {
   "g": "html",
   "p": [
-   "media/index.html"
+   "students/index.html"
   ],
-  "s": "<span class=\"stat-number\">80+</span> <span class=\"stat-label\">New Pakistani dramas per year</span>"
- },
- "7bc7d08c96": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "This is a genuinely advanced specialization. It assumes you already speak and read Urdu (B1 or above). You will not be relearning the alphabet here. If you cannot yet read the script, start with our <strong>foundation course (A1 to B1)</strong> or choose the bundle below, which includes it."
+  "s": "<span class=\"stat-number\">Top 10</span><span class=\"stat-label\">One of the 10 most spoken languages in the world (Ethnologue 2026)</span>"
  },
  "7bc905989d": {
   "g": "html",
@@ -5628,12 +5642,6 @@
  "7ccf54f6a6": {
   "g": "html",
   "p": [
-   "couples/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
    "travelers/index.html"
   ],
   "s": "For those who already have the basics"
@@ -5695,6 +5703,13 @@
   ],
   "s": "My child knows no Urdu at all. Is that okay?"
  },
+ "7e3d8e4a60": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "There is no fixed schedule: you study the lessons at your own pace. Every lesson builds on Urdu you already carry. Results depend on your practice."
+ },
  "7e754a933c": {
   "g": "html",
   "p": [
@@ -5730,19 +5745,19 @@
   ],
   "s": "Read the Divan Unaided"
  },
+ "7f33a2416b": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Understand the vocabulary of the couplets you study"
+ },
  "7f7b8505c1": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
   "s": "Pakistan spans deserts to 8000m peaks, ancient civilizations to megacities. Urdu is the thread that connects them all."
- },
- "7fa5aa2d70": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "The Poetry specialization studies Urdu literature for its own sake: form, technique, the great poets as art. This Diaspora course touches poetry too, but as a way home: understanding the verses your elders carried, reconnecting with your roots. The angle is identity, not literary study."
  },
  "7fd42288b1": {
   "g": "html",
@@ -5793,13 +5808,6 @@
   ],
   "s": "You may not:"
  },
- "80b340b16e": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Where is the bus station?"
- },
  "810cb6ee8c": {
   "g": "html",
   "p": [
@@ -5827,6 +5835,13 @@
    "professionals/index.html"
   ],
   "s": "Orders, pricing, logistics, all in rapid Urdu script. You read slowly and still need things explained."
+ },
+ "812c4f8350": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Urdu Academy · For Poetry Lovers (B2 to C1)"
  },
  "813223e6e1": {
   "g": "js",
@@ -5880,13 +5895,6 @@
   ],
   "s": "I'm a qualified Urdu teacher with a Master's degree in Urdu and 10 years of teaching experience. Urdu and Punjabi are my mother tongues, from the heart of Punjab."
  },
- "82c3ef551f": {
-  "g": "js",
-  "p": [
-   "footer-light.js"
-  ],
-  "s": "© 2026 UrduAcademy. All rights reserved."
- },
  "82c5e6bf82": {
   "g": "html",
   "p": [
@@ -5909,13 +5917,6 @@
    "students/index.html"
   ],
   "s": "Beyond <em>translation</em>"
- },
- "833098857b": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "<span class=\"region-name\">Balochistan</span><span class=\"region-urdu\">بلوچستان</span>"
  },
  "83399d3d05": {
   "g": "html",
@@ -6015,6 +6016,13 @@
   ],
   "s": "Where can I find this book?"
  },
+ "850cf6ebb2": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "78 million native speakers, 168 million more as a second language. One of the 10 most spoken languages in the world (Ethnologue 2026). Speak Urdu and you can talk with Hindi speakers too: 850 million+ people between the two."
+ },
  "852e0c0e06": {
   "g": "html",
   "p": [
@@ -6023,13 +6031,6 @@
    "terms/index.html"
   ],
   "s": "<span class=\"ur\">اردو</span> <span class=\"nm\">UrduAcademy</span>"
- },
- "85520fb84a": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Complete A1 to B1 curriculum: 120 lessons"
  },
  "8564ecd5b3": {
   "g": "html",
@@ -6059,12 +6060,12 @@
   ],
   "s": "5. Payments"
  },
- "8648eba780": {
+ "865839b984": {
   "g": "html",
   "p": [
-   "couples/index.html"
+   "punjabi/index.html"
   ],
-  "s": "The specialization alone (<span data-price=\"couples\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
+  "s": "20 written lessons in 4 modules"
  },
  "865df046a9": {
   "g": "html",
@@ -6072,6 +6073,13 @@
    "kids/index.html"
   ],
   "s": "Book your child's first lesson with Maria. Start with a trial at a special price: a warm, gentle introduction to the language of their heritage."
+ },
+ "86717d6747": {
+  "g": "attr",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Media Lovers (B2 to C1)"
  },
  "869545ea3e": {
   "g": "html",
@@ -6094,26 +6102,19 @@
   ],
   "s": "You still need the subtitles"
  },
- "87296f795c": {
-  "g": "attr",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Muslims (B2 to C1)"
- },
- "8739ff3983": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Once you have the foundation, specialize in what you love. Each is an advanced B2 to C1 course at <span data-price-inline=\"diaspora\"></span> during launch, or bundle it with the A1 to B1 foundation for <span data-price=\"foundation_bundle\"></span> and save £99."
- },
  "874d099565": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "The specialization is focused on Urdu, but it covers the Persian-Urdu connection and shared vocabulary, giving you a foundation that makes Persian poetry more accessible later."
+ },
+ "87e91d68c2": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "Urdu Academy · For Muslims (B2 to C1)"
  },
  "8849a08d1d": {
   "g": "html",
@@ -6233,6 +6234,13 @@
   ],
   "s": "Read and write the mother tongue you already speak. Reconnect with your heritage in writing."
  },
+ "8ae65bc483": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "127 million people (Census 2023). Lahore, Faisalabad, Rawalpindi, Multan. The heartland. You can get by with Urdu, but you connect with Punjabi. The warmth changes completely when you speak their language."
+ },
  "8af709c826": {
   "g": "html",
   "p": [
@@ -6268,12 +6276,12 @@
   ],
   "s": "Reading the family group chat fluently"
  },
- "8ba289e7c6": {
-  "g": "js",
+ "8c023f4c57": {
+  "g": "html",
   "p": [
-   "map.js"
+   "punjabi/index.html"
   ],
-  "s": "800K+ Pakistani-Americans"
+  "s": "<span class=\"stat-number\">37%</span><span class=\"stat-label\">Of Pakistan: Punjabi is the country's most widely spoken mother tongue</span>"
  },
  "8c08b459e7": {
   "g": "html",
@@ -6331,6 +6339,13 @@
   ],
   "s": "3. Payment processing and Paddle"
  },
+ "8c9159719f": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "yeh ajrak kitne ki hai?"
+ },
  "8cd02add59": {
   "g": "html",
   "p": [
@@ -6352,19 +6367,19 @@
   ],
   "s": "Building a living bilingual home"
  },
- "8d27f2f0a5": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "B2 to C1 · For lovers of poetry"
- },
  "8d5bc95abc": {
   "g": "html",
   "p": [
    "professionals/index.html"
   ],
   "s": "Finance and Banking"
+ },
+ "8d6f56a78e": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "1.6 million people of Pakistani heritage in England and Wales. From Southall to Birmingham to Bradford, Urdu is the 4th most common main language after English."
  },
  "8d80418bc3": {
   "g": "html",
@@ -6485,13 +6500,6 @@
   ],
   "s": "Staying in Urdu even when the talk goes deep"
  },
- "900cb91d09": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Ghalib and Faiz as a return to your roots"
- },
  "902c91d94e": {
   "g": "js",
   "p": [
@@ -6528,6 +6536,13 @@
   ],
   "s": "Family and home vocabulary"
  },
+ "904c731a62": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Roof of the World"
+ },
  "90825804c2": {
   "g": "html",
   "p": [
@@ -6548,13 +6563,6 @@
    "travelers/index.html"
   ],
   "s": "An advanced path: B2 to <em>C1</em>"
- },
- "90a9efdc62": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Bhai, thora kam karo"
  },
  "90aacc3c41": {
   "g": "html",
@@ -6634,6 +6642,13 @@
   ],
   "s": "Already have the basics? Reach advanced Urdu to access Islamic literature, scholars, and the global Ummah in the original. A B2 to C1 specialization."
  },
+ "91f5ae734e": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Already have travel basics? Reach advanced Urdu and unlock the real Pakistan. A B2 to C1 specialization for travelers."
+ },
  "923684320c": {
   "g": "html",
   "p": [
@@ -6648,19 +6663,19 @@
   ],
   "s": "Household and kitchen vocabulary"
  },
+ "929b118922": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "The Poetry specialization is still in preparation and is not on sale. This Diaspora course touches poetry as a way home: understanding the verses your elders carried, reconnecting with your roots. The angle is identity, not literary study."
+ },
  "934f81e627": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
   "s": "You can order and bargain, but you can't yet hold the long, easy chats that turn strangers into hosts."
- },
- "9357e6346a": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "The tones that don't exist in Urdu. The sounds that change the meaning. Punjabi has a musicality that Urdu doesn't, and your ears need to learn the difference."
  },
  "937807866f": {
   "g": "html",
@@ -6698,13 +6713,6 @@
   ],
   "s": "I am researching this topic"
  },
- "94763344a9": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Downloadable materials are included. Save them to your phone before you travel. No Wi-Fi needed in the mountains."
- },
  "948b895e90": {
   "g": "html",
   "p": [
@@ -6740,6 +6748,13 @@
   ],
   "s": "This is an advanced specialization. It assumes you already have the basics (A1 to B1), whether from watching, life, or our <strong>foundation course</strong>. New to Urdu? Choose the bundle below and get the foundation included."
  },
+ "95102ff38c": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "Urdu Academy · For Students (B2 to C1)"
+ },
  "95a110e9df": {
   "g": "html",
   "p": [
@@ -6753,6 +6768,19 @@
    "index.html"
   ],
   "s": "Understand Pakistani dramas, films, and songs without subtitles, at native speed."
+ },
+ "95e161ed18": {
+  "g": "html",
+  "p": [
+   "couples/index.html",
+   "diaspora/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html"
+  ],
+  "s": "Your goal"
  },
  "9614b7c406": {
   "g": "html",
@@ -6782,12 +6810,12 @@
   ],
   "s": "The Poets"
  },
- "9744461bb2": {
+ "973279b9f6": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "students/index.html"
   ],
-  "s": "Pakistan's wild west. Quetta, the Makran coast, Hingol National Park. Off the beaten path entirely."
+  "s": "<span class=\"stat-number\">78M</span><span class=\"stat-label\">Native speakers, 168 million more as a second language</span>"
  },
  "977b489847": {
   "g": "html",
@@ -6852,6 +6880,13 @@
   ],
   "s": "Follow any bayan and khutbah in full"
  },
+ "98fbeaf619": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Complete A1 to B1 curriculum: 117 lessons, 24 quizzes"
+ },
  "98fd07041f": {
   "g": "html",
   "p": [
@@ -6859,19 +6894,12 @@
   ],
   "s": "Expressing complex emotion with precision"
  },
- "990ef1d1af": {
+ "9914aa3a26": {
   "g": "html",
   "p": [
-   "students/index.html"
+   "muslims/index.html"
   ],
-  "s": "<span class=\"stat-number\">230M+</span><span class=\"stat-label\">Urdu speakers worldwide</span>"
- },
- "992030b957": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "The specialization alone (<span data-price=\"professionals\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
+  "s": "In East London mosques. In Houston Islamic centres. In Dubai's Pakistani community. In Madinah during Hajj season. Major Urdu-speaking communities in Pakistan, India, the UK, the Gulf, the US and Canada. Learning it doesn't just give you access to books and lectures. It gives you access to people, to brotherhood, to a global network of faith that speaks one language."
  },
  "9954d07ffc": {
   "g": "html",
@@ -6894,13 +6922,6 @@
   ],
   "s": "Bahishti Zewar"
  },
- "9a1bd2688f": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Long, easy chats with locals"
- },
  "9a1fc1731f": {
   "g": "html",
   "p": [
@@ -6916,6 +6937,20 @@
   ],
   "s": "Questions"
  },
+ "9a2052a502": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Multan: city of saints, sohan halwa and the blue pottery workshop"
+ },
+ "9a476a0a15": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "The language families actually speak at home. Punjabi is Pakistan's most widely spoken mother tongue: 37% of the country. Built for Urdu speakers, on the vocabulary and grammar you already know. Available on its own or bundled with the A1 to B1 foundation."
+ },
  "9b1e5e741a": {
   "g": "html",
   "p": [
@@ -6929,13 +6964,6 @@
    "media/index.html"
   ],
   "s": "Watch Humsafar and understand every whispered line. Sing Tajdar-e-Haram knowing what each verse means. Catch the joke before the laugh. Follow a talk show or stand-up set at full speed. Not watching Urdu content. Living it."
- },
- "9b68a99cc1": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "The food is delicious"
  },
  "9b6c62e53e": {
   "g": "html",
@@ -7029,19 +7057,12 @@
   ],
   "s": "Privacy Policy"
  },
- "9dc208fdee": {
+ "9ded54d3b1": {
   "g": "html",
   "p": [
-   "muslims/index.html"
+   "poetry/index.html"
   ],
-  "s": "<span class=\"stat-number\">6+</span><span class=\"stat-label\">Countries with major Urdu-speaking Muslim communities</span>"
- },
- "9e041fcfcd": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "Humsafar, Zindagi Gulzar Hai, Mere Paas Tum Ho, Parizaad. Pakistani TV is having a golden age. These shows explore family, class, love, and morality with depth that rivals any prestige TV. At native speed, they're a different experience entirely."
+  "s": "<span class=\"stat-number\">7th</span> <span class=\"stat-label\">Century: the ghazal form is born in Arabia</span>"
  },
  "9e38567e87": {
   "g": "html",
@@ -7085,13 +7106,6 @@
   ],
   "s": "Sociology and Anthropology"
  },
- "9e8fc0955b": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "The UK Pakistani diaspora invests heavily in property back home. Dubai-based investors target Lahore and Islamabad. Real estate agents, lawyers, developers. Urdu is the language of the deal."
- },
  "9e99afa6f3": {
   "g": "html",
   "p": [
@@ -7113,6 +7127,13 @@
   ],
   "s": "40 lessons"
  },
+ "9f35a839f5": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Bargaining in Urdu changes the conversation. In lesson 3 you haggle for a Sindhi ajrak at Empress Market, and the seller laughs: \"A tourist who speaks Urdu!\""
+ },
  "9f7a951773": {
   "g": "html",
   "p": [
@@ -7126,13 +7147,6 @@
    "kids/index.html"
   ],
   "s": "Songs and rhymes"
- },
- "9fcc127da4": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Brother, lower the price a bit"
  },
  "9fe40097e2": {
   "g": "html",
@@ -7155,13 +7169,6 @@
   ],
   "s": "CEFR-aligned levels from A1 to B1. Track your journey with clear milestones."
  },
- "a0539aa04c": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "Over 2 million Pakistanis. From Hajj pilgrims to professionals, Urdu is heard in every souk and every mosque."
- },
  "a076de5bcb": {
   "g": "js",
   "p": [
@@ -7169,12 +7176,12 @@
   ],
   "s": "You're doing great!"
  },
- "a07c30b2e4": {
+ "a07a3e3003": {
   "g": "html",
   "p": [
-   "professionals/index.html"
+   "diaspora/index.html"
   ],
-  "s": "<span class=\"stat-number\">$350B+</span><span class=\"stat-label\">GDP</span>"
+  "s": "You already speak Urdu; you don't need to read it yet. The course opens with a 17-lesson reading and writing track, then 45 advanced lessons (B2 to C1). If you don't speak Urdu at all, start with our <strong>foundation course (A1 to B1)</strong> or choose the bundle below, which includes it."
  },
  "a0d9bbad5f": {
   "g": "js",
@@ -7182,6 +7189,13 @@
    "nav.js"
   ],
   "s": "Pricing"
+ },
+ "a0dd4039be": {
+  "g": "html",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "Urdu Academy · For Mixed Couples (B2 to C1)"
  },
  "a0ebdc5efc": {
   "g": "html",
@@ -7238,6 +7252,13 @@
    "index.html"
   ],
   "s": "B2 to C1 · <span data-price-inline=\"travelers\"></span>"
+ },
+ "a239b3337a": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Reach advanced Urdu and unlock the real Pakistan, beyond the guidebook."
  },
  "a27b5ba670": {
   "g": "html",
@@ -7296,6 +7317,13 @@
   ],
   "s": "Historical documents and pamphlets"
  },
+ "a3b1c7d088": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Urdu Academy · Punjabi After Urdu"
+ },
  "a3d6b8e175": {
   "g": "html",
   "p": [
@@ -7303,19 +7331,19 @@
   ],
   "s": "Internet slang and memes"
  },
+ "a3debb28fd": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "<span class=\"stat-number\">4</span><span class=\"stat-label\">Modules</span>"
+ },
  "a3e26a025c": {
   "g": "html",
   "p": [
    "couples/index.html"
   ],
   "s": "Generational etiquette and respect"
- },
- "a40f72fbf4": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Advanced bargaining and negotiation"
  },
  "a44ea6bf79": {
   "g": "html",
@@ -7401,13 +7429,6 @@
   ],
   "s": "Lead introductions, presentations, and follow-ups in fluent professional Urdu. Master the formal register and know exactly when to shift it."
  },
- "a614bc0eda": {
-  "g": "attr",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Reach advanced Urdu and unlock the real Pakistan and India, beyond the guidebook."
- },
  "a61c80fafe": {
   "g": "html",
   "p": [
@@ -7457,12 +7478,12 @@
   ],
   "s": "Pleased to meet you"
  },
- "a7b816cef3": {
+ "a7785a2a00": {
   "g": "html",
   "p": [
-   "poetry/index.html"
+   "diaspora/index.html"
   ],
-  "s": "Understand every word of every couplet"
+  "s": "How long do I keep access?"
  },
  "a7d18043d2": {
   "g": "html",
@@ -7492,13 +7513,6 @@
   ],
   "s": "Before you <em>enroll</em>"
  },
- "a81bf9330e": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "Jackson Heights, Devon Avenue, Little Pakistan in Brooklyn. Urdu thrives in the world's biggest melting pot."
- },
  "a85789251d": {
   "g": "html",
   "p": [
@@ -7527,6 +7541,13 @@
   ],
   "s": "Singing along with meaning"
  },
+ "a8bbe588c2": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Module 2 · Lessons 12–22"
+ },
  "a8c4c58a35": {
   "g": "attr",
   "p": [
@@ -7534,19 +7555,19 @@
   ],
   "s": "Urdu Academy : Learn Urdu Online"
  },
- "a8c74a5f51": {
+ "a8e6be4257": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "diaspora/index.html"
   ],
-  "s": "Storytelling and listening deeply"
+  "s": "One payment, no subscriptions"
  },
- "a8fc65ae36": {
+ "a8edd07dd2": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "professionals/index.html"
   ],
-  "s": "Talking like an insider"
+  "s": "In preparation · B2 to C1 · For business professionals"
  },
  "a918cfbb9e": {
   "g": "html",
@@ -7569,12 +7590,26 @@
   ],
   "s": "The full Diaspora B2 to C1 specialization"
  },
+ "a9a9f0de0b": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "<span class=\"stat-number\">680,000</span><span class=\"stat-label\">Pakistani Americans (2023). 68% speak Urdu at home.</span>"
+ },
  "a9c196641c": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "Poetry Specialization"
+ },
+ "a9c69b9b4d": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "<span class=\"stat-number\">$400B+</span><span class=\"stat-label\">Economy (World Bank, 2025)</span>"
  },
  "aa0434dc0c": {
   "g": "html",
@@ -7604,6 +7639,13 @@
   ],
   "s": "You're close to the tradition, not inside it"
  },
+ "aab5fbfbef": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "boss, kidhar jaana hai?"
+ },
  "aabb384132": {
   "g": "html",
   "p": [
@@ -7631,13 +7673,6 @@
    "travelers/index.html"
   ],
   "s": "Your conversations stay shallow"
- },
- "ab6b5beaf3": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Main aap ka mulk bohat pasand karta hoon"
  },
  "ab6e94c4dd": {
   "g": "html",
@@ -7674,6 +7709,13 @@
   ],
   "s": "Have you prayed yet?"
  },
+ "abe07fcfe7": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "A script you already read"
+ },
  "abfaa91b39": {
   "g": "html",
   "p": [
@@ -7687,6 +7729,13 @@
    "women/index.html"
   ],
   "s": "Urdu for Women (Live 1-on-1)"
+ },
+ "ac4b246b32": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "415,000 Urdu speakers in Canada (Census 2021). Urdu connects three generations across the Atlantic."
  },
  "ac52e8d73e": {
   "g": "html",
@@ -7723,12 +7772,26 @@
   ],
   "s": "The full Professional B2 to C1 specialization"
  },
+ "ad53e20c95": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The long road back to Lahore, then the capstone: The Traveler's Mushaira"
+ },
  "ad5620b458": {
   "g": "html",
   "p": [
    "punjabi/index.html"
   ],
   "s": "You crossed the hardest bridge when you learned Urdu. Punjabi is the short walk on the other side. The family, the music, the warmth. It's all waiting. And it's closer than you think."
+ },
+ "ad56cbc5ab": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Learn to read and write authentic Urdu script from the first lesson, with transliteration alongside to support you."
  },
  "ad6af58397": {
   "g": "html",
@@ -7772,13 +7835,6 @@
   ],
   "s": "Read fluently on the road"
  },
- "ae4fc9d5d5": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "UrduAcademy · For Poetry Lovers (B2 to C1)"
- },
  "ae7042dc43": {
   "g": "html",
   "p": [
@@ -7793,6 +7849,20 @@
   ],
   "s": "نور<small>light</small>"
  },
+ "ae83fb860f": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The GT Road to Peshawar: Qissa Khwani bazaar and a Peshawari kitchen"
+ },
+ "aed7f27801": {
+  "g": "attr",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for the Diaspora (B2 to C1)"
+ },
  "af553a816b": {
   "g": "html",
   "p": [
@@ -7800,19 +7870,19 @@
   ],
   "s": "The factory owner who gives you a better rate because you negotiated in Urdu. The supplier who prioritises your order because you remembered his son's name. Business is personal here."
  },
- "af57d19929": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"couples\"></span>"
- },
  "af761262fc": {
   "g": "html",
   "p": [
    "refund/index.html"
   ],
   "s": "Our courses give you immediate access to the full content. Because of this, and because you expressly agree to immediate access at checkout, purchases are non-refundable once you have started accessing the content, except where the law gives you a right that cannot be waived, or where there is a genuine technical defect (see below)."
+ },
+ "af80d0e979": {
+  "g": "json",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "An advanced B2 to C1 specialization for travelers to Pakistan. Go beyond the guidebook into the real country."
  },
  "afa5c92013": {
   "g": "html",
@@ -7842,12 +7912,12 @@
   ],
   "s": "For any question about this policy, contact us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a>. The Service is operated by XMathpro Ltd, 7 Sir Virgil Naz Street, Port Louis, Mauritius."
  },
- "b088b7b5cf": {
+ "b078c05538": {
   "g": "html",
   "p": [
    "muslims/index.html"
   ],
-  "s": "<span class=\"stat-number\">230M+</span><span class=\"stat-label\">Urdu-speaking Muslims worldwide</span>"
+  "s": "In preparation · B2 to C1 · For Muslims seeking knowledge"
  },
  "b08fc082f3": {
   "g": "html",
@@ -7862,6 +7932,13 @@
    "couples/index.html"
   ],
   "s": "Disagreeing and negotiating gracefully"
+ },
+ "b0fe2431ec": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "Jackson Heights, Devon Avenue, Little Pakistan in Brooklyn. 68% of Pakistani Americans speak Urdu at home."
  },
  "b132c2d93e": {
   "g": "html",
@@ -7887,8 +7964,7 @@
    "poetry/index.html",
    "professionals/index.html",
    "punjabi/index.html",
-   "students/index.html",
-   "travelers/index.html"
+   "students/index.html"
   ],
   "s": "Module 2"
  },
@@ -7906,13 +7982,6 @@
   ],
   "s": "شعر<small>poetry</small>"
  },
- "b1d7b0df90": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "The specialization alone (<span data-price=\"media\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
- },
  "b1e5d74f59": {
   "g": "html",
   "p": [
@@ -7926,6 +7995,18 @@
    "poetry/index.html"
   ],
   "s": "Already read a little Urdu? Reach advanced fluency and read Ghalib, Iqbal, Faiz, and Mir in the original. A B2 to C1 specialization for poetry lovers."
+ },
+ "b2b05be1f1": {
+  "g": "html",
+  "p": [
+   "couples/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html"
+  ],
+  "s": "This specialization is still in preparation and neither option is on sale yet. Two options are planned: the advanced B2 to C1 course on its own, and a bundle that adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
  },
  "b2b5971cfe": {
   "g": "html",
@@ -7976,6 +8057,13 @@
   ],
   "s": "<a href=\"#\" class=\"k-btn\" id=\"btn-trial\">Book a trial lesson</a> <a href=\"#\" class=\"k-btn sun\" id=\"btn-lesson\">Book a full lesson</a>"
  },
+ "b3d230a879": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Attabad Lake, Khunjerab and Skardu, gateway to K2"
+ },
  "b3e0ea52e6": {
   "g": "html",
   "p": [
@@ -8010,6 +8098,13 @@
    "travelers/index.html"
   ],
   "s": "Urdu for Travelers (B2 to C1)"
+ },
+ "b4db0e93d9": {
+  "g": "attr",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Muslims (B2 to C1)"
  },
  "b4eb20115d": {
   "g": "html",
@@ -8046,26 +8141,12 @@
   ],
   "s": "Read meaningful texts"
  },
- "b5e02bbf4c": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "Over 1.5 million Urdu speakers. From Southall to Birmingham to Bradford, Urdu is the third most spoken language in Britain."
- },
  "b5e6b2c32b": {
   "g": "html",
   "p": [
    "index.html"
   ],
   "s": "<span data-price=\"foundation\"></span><span> once</span>"
- },
- "b5f963846c": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "Karachi's 20 million people, Mohenjo-daro's 5,000 years, and the best biryani in the country."
  },
  "b5fee5d140": {
   "g": "html",
@@ -8124,19 +8205,19 @@
   ],
   "s": "Literature, poetry, and devotional texts, guided gently in their original language."
  },
- "b6af506811": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "<span class=\"stat-number\">11th</span><span class=\"stat-label\">Most spoken language globally</span>"
- },
  "b6eca3d465": {
   "g": "html",
   "p": [
    "muslims/index.html"
   ],
   "s": "Invest in your <em>ilm</em>"
+ },
+ "b71e14b6ad": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Punjabi alone (<span data-price=\"punjabi\"></span>) assumes you already know Urdu. The bundle (<span data-price=\"punjabi_bundle\"></span>) adds the complete A1 to B1 Urdu foundation, ideal if you want both languages from the start and save compared to buying them separately."
  },
  "b74d7dcce8": {
   "g": "html",
@@ -8180,6 +8261,13 @@
   ],
   "s": "Library"
  },
+ "b818eb930a": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "<span class=\"stat-number\">8,611 m</span><span class=\"stat-label\">K2: the second-highest mountain on Earth</span>"
+ },
  "b82515e678": {
   "g": "html",
   "p": [
@@ -8190,10 +8278,16 @@
    "poetry/index.html",
    "professionals/index.html",
    "punjabi/index.html",
-   "students/index.html",
-   "travelers/index.html"
+   "students/index.html"
   ],
   "s": "Module 1"
+ },
+ "b856c9eda3": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "In preparation · B2 to C1 · For students and researchers"
  },
  "b876dce0c7": {
   "g": "json",
@@ -8201,13 +8295,6 @@
    "students/index.html"
   ],
   "s": "An advanced B2 to C1 specialization to read primary sources, conduct fieldwork, and engage with literature in South Asian studies."
- },
- "b89cfbfe44": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Learn to read and write authentic Urdu script from day one. No romanisation shortcuts."
  },
  "b8d322e3c4": {
   "g": "html",
@@ -8252,13 +8339,6 @@
   ],
   "s": "Master the rich Arabic-rooted vocabulary of Islamic Urdu, strengthening your connection to Quranic and classical terminology."
  },
- "b9a3971dfd": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"muslims\"></span>"
- },
  "b9b5bab147": {
   "g": "html",
   "p": [
@@ -8287,13 +8367,6 @@
   ],
   "s": "Our courses may link to third-party websites and resources (for example, online dictionaries, video platforms, or text archives) to support your learning. We do not control these sites and are not responsible for their content, availability, or practices. Accessing them is at your own discretion."
  },
- "bab71aafba": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Not with this course alone. This is an advanced specialization that assumes you can already read Urdu. If you cannot yet read the script, begin with our foundation course (A1 to B1), which teaches reading and writing from zero. The easiest path is the bundle below: it includes the full foundation, then this specialization, taking you all the way from the alphabet to mastery."
- },
  "bac69d1d9a": {
   "g": "html",
   "p": [
@@ -8311,8 +8384,7 @@
    "poetry/index.html",
    "professionals/index.html",
    "punjabi/index.html",
-   "students/index.html",
-   "travelers/index.html"
+   "students/index.html"
   ],
   "s": "Module 3"
  },
@@ -8351,13 +8423,6 @@
   ],
   "s": "Fluent reading of religious Urdu"
  },
- "bb9c269648": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Fluent on the Road"
- },
  "bc162d3d75": {
   "g": "html",
   "p": [
@@ -8393,13 +8458,6 @@
   ],
   "s": "Script is art"
  },
- "bd3a353315": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Foundation + Traveller"
- },
  "bd8d282449": {
   "g": "html",
   "p": [
@@ -8427,6 +8485,13 @@
    "punjabi/index.html"
   ],
   "s": "Follow every conversation in the house"
+ },
+ "be2590c9cb": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "You are not starting from zero. Your Urdu foundation does most of the heavy lifting. How fast you progress depends on your practice."
  },
  "be6560084b": {
   "g": "js",
@@ -8484,13 +8549,6 @@
   ],
   "s": "Language that means <em>business</em>"
  },
- "bf95f9d675": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Northern Areas advanced vocabulary"
- },
  "bfa54d3bc1": {
   "g": "html",
   "p": [
@@ -8511,6 +8569,13 @@
    "media/index.html"
   ],
   "s": "Reach advanced fluency and enjoy Pakistani dramas, films, and Coke Studio at native speed, no subtitles."
+ },
+ "bfe82ecb2c": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The motorway from Lahore to Islamabad"
  },
  "bfff774628": {
   "g": "html",
@@ -8558,7 +8623,6 @@
   "g": "html",
   "p": [
    "couples/index.html",
-   "diaspora/index.html",
    "media/index.html",
    "muslims/index.html",
    "poetry/index.html",
@@ -8631,13 +8695,6 @@
   ],
   "s": "Literature"
  },
- "c180c8291c": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "500 years of ghazals, nazms, marsiyas. You've stepped in. Now you want to read it fluently, the way the tradition is meant to be read."
- },
  "c181d6878b": {
   "g": "html",
   "p": [
@@ -8645,19 +8702,24 @@
   ],
   "s": "Culture, etiquette, and belonging"
  },
+ "c18535ec5d": {
+  "g": "html",
+  "p": [
+   "couples/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html"
+  ],
+  "s": "In preparation · not on sale yet"
+ },
  "c1b675d715": {
   "g": "html",
   "p": [
    "privacy/index.html"
   ],
   "s": "Depending on your location, you may have the right to access the personal data we hold about you, to correct it, to request its deletion, to object to or restrict certain processing, to withdraw consent, and to receive a copy of your data in a portable format. To exercise any of these rights, contact us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a>. You may also have the right to lodge a complaint with your local data protection authority."
- },
- "c24a33b248": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "For an Urdu speaker, 6-8 weeks at 3-4 hours per week gets you to conversational Punjabi. You already know the script and most of the grammar. The course focuses on what's different."
  },
  "c2939bf99a": {
   "g": "html",
@@ -8695,6 +8757,13 @@
   ],
   "s": "The full Poetry B2 to C1 specialization"
  },
+ "c3712cf1ba": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Urdu Academy · For Travelers (B2 to C1)"
+ },
  "c394e26cff": {
   "g": "html",
   "p": [
@@ -8729,13 +8798,6 @@
    "muslims/index.html"
   ],
   "s": "Access Islamic literature and scholars in the original Urdu, at an advanced level."
- },
- "c444fa4811": {
-  "g": "attr",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Reach advanced Urdu and unlock the real Pakistan and India."
  },
  "c460a4371b": {
   "g": "html",
@@ -8797,12 +8859,6 @@
  "c55c70911c": {
   "g": "html",
   "p": [
-   "couples/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
    "travelers/index.html"
   ],
   "s": "Everything, from basics to advanced"
@@ -8813,13 +8869,6 @@
    "footer.js"
   ],
   "s": "Couples"
- },
- "c56c477e7f": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Reading local stories and poetry"
  },
  "c59b5a7af5": {
   "g": "html",
@@ -8919,6 +8968,13 @@
   ],
   "s": "We may update this Privacy Policy from time to time. When we do, we will revise the \"Last updated\" date above. We encourage you to review this page periodically."
  },
+ "c7886bdc1b": {
+  "g": "js",
+  "p": [
+   "map.js"
+  ],
+  "s": "1.8 million Pakistanis (Census 2022). From Hajj pilgrims to professionals, Urdu is heard in every souk and every mosque."
+ },
  "c7a4a3d119": {
   "g": "html",
   "p": [
@@ -8975,13 +9031,6 @@
   ],
   "s": "Two languages, one journey"
  },
- "c997c60c15": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Hunza jane wali bus kaun si hai?"
- },
  "c99cf4ee43": {
   "g": "json",
   "p": [
@@ -8995,6 +9044,20 @@
    "women/index.html"
   ],
   "s": "Everyday conversation for home, family, and community, in natural, warm Urdu."
+ },
+ "c9acbe8fe5": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "Sentence structure, verb conjugation, postpositions. The grammar is close enough that you'll feel at home quickly. The course concentrates on the differences."
+ },
+ "c9add669e6": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Three levels, 117 lessons in 24 topics, with 24 quizzes. Every lesson builds on the one before and is a little harder than the last."
  },
  "c9e253bb9b": {
   "g": "html",
@@ -9014,7 +9077,8 @@
   "g": "html",
   "p": [
    "kids/index.html",
-   "women/index.html"
+   "women/index.html",
+   "nav.js"
   ],
   "s": "Book a lesson"
  },
@@ -9038,6 +9102,13 @@
    "women/index.html"
   ],
   "s": "A comfortable space, woman to woman"
+ },
+ "cba479c921": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Thatta's Makli Necropolis, Mohenjo-daro, the dhamaal at Sehwan Sharif"
  },
  "cc283afc12": {
   "g": "html",
@@ -9138,12 +9209,12 @@
   ],
   "s": "<strong>Paddle</strong>, for payment processing and tax handling;"
  },
- "cd8faed4fb": {
+ "cda83af524": {
   "g": "html",
   "p": [
-   "media/index.html"
+   "travelers/index.html"
   ],
-  "s": "Coke Studio Pakistan is a global phenomenon. But \"Tajdar-e-Haram,\" \"Afreen Afreen,\" \"Pasoori\" hit differently when you understand every word. The lyrics are poetry. You deserve to hear them."
+  "s": "The frontier. Peshawar's old city and the Swat Valley. Pashto is spoken alongside Urdu here."
  },
  "cdab50f638": {
   "g": "html",
@@ -9180,6 +9251,13 @@
   ],
   "s": "Many women feel most at ease learning with another woman. With Maria, you have exactly that: a patient, understanding female teacher, a private one-on-one setting, and the freedom to learn without pressure. Whether you're a complete beginner or brushing up, you're welcome here."
  },
+ "ce0ab917ab": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "<span class=\"stat-number\">300,000+</span><span class=\"stat-label\">Pakistani-Canadians (Census 2021)</span>"
+ },
  "ce4cb395d3": {
   "g": "json",
   "p": [
@@ -9207,20 +9285,6 @@
    "women/index.html"
   ],
   "s": "Just a device with Zoom and a quiet, comfortable space. Maria provides all the learning materials."
- },
- "cea19fd8fc": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Downloadable study materials"
- },
- "cef53bf838": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "500K+ Pakistani-Canadians"
  },
  "cf01481f62": {
   "g": "js",
@@ -9250,6 +9314,13 @@
   ],
   "s": "Access Islamic literature, sermons, and devotional texts in their original Urdu."
  },
+ "d00f7464fc": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "On desires that are never fulfilled"
+ },
  "d07014d94f": {
   "g": "html",
   "p": [
@@ -9263,6 +9334,13 @@
    "professionals/index.html"
   ],
   "s": "Get the Edge"
+ },
+ "d0c35ec3d9": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "There is no fixed schedule: you study the 20 lessons at your own pace. You already know most of the script and much of the grammar. The course focuses on what's different. Results depend on your practice."
  },
  "d0cc6debba": {
   "g": "html",
@@ -9334,6 +9412,13 @@
   ],
   "s": "Talking ideas, opinions and abstraction"
  },
+ "d249b7d1e2": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Self-paced online course, not live · Taught in English · Non-refundable once you have started accessing the content (see our <a href=\"https://learn-urdu.online/refund/\">Refund Policy</a>)."
+ },
  "d24a804716": {
   "g": "html",
   "p": [
@@ -9355,13 +9440,6 @@
    "refund/index.html"
   ],
   "s": "6. Discretionary refunds"
- },
- "d29d0147fb": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "The specialization alone (<span data-price=\"students\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
  },
  "d2ba243212": {
   "g": "html",
@@ -9447,6 +9525,13 @@
   ],
   "s": "Getting by vs <em>fluent</em>"
  },
+ "d446f00b66": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Read the Divan in the original Nastaliq"
+ },
  "d44d6cc3e4": {
   "g": "html",
   "p": [
@@ -9482,6 +9567,13 @@
   ],
   "s": "زبان<small>language</small>"
  },
+ "d4f115344e": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Travelers (B2 to C1)"
+ },
  "d53b1cfee9": {
   "g": "html",
   "p": [
@@ -9510,6 +9602,13 @@
    "students/index.html"
   ],
   "s": "Oral history methodology"
+ },
+ "d57e3f12f4": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "aap to apne aadmi nikle!"
  },
  "d582cd8c31": {
   "g": "html",
@@ -9567,6 +9666,20 @@
   ],
   "s": "11. Limitation of liability"
  },
+ "d6e2b48198": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Capital and Frontier"
+ },
+ "d6ecab1375": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Yes, if you already speak Urdu. The course opens with a reading and writing track: 13 lessons teach you to read the script from the first letter, then 4 lessons get you writing. The 45 advanced lessons come after. If you don't speak Urdu at all, begin with our foundation course (A1 to B1) or choose the bundle below, which includes it."
+ },
  "d6f06affc0": {
   "g": "html",
   "p": [
@@ -9588,19 +9701,19 @@
   ],
   "s": "Literary analysis in Urdu"
  },
+ "d788bd8efa": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "<span class=\"stat-number\">415,000</span><span class=\"stat-label\">Urdu speakers in Canada (Census 2021)</span>"
+ },
  "d7c3353499": {
   "g": "html",
   "p": [
    "women/index.html"
   ],
   "s": "The beautiful Urdu script, taught step by step, at a pace that suits you."
- },
- "d7cbc34a8a": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Imagine understanding every word when the family switches to Punjabi. Singing along to Nusrat. Making your father-in-law laugh in his own language. You already have the foundation. Urdu and Punjabi share grammar, vocabulary, and script. This is the easiest language you'll ever learn."
  },
  "d7f9d85147": {
   "g": "html",
@@ -9616,13 +9729,6 @@
    "terms/index.html"
   ],
   "s": "© 2026 UrduAcademy. All rights reserved. Payments processed by Paddle.com as Merchant of Record."
- },
- "d83a9516ee": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "Open the Divan and read it unaided"
  },
  "d841defd34": {
   "g": "html",
@@ -9644,13 +9750,6 @@
    "index.html"
   ],
   "s": "The base for all B2 to C1 specializations"
- },
- "d8e4ba94a4": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Sensitive topics, handled well"
  },
  "d91aecf7fd": {
   "g": "html",
@@ -9690,16 +9789,17 @@
  "d99c48e051": {
   "g": "html",
   "p": [
-   "couples/index.html",
    "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
    "travelers/index.html"
   ],
   "s": "Get the specialization"
+ },
+ "d99ed60e1b": {
+  "g": "attr",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Students (B2 to C1)"
  },
  "d9a60642d6": {
   "g": "html",
@@ -9714,6 +9814,20 @@
    "travelers/index.html"
   ],
   "s": "A1 to B1 + B2 to C1 · the full path"
+ },
+ "d9b1b90c3c": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Mir, Iqbal and Ghalib as a return to your roots"
+ },
+ "da059fcd52": {
+  "g": "json",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Urdu for the Diaspora : Read & Write your Mother Tongue"
  },
  "da3bc8c332": {
   "g": "html",
@@ -9792,6 +9906,13 @@
   ],
   "s": "Talk to grandparents"
  },
+ "dc7a4e6c60": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "37 lessons"
+ },
  "dc916a399f": {
   "g": "html",
   "p": [
@@ -9812,6 +9933,13 @@
    "kids/index.html"
   ],
   "s": "Meet <span class=\"hl\">Maria</span>"
+ },
+ "dd02c8310a": {
+  "g": "json",
+  "p": [
+   "index.html"
+  ],
+  "s": "Learn Urdu: Complete A1 to B1"
  },
  "dd0809549c": {
   "g": "html",
@@ -9883,13 +10011,6 @@
   ],
   "s": "Learn at your pace"
  },
- "df55fb1710": {
-  "g": "attr",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for the Diaspora (B2 to C1)"
- },
  "df7dcddcfa": {
   "g": "html",
   "p": [
@@ -9939,19 +10060,19 @@
   ],
   "s": "An adult, cultured command of Urdu"
  },
+ "e0fcb0733c": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "to aap bhi sunaa'eñ! koi qissa, daada vaala."
+ },
  "e15e917427": {
   "g": "html",
   "p": [
    "professionals/index.html"
   ],
   "s": "Build transactional relationships"
- },
- "e173b9b757": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Real Conversation"
  },
  "e17c8ad0dc": {
   "g": "js",
@@ -9967,6 +10088,13 @@
   ],
   "s": "Poetry: Faiz, Iqbal, Ghalib"
  },
+ "e1d3ca40b3": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "B2 to C1"
+ },
  "e22e44f648": {
   "g": "html",
   "p": [
@@ -9980,6 +10108,13 @@
    "punjabi/index.html"
   ],
   "s": "You learned Urdu. Now unlock Punjabi. The language of the family, the fields, the music. Built for Urdu speakers."
+ },
+ "e2349751bb": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Islamabad: Faisal Mosque, the Margalla trails and the bureaucracy"
  },
  "e286837c3d": {
   "g": "html",
@@ -10023,26 +10158,12 @@
   ],
   "s": "For Travelers"
  },
- "e2fdbd4392": {
+ "e34257356f": {
   "g": "html",
   "p": [
-   "index.html"
+   "muslims/index.html"
   ],
-  "s": "The language families actually speak at home. Built for Urdu speakers. 70% shared vocabulary. Conversational in 6 to 8 weeks. Available on its own or bundled with the A1 to B1 foundation."
- },
- "e318d454c8": {
-  "g": "attr",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "UrduAcademy : Urdu for Media Lovers (B2 to C1)"
- },
- "e388e26566": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "History, politics, and religion"
+  "s": "<span class=\"stat-number\">1.8M</span><span class=\"stat-label\">Pakistanis in Saudi Arabia (Census 2022)</span>"
  },
  "e3d285397e": {
   "g": "js",
@@ -10090,7 +10211,6 @@
   "g": "html",
   "p": [
    "couples/index.html",
-   "diaspora/index.html",
    "media/index.html",
    "muslims/index.html",
    "poetry/index.html",
@@ -10114,6 +10234,13 @@
    "kids/index.html"
   ],
   "s": "Everything you might want to know."
+ },
+ "e45f99e7b8": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "<span class=\"stat-number\">255M</span><span class=\"stat-label\">People (2025): the world's 5th most populous country</span>"
  },
  "e49035b641": {
   "g": "js",
@@ -10147,7 +10274,6 @@
   "g": "html",
   "p": [
    "couples/index.html",
-   "diaspora/index.html",
    "media/index.html",
    "muslims/index.html",
    "poetry/index.html",
@@ -10156,13 +10282,6 @@
    "travelers/index.html"
   ],
   "s": "Is access really for life?"
- },
- "e4e6030490": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "The full Traveller B2 to C1 specialization"
  },
  "e4e8838faf": {
   "g": "html",
@@ -10199,13 +10318,6 @@
   ],
   "s": "Regional accents and registers"
  },
- "e5f0eacfef": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Best value · save £49"
- },
  "e5fd504745": {
   "g": "html",
   "p": [
@@ -10220,13 +10332,6 @@
    "women/index.html"
   ],
   "s": "Master's in Urdu"
- },
- "e625e6a6d7": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Weeks, not months"
  },
  "e65c83820f": {
   "g": "html",
@@ -10292,26 +10397,12 @@
   ],
   "s": "Participating in real family decisions"
  },
- "e721c25cdd": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "How is this different from your Poetry course?"
- },
  "e72458f94f": {
   "g": "html",
   "p": [
    "index.html"
   ],
   "s": "For Students"
- },
- "e753ef3625": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Reading signs and menus at a glance"
  },
  "e777aa2ee0": {
   "g": "html",
@@ -10371,6 +10462,13 @@
   ],
   "s": "Your kids answer in English. You feel the language thinning with each generation. You don't want it to end with you."
  },
+ "e8298a0d5d": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "<span class=\"stat-number\">1.6M</span><span class=\"stat-label\">People of Pakistani heritage in England and Wales: 2.7% of the population (Census 2021)</span>"
+ },
  "e853f174a7": {
   "g": "html",
   "p": [
@@ -10405,6 +10503,13 @@
    "students/index.html"
   ],
   "s": "Fields"
+ },
+ "e95f8a4143": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Fluent traveler"
  },
  "e9629c25ab": {
   "g": "html",
@@ -10469,6 +10574,13 @@
   ],
   "s": "Explore the Muslims track"
  },
+ "ead5f67d8a": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "<span class=\"stat-number\">270,000</span><span class=\"stat-label\">People in England and Wales speak Urdu as their main language (Census 2021)</span>"
+ },
  "eafae28ec1": {
   "g": "html",
   "p": [
@@ -10484,6 +10596,13 @@
    "terms/index.html"
   ],
   "s": "← Back to UrduAcademy"
+ },
+ "eb72781773": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Module 3 · Lessons 23–33"
  },
  "ebd574b618": {
   "g": "html",
@@ -10505,13 +10624,6 @@
    "refund/index.html"
   ],
   "s": "4. Your non-waivable statutory rights"
- },
- "ebdf4f7ceb": {
-  "g": "attr",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "UrduAcademy : Read Urdu Poetry in the Original (B2 to C1)"
  },
  "ec16ee40f0": {
   "g": "js",
@@ -10589,13 +10701,6 @@
    "muslims/index.html"
   ],
   "s": "Iqbal's Islamic Philosophy"
- },
- "ecbd991473": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "UrduAcademy · For Muslims (B2 to C1)"
  },
  "ecc53438de": {
   "g": "html",
@@ -10687,13 +10792,6 @@
    "media/index.html"
   ],
   "s": "Lyrics &amp; Poetry"
- },
- "ee932521f4": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "<span class=\"stat-number\">64%</span><span class=\"stat-label\">Under 30 years old</span>"
  },
  "eef36d8054": {
   "g": "html",
@@ -10792,13 +10890,6 @@
    "students/index.html"
   ],
   "s": "I can read basic Urdu already. Is this for me?"
- },
- "f18307e65a": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Earning trust and invitations"
  },
  "f1c9d54462": {
   "g": "html",
@@ -10928,6 +11019,13 @@
   ],
   "s": "Choose your <em>specialization</em>"
  },
+ "f3edfea98e": {
+  "g": "html",
+  "p": [
+   "punjabi/index.html"
+  ],
+  "s": "The curriculum · 20 written lessons"
+ },
  "f3f103d3ed": {
   "g": "html",
   "p": [
@@ -11033,26 +11131,12 @@
   ],
   "s": "if we cannot resolve it, contact Paddle support using the receipt they sent you;"
  },
- "f612fbc1b6": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"poetry\"></span>"
- },
  "f6190b1991": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "Sense the metre without truly hearing it"
- },
- "f66e63301a": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "The frontier. Peshawar's old city, Swat Valley, Chitral. Pashto is spoken alongside Urdu here."
  },
  "f6bd63b58f": {
   "g": "html",
@@ -11082,19 +11166,19 @@
   ],
   "s": "India included"
  },
+ "f75219b6ae": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Urdu Academy · For Professionals (B2 to C1)"
+ },
  "f78e488353": {
   "g": "html",
   "p": [
    "couples/index.html"
   ],
   "s": "Most Pakistani families use Urdu as the shared family language alongside regional ones. Urdu gives you the common ground. We also offer a separate Punjabi course if you want to go further."
- },
- "f794116fc5": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "<span class=\"stat-number\">230M+</span> <span class=\"stat-label\">Urdu speakers worldwide</span>"
  },
  "f8019d9877": {
   "g": "html",
@@ -11103,12 +11187,12 @@
   ],
   "s": "Trust is everything"
  },
- "f8330c9d34": {
+ "f854085315": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "punjabi/index.html"
   ],
-  "s": "Every traveller who went to Pakistan says the same thing: \"I wish I'd learned more Urdu.\" Don't be the one who wishes. Be the one who went all the way."
+  "s": "<span class=\"stat-number\">20</span><span class=\"stat-label\">Written lessons</span>"
  },
  "f8ce55f203": {
   "g": "html",
@@ -11138,6 +11222,13 @@
   ],
   "s": "What does this mean in Urdu?"
  },
+ "f96ee60cb1": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "<span class=\"stat-number\">1B+</span> <span class=\"stat-label\">YouTube views for Pasoori, the first Pakistani music video to pass 1 billion (Sept 2026)</span>"
+ },
  "f990cea6e9": {
   "g": "html",
   "p": [
@@ -11148,24 +11239,11 @@
  "f9a7af9a10": {
   "g": "html",
   "p": [
-   "couples/index.html",
    "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
    "punjabi/index.html",
-   "students/index.html",
    "travelers/index.html"
   ],
   "s": "Get the full bundle"
- },
- "f9b268f836": {
-  "g": "html",
-  "p": [
-   "punjabi/index.html"
-  ],
-  "s": "Punjabi works across the border. Amritsar, Chandigarh, the Sikh community worldwide. One language connects you to 130 million people across two countries."
  },
  "f9d1005fa5": {
   "g": "html",
@@ -11231,12 +11309,12 @@
   ],
   "s": "Email Us"
  },
- "fb4ec0dbe4": {
-  "g": "html",
+ "fb37c9d547": {
+  "g": "js",
   "p": [
-   "couples/index.html"
+   "map.js"
   ],
-  "s": "B2 to C1 · For couples bridging two worlds"
+  "s": "Karachi's 20 million people, Mohenjo-daro's 4,500 years, and the best biryani in the country."
  },
  "fb62c188d9": {
   "g": "html",
@@ -11301,12 +11379,12 @@
   ],
   "s": "use the content to create a competing product or service."
  },
- "fc3c50a098": {
+ "fca90413d8": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "muslims/index.html"
   ],
-  "s": "Region packs and India crossover"
+  "s": "Spoken by <em>246 million</em> people"
  },
  "fcbc330cc3": {
   "g": "html",
@@ -11336,13 +11414,6 @@
   ],
   "s": "Students"
  },
- "fd01ad8781": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "<span class=\"stat-number\">500+</span> <span class=\"stat-label\">Years of ghazal tradition</span>"
- },
  "fd23e3387f": {
   "g": "html",
   "p": [
@@ -11364,19 +11435,19 @@
   ],
   "s": "Begin your <em>journey</em>"
  },
- "fdc67eed2c": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "UrduAcademy · For Media Lovers (B2 to C1)"
- },
  "fdde6afa94": {
   "g": "js",
   "p": [
    "footer.js"
   ],
   "s": "Foundation"
+ },
+ "fddf3f46d3": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Once you have the foundation, specialize in what you love. Each specialization is designed as an advanced B2 to C1 course. Today only the Diaspora specialization is on sale, at <span data-price-inline=\"diaspora\"></span> during launch, or bundled with the A1 to B1 foundation for <span data-price=\"foundation_bundle\"></span> (save £99). Travelers is written but not open yet, and the six others are in preparation."
  },
  "fde5faee50": {
   "g": "html",
@@ -11392,13 +11463,6 @@
   ],
   "s": "Tafheem ul-Quran"
  },
- "fe0970d33b": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"students\"></span>"
- },
  "fe18b70b20": {
   "g": "json",
   "p": [
@@ -11413,26 +11477,12 @@
   ],
   "s": "contact us first at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a> so we can try to fix the issue;"
  },
- "fe51a934dd": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "One of the fastest-growing Pakistani diaspora communities. Urdu connects three generations across the Atlantic."
- },
  "fe5f7915d6": {
   "g": "html",
   "p": [
    "privacy/index.html"
   ],
   "s": "our booking, payment and video-call providers (Cal.com, PayPal and Zoom), when you book, pay for or attend a live lesson;"
- },
- "fe78fc990e": {
-  "g": "js",
-  "p": [
-   "map.js"
-  ],
-  "s": "The heartland. Lahore's food streets, Mughal heritage, and 120 million people who believe their province is the best."
  },
  "fea84df15e": {
   "g": "js",
@@ -11471,13 +11521,6 @@
   ],
   "s": "Negotiate Like an Insider"
  },
- "feee12950b": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Five regions, one <em>language</em>"
- },
  "ff325d7d9f": {
   "g": "html",
   "p": [
@@ -11505,6 +11548,13 @@
    "punjabi/index.html"
   ],
   "s": "Speak formally but miss the family jokes"
+ },
+ "ffc8dc134f": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Lahore: Data Darbar at midnight, the Walled City, Food Street, Badshahi at sunset"
  },
  "fffd82653f": {
   "g": "html",

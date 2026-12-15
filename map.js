@@ -75,7 +75,7 @@
         },
         punjab: {
             urdu: 'پنجاب', name: 'Punjab',
-            hook: 'The heartland. Lahore\'s food streets, Mughal heritage, and 120 million people who believe their province is the best.',
+            hook: 'The heartland. Lahore\'s food streets, Mughal heritage, and 127 million people who believe their province is the best.',
             phrase: 'Where "bas ek aur roti" is never the last roti.',
             stat: 'Lahore: cultural capital, food capital, argument capital',
             link: '/diaspora/', linkText: 'Explore the Diaspora track'
@@ -89,7 +89,7 @@
         },
         sindh: {
             urdu: 'سندھ', name: 'Sindh',
-            hook: 'Karachi\'s 20 million people, Mohenjo-daro\'s 5,000 years, and the best biryani in the country.',
+            hook: 'Karachi\'s 20 million people, Mohenjo-daro\'s 4,500 years, and the best biryani in the country.',
             phrase: '"Sab se pehle chai, phir baat" — Karachi runs on chai.',
             stat: 'Karachi: the city that never sleeps, never stops eating',
             link: '/media/', linkText: 'Explore the Media track'
@@ -103,9 +103,9 @@
         },
         london: {
             urdu: 'لندن', name: 'London & UK',
-            hook: 'Over 1.5 million Urdu speakers. From Southall to Birmingham to Bradford, Urdu is the third most spoken language in Britain.',
+            hook: '1.6 million people of Pakistani heritage in England and Wales. From Southall to Birmingham to Bradford, Urdu is the 4th most common main language after English.',
             phrase: '"Beta, Urdu seekho" — every British Pakistani parent.',
-            stat: '1.5M+ Urdu speakers in the UK',
+            stat: '270,000 people in England and Wales speak Urdu as their main language (Census 2021)',
             link: '/diaspora/', linkText: 'Explore the Diaspora track'
         },
         dubai: {
@@ -117,23 +117,23 @@
         },
         toronto: {
             urdu: 'ٹورانٹو', name: 'Toronto & Canada',
-            hook: 'One of the fastest-growing Pakistani diaspora communities. Urdu connects three generations across the Atlantic.',
+            hook: '415,000 Urdu speakers in Canada (Census 2021). Urdu connects three generations across the Atlantic.',
             phrase: '"Ghar jaisa khana" — the eternal diaspora search.',
-            stat: '500K+ Pakistani-Canadians',
+            stat: '300,000+ Pakistani-Canadians (Census 2021)',
             link: '/diaspora/', linkText: 'Explore the Diaspora track'
         },
         newyork: {
             urdu: 'نیویارک', name: 'New York & US',
-            hook: 'Jackson Heights, Devon Avenue, Little Pakistan in Brooklyn. Urdu thrives in the world\'s biggest melting pot.',
+            hook: 'Jackson Heights, Devon Avenue, Little Pakistan in Brooklyn. 68% of Pakistani Americans speak Urdu at home.',
             phrase: 'From cab driver to CEO, Urdu opens doors.',
-            stat: '800K+ Pakistani-Americans',
+            stat: '680,000 Pakistani-Americans (2023)',
             link: '/professionals/', linkText: 'Explore the Professionals track'
         },
         riyadh: {
             urdu: 'ریاض', name: 'Saudi Arabia',
-            hook: 'Over 2 million Pakistanis. From Hajj pilgrims to professionals, Urdu is heard in every souk and every mosque.',
+            hook: '1.8 million Pakistanis (Census 2022). From Hajj pilgrims to professionals, Urdu is heard in every souk and every mosque.',
             phrase: 'Hajj in Urdu is a different experience.',
-            stat: '2M+ Pakistanis in Saudi Arabia',
+            stat: '1.8M Pakistanis in Saudi Arabia (Census 2022)',
             link: '/muslims/', linkText: 'Explore the Muslims track'
         }
     };

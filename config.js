@@ -18,7 +18,11 @@ var SITE_LAUNCH = {
        Pour activer le tronc seul, ajouter: 'a1-to-b1'
        NB: liveProducts pilote AUSSI les badges de disponibilité
        des cartes de spécialisation (voir bloc en fin de fichier). */
-    liveProducts: ['diaspora', 'a1-to-b1']
+    liveProducts: ['diaspora', 'a1-to-b1'],
+    /* Spécialisations pas encore écrites: leur badge affiche
+       "In preparation" au lieu de "Coming soon". Retirer la clé
+       de cette liste quand le cours existe réellement. */
+    inPreparation: ['couples', 'muslims', 'professionals', 'students', 'media', 'poetry']
 };
 
 /* ============================================
@@ -280,6 +284,7 @@ var SITE_PRICING_LABELS = {
 var SITE_AVAILABILITY_LABELS = {
     live: 'Available now',
     soon: 'Coming soon',
+    prep: 'In preparation',
     soonCta: 'Preview the curriculum \u2192'
 };
 
@@ -290,9 +295,10 @@ var SITE_AVAILABILITY_LABELS = {
             var isLive = (SITE_LAUNCH.liveProducts || []).some(function (frag) {
                 return key.indexOf(frag) !== -1;
             });
+            var isPrep = !isLive && (SITE_LAUNCH.inPreparation || []).indexOf(key) !== -1;
             el.textContent = isLive
                 ? SITE_AVAILABILITY_LABELS.live
-                : SITE_AVAILABILITY_LABELS.soon;
+                : (isPrep ? SITE_AVAILABILITY_LABELS.prep : SITE_AVAILABILITY_LABELS.soon);
             el.classList.add(isLive ? 'badge-live' : 'badge-soon');
 
             if (!isLive) {
