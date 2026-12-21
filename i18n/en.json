@@ -164,12 +164,12 @@
   ],
   "s": "How is this different from the Poetry specialization?"
  },
- "034328b0dc": {
-  "g": "attr",
+ "032ca3ad34": {
+  "g": "html",
   "p": [
-   "couples/index.html"
+   "professionals/index.html"
   ],
-  "s": "Already speak some Urdu with your partner's family? Reach advanced fluency and truly belong. A B2 to C1 specialization for mixed couples."
+  "s": "The full Professional B1 to B2 specialization"
  },
  "037d04854a": {
   "g": "html",
@@ -235,6 +235,13 @@
   ],
   "s": "Can my company expense this?"
  },
+ "04916a6e08": {
+  "g": "html",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you've absorbed a lot from your partner's family, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+ },
  "0494a618b2": {
   "g": "html",
   "p": [
@@ -275,13 +282,6 @@
    "punjabi/index.html"
   ],
   "s": "Street and Social Punjabi"
- },
- "0530f9ea56": {
-  "g": "json",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "Urdu for Mixed Couples (B2 to C1)"
  },
  "0531d72d29": {
   "g": "html",
@@ -448,6 +448,13 @@
   ],
   "s": "Court records from British India. Pamphlets from the Pakistan Movement. The deeper you go, the more Urdu you need."
  },
+ "075fa05927": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The full Traveler B1 to B2 specialization"
+ },
  "077c1668a1": {
   "g": "html",
   "p": [
@@ -468,13 +475,6 @@
    "footer.js"
   ],
   "s": "Diaspora"
- },
- "07a219194e": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "In preparation · B2 to C1 · For lovers of poetry"
  },
  "07e540bc7a": {
   "g": "html",
@@ -531,20 +531,6 @@
    "travelers/index.html"
   ],
   "s": "Punjab: Bazaars and Poets"
- },
- "097d3b94d1": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "The full Muslims B2 to C1 specialization"
- },
- "098f4f4e9e": {
-  "g": "json",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization to access Islamic literature, bayans, khutbahs, and the global Ummah in the original Urdu."
  },
  "09dc5d3801": {
   "g": "html",
@@ -616,6 +602,13 @@
   ],
   "s": "300,000+ Pakistani-Canadians (Census 2021)"
  },
+ "0af6afc470": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you can already read some Nastaliq, you may have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+ },
  "0afa6a6db7": {
   "g": "html",
   "p": [
@@ -650,13 +643,6 @@
    "poetry/index.html"
   ],
   "s": "The masters"
- },
- "0b463aea48": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Urdu Academy · Urdu for the Diaspora (B2 to C1)"
  },
  "0b5f63f7cb": {
   "g": "html",
@@ -781,13 +767,6 @@
    "sources/index.html"
   ],
   "s": "<strong>K2, 8,611 m: the second-highest mountain on Earth</strong> <span class=\"src\">Standard reference figure, taken from secondary sources.</span>"
- },
- "0d74676f0a": {
-  "g": "json",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "Urdu for Muslims (B2 to C1)"
  },
  "0dab018368": {
   "g": "html",
@@ -957,13 +936,6 @@
   ],
   "s": "The scholars are speaking. The books are written. The community is gathering. All in Urdu. The only question is whether you'll understand it fully."
  },
- "1048941092": {
-  "g": "attr",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "advanced Urdu academic, Urdu B2 C1 research, Urdu South Asian studies, Urdu primary sources, read Manto Urdu, Urdu fieldwork, Urdu dissertation"
- },
  "1051c21ece": {
   "g": "html",
   "p": [
@@ -998,6 +970,13 @@
    "diaspora/index.html"
   ],
   "s": "Speaking the living Urdu of today's Pakistan"
+ },
+ "10686f6497": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Urdu Academy · For Poetry Lovers (B1 to B2)"
  },
  "1097f1e7ed": {
   "g": "html",
@@ -1154,13 +1133,6 @@
   ],
   "s": "Family dinners still slip past you"
  },
- "14930ce2b9": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've studied some Urdu or Hindi script, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
- },
  "1504b1e850": {
   "g": "html",
   "p": [
@@ -1182,13 +1154,6 @@
   ],
   "s": "<strong>A record $38.3 billion sent home by overseas Pakistanis in fiscal year 2025</strong> <span class=\"src\">State Bank of Pakistan, as reported in the press.</span>"
  },
- "1574a09aca": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Everything you need to go from zero to confident. One payment, no subscription. This is the foundation every specialization builds on."
- },
  "15a7a1eaae": {
   "g": "html",
   "p": [
@@ -1202,13 +1167,6 @@
    "kids/index.html"
   ],
   "s": "Lesson by lesson, your child reads, writes, and speaks more Urdu."
- },
- "15d5054de3": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Advanced real-world Urdu for navigating Pakistan with true confidence."
  },
  "1635e5ebff": {
   "g": "html",
@@ -1238,20 +1196,6 @@
    "index.html"
   ],
   "s": "Real dialogues from daily life in Pakistan. Speak naturally, not textbook phrases."
- },
- "16c5a8ac67": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
-   "travelers/index.html"
-  ],
-  "s": "B2 to C1 · advanced course"
  },
  "16e94f0fd1": {
   "g": "html",
@@ -1294,6 +1238,13 @@
    "map.js"
   ],
   "s": "Karachi: the city that never sleeps, never stops eating"
+ },
+ "17c5c2812e": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "44 lessons"
  },
  "17f3a41277": {
   "g": "html",
@@ -1466,6 +1417,13 @@
   ],
   "s": "Unlock Punjabi"
  },
+ "1c02d7be8a": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you've studied some Urdu or Hindi script, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+ },
  "1c8c9d6e66": {
   "g": "attr",
   "p": [
@@ -1542,13 +1500,6 @@
    "refund/index.html"
   ],
   "s": "9. Live one-to-one lessons"
- },
- "1f4e4f1849": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "The formal register, business vocabulary, and etiquette of South Asian professional life."
  },
  "1f95c21eba": {
   "g": "js",
@@ -1725,13 +1676,6 @@
   ],
   "s": "A method rooted in <em>beauty</em>"
  },
- "230864527f": {
-  "g": "html",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "In preparation · B2 to C1 · For couples bridging two worlds"
- },
  "231ca22431": {
   "g": "html",
   "p": [
@@ -1774,19 +1718,12 @@
   ],
   "s": "copy, reproduce, distribute, publicly display, or republish course materials;"
  },
- "235fbcaab7": {
+ "240c103b2a": {
   "g": "html",
   "p": [
-   "travelers/index.html"
+   "diaspora/index.html"
   ],
-  "s": "B2 to C1 · For adventurers and explorers"
- },
- "23fe8b5029": {
-  "g": "json",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "Urdu for Poetry Lovers (B2 to C1)"
+  "s": "The full Diaspora B1 to B2 specialization"
  },
  "241e42214b": {
   "g": "js",
@@ -1823,19 +1760,19 @@
   ],
   "s": "Street Punjabi and humour"
  },
- "250dc3ad70": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Urdu alphabet, basic greetings, numbers, simple sentences."
- },
  "251071404d": {
   "g": "html",
   "p": [
    "punjabi/index.html"
   ],
   "s": "A head start"
+ },
+ "252a5fe7dc": {
+  "g": "attr",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Poetry Lovers (B1 to B2)"
  },
  "253e996efc": {
   "g": "html",
@@ -1879,6 +1816,13 @@
    "terms/index.html"
   ],
   "s": "When you purchase a course, we grant you a personal, non-transferable, non-exclusive licence to access and use that course for your own learning. Unless stated otherwise, course access is provided on a lifetime basis, meaning for as long as we continue to operate the Service. This licence does not transfer any ownership of the content to you."
+ },
+ "26b8aba5d9": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Urdu Academy · For Media Lovers (B1 to B2)"
  },
  "26cc601889": {
   "g": "html",
@@ -2169,13 +2113,6 @@
   ],
   "s": "Understand full-length lectures, khutbahs, and discussions at native speed, including the nuance and rhetoric, no subtitles."
  },
- "2ce4fc5524": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For the Diaspora"
- },
  "2cf7bb8efa": {
   "g": "html",
   "p": [
@@ -2196,6 +2133,13 @@
    "poetry/index.html"
   ],
   "s": "<span class=\"stat-number\">400+</span> <span class=\"stat-label\">Years of ghazals written in Urdu</span>"
+ },
+ "2d6cd316d8": {
+  "g": "attr",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "Already have the basics? Reach advanced Urdu to access Islamic literature, scholars, and the global Ummah in the original. A B1 to B2 specialization."
  },
  "2d796b963d": {
   "g": "html",
@@ -2224,6 +2168,13 @@
    "diaspora/index.html"
   ],
   "s": "Come <em>home</em>"
+ },
+ "2ddfcfa32e": {
+  "g": "json",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "An advanced B1 to B2 specialization for the Pakistani diaspora. Move from inherited, family Urdu to a full, cultured command of your heritage language you can pass on."
  },
  "2e76641bfe": {
   "g": "html",
@@ -2297,6 +2248,13 @@
   ],
   "s": "Foundation + Students"
  },
+ "2fc4a12ba7": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Already have travel basics? Reach advanced Urdu and unlock the real Pakistan. A B1 to B2 specialization for travelers."
+ },
  "2fe0981726": {
   "g": "html",
   "p": [
@@ -2317,13 +2275,6 @@
    "women/index.html"
   ],
   "s": "How are you?"
- },
- "30b7a11f93": {
-  "g": "attr",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "Urdu Academy : Read Urdu Poetry in the Original (B2 to C1)"
  },
  "30c33710dd": {
   "g": "html",
@@ -2465,13 +2416,6 @@
   ],
   "s": "Advanced Negotiation"
  },
- "332ef37e13": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "Urdu Academy · For Media Lovers (B2 to C1)"
- },
  "33694c0118": {
   "g": "html",
   "p": [
@@ -2550,6 +2494,13 @@
   ],
   "s": "Professionals"
  },
+ "34d8af1064": {
+  "g": "attr",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "advanced Urdu couples, Urdu B1 B2, Urdu in-laws, Pakistani partner language, intercultural couples Urdu, belong Urdu family"
+ },
  "34ea96194c": {
   "g": "attr",
   "p": [
@@ -2577,13 +2528,6 @@
    "couples/index.html"
   ],
   "s": "Gift-giving and hospitality rules"
- },
- "3567900766": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2<br>C1"
  },
  "358a08e0f1": {
   "g": "html",
@@ -2669,20 +2613,6 @@
   ],
   "s": "You still lean on translation"
  },
- "3730aaf591": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "The full Students B2 to C1 specialization"
- },
- "37576cedfb": {
-  "g": "attr",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "Urdu Academy : Urdu for Poetry Lovers (B2 to C1)"
- },
  "375c1b8692": {
   "g": "html",
   "p": [
@@ -2696,13 +2626,6 @@
    "punjabi/index.html"
   ],
   "s": "Imagine understanding every word when the family switches to Punjabi. Singing along to Nusrat. Making your father-in-law laugh in his own language. You already have the foundation. Urdu and Punjabi share much of their grammar, vocabulary, and script. You are not starting from zero."
- },
- "379eb91266": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Daily routines, shopping, directions, past tense, compound verbs."
  },
  "37a0549c80": {
   "g": "html",
@@ -2774,13 +2697,6 @@
   ],
   "s": "Urdu connects <em>everywhere</em>"
  },
- "399f2cd9ff": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For Professionals"
- },
  "3a0a59b850": {
   "g": "html",
   "p": [
@@ -2794,6 +2710,13 @@
    "terms/index.html"
   ],
   "s": "3. Courses and licence"
+ },
+ "3a2e4ddda3": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "More courses in <em>preparation</em>"
  },
  "3a373da780": {
   "g": "html",
@@ -2831,26 +2754,12 @@
   ],
   "s": "Choose your path"
  },
- "3a8f6c49e0": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you can already read some Nastaliq, you may have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
- },
  "3a9886f4af": {
   "g": "html",
   "p": [
    "kids/index.html"
   ],
   "s": "Ready to start the journey?"
- },
- "3ac362718f": {
-  "g": "attr",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "Already have the basics? Reach advanced academic Urdu to read primary sources, conduct fieldwork, and engage with literature. A B2 to C1 specialization."
  },
  "3afdaa5a87": {
   "g": "html",
@@ -2887,26 +2796,12 @@
   ],
   "s": "Do I need the foundation course first?"
  },
- "3b6bc8f230": {
-  "g": "attr",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "advanced Urdu dramas, Urdu B2 C1 media, understand Pakistani dramas, Coke Studio lyrics Urdu, Bollywood without subtitles, native speed Urdu"
- },
  "3b80f8df98": {
   "g": "html",
   "p": [
    "muslims/index.html"
   ],
   "s": "Reading Islamic Texts"
- },
- "3b892e2072": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "In preparation · B2 to C1 · For drama fans and music lovers"
  },
  "3bbbc0f8e9": {
   "g": "html",
@@ -3014,13 +2909,6 @@
   ],
   "s": "<span class=\"stat-number\">6</span><span class=\"stat-label\">UNESCO World Heritage sites, from Mohenjo-daro to Lahore Fort</span>"
  },
- "3e077ddeca": {
-  "g": "attr",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "Urdu Academy : Urdu for Mixed Couples (B2 to C1)"
- },
  "3e43ba794f": {
   "g": "attr",
   "p": [
@@ -3069,6 +2957,13 @@
    "professionals/index.html"
   ],
   "s": "Negotiation, industry, and culture modules"
+ },
+ "3edf18c0e3": {
+  "g": "json",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "An advanced B1 to B2 specialization to read Ghalib, Iqbal, Faiz, and Mir in the original Nastaliq, with ghazal structure and poetic vocabulary."
  },
  "3ee445a5bf": {
   "g": "html",
@@ -3125,6 +3020,13 @@
    "map.js"
   ],
   "s": "\"Khush aamdeed\" hits different at 4,000m."
+ },
+ "4145416769": {
+  "g": "html",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "Urdu Academy · For Mixed Couples (B1 to B2)"
  },
  "414b35e31a": {
   "g": "html",
@@ -3286,6 +3188,20 @@
    "poetry/index.html"
   ],
   "s": "Ghazal, nazm, qasida, marsiya, rubai"
+ },
+ "44db5603fa": {
+  "g": "json",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Urdu for Media Lovers (B1 to B2)"
+ },
+ "44f2f2e947": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Corrected exercises in every lesson"
  },
  "44f3da8c20": {
   "g": "html",
@@ -3456,19 +3372,19 @@
   ],
   "s": "The Harappa detour"
  },
- "4754fc1755": {
-  "g": "attr",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "advanced Urdu diaspora, Urdu B2 C1, Pakistani diaspora Urdu, heritage language Urdu, reconnect Urdu roots, pass Urdu to children"
- },
  "4769bceb5d": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
   "s": "Understands jokes, history, and pride"
+ },
+ "478033fcc1": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "One complete course in three levels: 130 lessons in 24 topics, with corrected exercises in every lesson and a quiz at the end of every topic."
  },
  "479f641e05": {
   "g": "html",
@@ -3618,6 +3534,13 @@
   ],
   "s": "Catch obvious jokes, miss the clever ones"
  },
+ "4a69c5c185": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you've grown up around Urdu or studied it, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+ },
  "4a825645e1": {
   "g": "html",
   "p": [
@@ -3662,6 +3585,13 @@
    "media/index.html"
   ],
   "s": "Get every joke in real time"
+ },
+ "4ba714eed7": {
+  "g": "html",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "In preparation · B1 to B2 · For couples bridging two worlds"
  },
  "4bcb005303": {
   "g": "html",
@@ -3880,6 +3810,13 @@
   ],
   "s": "Contemporary slang, humour and references"
  },
+ "50e1cfdcb4": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Urdu Academy · For Travelers (B1 to B2)"
+ },
  "50f7737e05": {
   "g": "html",
   "p": [
@@ -3929,6 +3866,13 @@
    "privacy/index.html"
   ],
   "s": "11. Children's privacy"
+ },
+ "520ee2b250": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "<a class=\"pricing-btn\" href=\"#pricing\" style=\"display:inline-block; max-width:420px;\">Start with A1 to B1</a>"
  },
  "52c8c4eaf7": {
   "g": "html",
@@ -4063,12 +4007,26 @@
   ],
   "s": "Literature in the Original"
  },
+ "54ee814ebe": {
+  "g": "attr",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Urdu Academy : Read Urdu Poetry in the Original (B1 to B2)"
+ },
  "54f66fad4b": {
   "g": "html",
   "p": [
    "media/index.html"
   ],
   "s": "Emotional subtext and tone"
+ },
+ "54f6879c12": {
+  "g": "json",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "Urdu for Students and Researchers (B1 to B2)"
  },
  "550080e35e": {
   "g": "html",
@@ -4231,6 +4189,13 @@
   ],
   "s": "Imagery &amp; Wordplay"
  },
+ "594ea17418": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you've done business in the region, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+ },
  "596585592c": {
   "g": "html",
   "p": [
@@ -4272,13 +4237,6 @@
    "map.js"
   ],
   "s": "The last frontier for real travelers."
- },
- "5aa12a11c1": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For Muslims"
  },
  "5ab5788e02": {
   "g": "html",
@@ -4382,13 +4340,6 @@
   ],
   "s": "What do I get?"
  },
- "5b9855a2dc": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Already speak Urdu? Unlock <em>Punjabi</em>"
- },
  "5badc83a0b": {
   "g": "html",
   "p": [
@@ -4416,13 +4367,6 @@
    "diaspora/index.html"
   ],
   "s": "You speak your parents' Urdu, not today's"
- },
- "5c2e7fffb7": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "B2 to C1 · <span data-price-inline=\"diaspora\"></span>"
  },
  "5c8112ea00": {
   "g": "html",
@@ -4529,13 +4473,6 @@
   ],
   "s": "ثقافت<small>culture</small>"
  },
- "5e32de3bb4": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "The full Traveler B2 to C1 specialization"
- },
  "5e79a54041": {
   "g": "html",
   "p": [
@@ -4556,6 +4493,13 @@
    "couples/index.html"
   ],
   "s": "This is an advanced specialization. It assumes you already have the basics (A1 to B1), whether from your partner, life, or our <strong>foundation course</strong>. Starting from scratch? Choose the bundle below and get the foundation included."
+ },
+ "5f12aafe3c": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Coming later"
  },
  "5f12ff45ce": {
   "g": "html",
@@ -4726,13 +4670,6 @@
   ],
   "s": "Read what matters to you"
  },
- "61db243e2a": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Go deep into what you love: your heritage, poetry, media, business, faith, and more. <a href=\"#specializations\" style=\"font-weight:600; text-decoration:underline;\">Explore specializations →</a>"
- },
  "620324a044": {
   "g": "html",
   "p": [
@@ -4774,13 +4711,6 @@
    "travelers/index.html"
   ],
   "s": "Sources: UNESCO World Heritage Centre · Pakistan Census 2023 · Ethnologue 2026 · <a href=\"/sources/\">See all sources</a>"
- },
- "62c04911fd": {
-  "g": "json",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "Urdu for Professionals (B2 to C1)"
  },
  "630acb0dc1": {
   "g": "js",
@@ -4837,13 +4767,6 @@
    "poetry/index.html"
   ],
   "s": "The greatest ghazal poet in Urdu literature. His couplets are puzzles, paradoxes, and philosophical depths compressed into two lines. Quoted daily across South Asia 200 years later. Reading Ghalib in the original is the single best reason to learn Urdu."
- },
- "64e73e4120": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Express opinions, narrate stories, formal vs informal registers, poetry."
  },
  "650271e7bc": {
   "g": "html",
@@ -4920,13 +4843,6 @@
    "professionals/index.html"
   ],
   "s": "Command the room in Urdu from the first greeting"
- },
- "6610089ead": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For Poetry Lovers"
  },
  "6634c923d8": {
   "g": "html",
@@ -5110,6 +5026,13 @@
   ],
   "s": "Simple, private, and shaped around you."
  },
+ "6a4f8ffc20": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "B1 to B2 · For the Pakistani diaspora"
+ },
  "6a55b121fb": {
   "g": "html",
   "p": [
@@ -5159,13 +5082,6 @@
   ],
   "s": "Urdu Academy · Learn Urdu Online"
  },
- "6b1a56d873": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Go beyond basics into the warm, intimate language of your partner's family and home."
- },
  "6b327fa612": {
   "g": "html",
   "p": [
@@ -5201,12 +5117,33 @@
   ],
   "s": "Lessons may not be recorded without the agreement of both the teacher and the learner (or the learner's parent or guardian)."
  },
+ "6c138bdc38": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "In preparation · B1 to B2 · For drama fans and music lovers"
+ },
  "6c373891c8": {
   "g": "html",
   "p": [
    "refund/index.html"
   ],
   "s": "2. Immediate access and waiver of the withdrawal right"
+ },
+ "6ce1ddfb5c": {
+  "g": "json",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "An advanced B1 to B2 specialization to access Islamic literature, bayans, khutbahs, and the global Ummah in the original Urdu."
+ },
+ "6ce613d641": {
+  "g": "attr",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Already have the basics? Reach advanced business Urdu to negotiate, build trust, and deal directly across the South Asian market. A B1 to B2 specialization."
  },
  "6d02ddd72a": {
   "g": "html",
@@ -5236,6 +5173,13 @@
   ],
   "s": "Humsafar, Zindagi Gulzar Hai, Mere Paas Tum Ho, Parizaad. Pakistani TV is having a golden age: press reports credit Tere Bin as the first Pakistani drama to pass 5 billion YouTube views. These shows explore family, class, love, and morality with depth that rivals any prestige TV. At native speed, they're a different experience entirely."
  },
+ "6dd6704ef5": {
+  "g": "json",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Urdu for Travelers (B1 to B2)"
+ },
  "6df77c2d80": {
   "g": "html",
   "p": [
@@ -5243,12 +5187,26 @@
   ],
   "s": "The real advantage"
  },
+ "6df9654011": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "This is the course open today. Other courses are in preparation and will open later."
+ },
  "6e1d2059e1": {
   "g": "html",
   "p": [
    "couples/index.html"
   ],
   "s": "Six months from <em>now</em>"
+ },
+ "6e32be64ee": {
+  "g": "html",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Urdu Academy · Urdu for the Diaspora (B1 to B2)"
  },
  "6e48089e84": {
   "g": "html",
@@ -5271,12 +5229,12 @@
   ],
   "s": "For diaspora Pakistanis who already speak Urdu, fluently or nearly so, but feel it stopped growing at the family level. If you can hold a conversation but struggle with ideas, culture and depth, this is built for you. It takes your inherited Urdu and makes it a full, adult command of the language."
  },
- "6e7120dfeb": {
-  "g": "attr",
+ "6e73c622de": {
+  "g": "json",
   "p": [
-   "professionals/index.html"
+   "students/index.html"
   ],
-  "s": "Urdu Academy : Urdu for Professionals (B2 to C1)"
+  "s": "An advanced B1 to B2 specialization to read primary sources, conduct fieldwork, and engage with literature in South Asian studies."
  },
  "6e824ebac2": {
   "g": "html",
@@ -5362,6 +5320,13 @@
   ],
   "s": "I can speak a little but can't read or write. Is this for me?"
  },
+ "712a1a8e01": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "The full Muslims B1 to B2 specialization"
+ },
  "713202cc2c": {
   "g": "html",
   "p": [
@@ -5405,6 +5370,20 @@
   ],
   "s": "From the alphabet to mastery"
  },
+ "720bb69661": {
+  "g": "html",
+  "p": [
+   "couples/index.html",
+   "diaspora/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html",
+   "travelers/index.html"
+  ],
+  "s": "B1 to B2 · advanced course"
+ },
  "72131db772": {
   "g": "html",
   "p": [
@@ -5419,13 +5398,6 @@
   ],
   "s": "Fast WhatsApp threads in real time"
  },
- "729bffa870": {
-  "g": "attr",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "advanced Urdu business, Urdu B2 C1 business, Pakistan business language, Urdu negotiation, South Asian market Urdu, professional Urdu"
- },
  "72aa8c788c": {
   "g": "html",
   "p": [
@@ -5433,12 +5405,26 @@
   ],
   "s": "From your very first letter to confident reading and conversation."
  },
+ "72ab2837fd": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "The full Students B1 to B2 specialization"
+ },
  "73010ebb69": {
   "g": "html",
   "p": [
    "students/index.html"
   ],
   "s": "Engage With Literature"
+ },
+ "73625e1ad7": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "After the foundation, you will be able to go deeper: courses for the diaspora, travelers, couples, poetry lovers and more are being prepared. They are not open yet. Today, everything starts with the complete A1 to B1 course."
  },
  "738a8b6cc7": {
   "g": "html",
@@ -5532,13 +5518,6 @@
    "students/index.html"
   ],
   "s": "Fields where Urdu is <em>essential</em>"
- },
- "74c6f581a5": {
-  "g": "html",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've absorbed a lot from your partner's family, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
  },
  "74c76ca994": {
   "g": "html",
@@ -5638,13 +5617,6 @@
   ],
   "s": "Follow every word, including the asides"
  },
- "7669c04713": {
-  "g": "html",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "The full Couples B2 to C1 specialization"
- },
  "76edb83c08": {
   "g": "attr",
   "p": [
@@ -5665,6 +5637,13 @@
    "punjabi/index.html"
   ],
   "s": "Punjabi works across the border. Amritsar, Chandigarh, the Sikh community worldwide. One language connects you to 120M+ native speakers across Pakistan and India, and to 942,000 Punjabi speakers in Canada (Census 2021)."
+ },
+ "778eaec6f0": {
+  "g": "attr",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "Already read a little Urdu? Reach advanced fluency and read Ghalib, Iqbal, Faiz, and Mir in the original. A B1 to B2 specialization for poetry lovers."
  },
  "779d9df221": {
   "g": "html",
@@ -5747,6 +5726,13 @@
   ],
   "s": "All Courses"
  },
+ "78c673a744": {
+  "g": "attr",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Professionals (B1 to B2)"
+ },
  "78f40fc65e": {
   "g": "html",
   "p": [
@@ -5774,13 +5760,6 @@
    "index.html"
   ],
   "s": "Writing exercises and pronunciation guides"
- },
- "79cecb6419": {
-  "g": "attr",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "advanced Urdu couples, Urdu B2 C1, Urdu in-laws, Pakistani partner language, intercultural couples Urdu, belong Urdu family"
  },
  "79e7bde669": {
   "g": "html",
@@ -5852,6 +5831,13 @@
   ],
   "s": "Lessons for anyone under 18 must be booked by a parent or legal guardian, who accepts these Terms on the learner's behalf and remains responsible for the learner during the lesson. Parents are welcome to attend."
  },
+ "7bcf60142e": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "46 lessons"
+ },
  "7be188f7bd": {
   "g": "html",
   "p": [
@@ -5865,6 +5851,13 @@
    "muslims/index.html"
   ],
   "s": "Words like \"تزکیہ\" (spiritual purification), \"خشوع\" (deep humility in prayer), \"توکل\" (complete reliance on Allah). These concepts exist in English definitions but live in Urdu usage."
+ },
+ "7be89dbe1d": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "In preparation · B1 to B2 · For lovers of poetry"
  },
  "7bf964c292": {
   "g": "html",
@@ -6042,13 +6035,6 @@
   ],
   "s": "Nastaliq script from zero"
  },
- "803349c2e1": {
-  "g": "attr",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "advanced Urdu travel, Urdu B2 C1 travel, Pakistan travel language, deep travel Urdu, bargaining Urdu Pakistan, real Pakistan language"
- },
  "8082a59fec": {
   "g": "html",
   "p": [
@@ -6062,6 +6048,18 @@
    "terms/index.html"
   ],
   "s": "You may not:"
+ },
+ "80ce26e576": {
+  "g": "html",
+  "p": [
+   "couples/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html"
+  ],
+  "s": "This specialization is still in preparation and neither option is on sale yet. Two options are planned: the advanced B1 to B2 course on its own, and a bundle that adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
  },
  "810cb6ee8c": {
   "g": "html",
@@ -6090,13 +6088,6 @@
    "professionals/index.html"
   ],
   "s": "Orders, pricing, logistics, all in rapid Urdu script. You read slowly and still need things explained."
- },
- "812c4f8350": {
-  "g": "html",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "Urdu Academy · For Poetry Lovers (B2 to C1)"
  },
  "813223e6e1": {
   "g": "js",
@@ -6178,6 +6169,13 @@
   ],
   "s": "Pakistan"
  },
+ "8316757b0d": {
+  "g": "json",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "An advanced B1 to B2 specialization to negotiate, build trust, and do business directly across the South Asian market."
+ },
  "831c8b4277": {
   "g": "html",
   "p": [
@@ -6187,12 +6185,12 @@
   ],
   "s": "Beyond <em>translation</em>"
  },
- "83399d3d05": {
+ "83472b1cc9": {
   "g": "html",
   "p": [
-   "muslims/index.html"
+   "diaspora/index.html"
   ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've grown up around Urdu or studied it, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+  "s": "You already speak Urdu; you don't need to read it yet. The course opens with a 17-lesson reading and writing track, then 45 advanced lessons (B1 to B2). If you don't speak Urdu at all, start with our <strong>foundation course (A1 to B1)</strong> or choose the bundle below, which includes it."
  },
  "834984ccd3": {
   "g": "html",
@@ -6334,19 +6332,19 @@
   ],
   "s": "Book your child's first lesson with Maria. Start with a trial at a special price: a warm, gentle introduction to the language of their heritage."
  },
- "86717d6747": {
-  "g": "attr",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "Urdu Academy : Urdu for Media Lovers (B2 to C1)"
- },
  "869545ea3e": {
   "g": "html",
   "p": [
    "punjabi/index.html"
   ],
   "s": "Bhangra and folk music vocabulary"
+ },
+ "86bee5d3e8": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "advanced Urdu travel, Urdu B1 B2 travel, Pakistan travel language, deep travel Urdu, bargaining Urdu Pakistan, real Pakistan language"
  },
  "86d52b1a39": {
   "g": "html",
@@ -6369,12 +6367,19 @@
   ],
   "s": "The specialization is focused on Urdu, but it covers the Persian-Urdu connection and shared vocabulary, giving you a foundation that makes Persian poetry more accessible later."
  },
- "87e91d68c2": {
-  "g": "html",
+ "8795ff73da": {
+  "g": "attr",
   "p": [
-   "muslims/index.html"
+   "media/index.html"
   ],
-  "s": "Urdu Academy · For Muslims (B2 to C1)"
+  "s": "advanced Urdu dramas, Urdu B1 B2 media, understand Pakistani dramas, Coke Studio lyrics Urdu, Bollywood without subtitles, native speed Urdu"
+ },
+ "87cbcc0628": {
+  "g": "attr",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "advanced Urdu academic, Urdu B1 B2 research, Urdu South Asian studies, Urdu primary sources, read Manto Urdu, Urdu fieldwork, Urdu dissertation"
  },
  "8849a08d1d": {
   "g": "html",
@@ -6438,6 +6443,13 @@
   ],
   "s": "Read Urdu literature, poetry, and religious and devotional texts in their original language."
  },
+ "8974eccfd5": {
+  "g": "html",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "The full Couples B1 to B2 specialization"
+ },
  "899b75c4e7": {
   "g": "html",
   "p": [
@@ -6480,6 +6492,13 @@
   ],
   "s": "The classical symbol system"
  },
+ "8a214af8ed": {
+  "g": "attr",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Media Lovers (B1 to B2)"
+ },
  "8aa41241c4": {
   "g": "html",
   "p": [
@@ -6494,12 +6513,12 @@
   ],
   "s": "Archives, speeches, pamphlets, court documents. The deeper you go, the more advanced the Urdu you need."
  },
- "8ac58c8607": {
-  "g": "html",
+ "8ac1b1caa6": {
+  "g": "attr",
   "p": [
-   "index.html"
+   "professionals/index.html"
   ],
-  "s": "Read and write the mother tongue you already speak. Reconnect with your heritage in writing."
+  "s": "advanced Urdu business, Urdu B1 B2 business, Pakistan business language, Urdu negotiation, South Asian market Urdu, professional Urdu"
  },
  "8ae65bc483": {
   "g": "html",
@@ -6563,13 +6582,6 @@
    "punjabi/index.html"
   ],
   "s": "Punjabi humour is a different universe. The wordplay, the expressions, the tone. \"Oye hoye\" carries more emotion than a paragraph of Urdu. You're missing the funniest language in South Asia."
- },
- "8c30773009": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've travelled and picked up Urdu, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
  },
  "8c5ea97fb2": {
   "g": "html",
@@ -6718,12 +6730,26 @@
   ],
   "s": "Phrases that change <em>everything</em>"
  },
+ "8e516dc3a4": {
+  "g": "json",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Urdu for Professionals (B1 to B2)"
+ },
  "8e93f1943f": {
   "g": "html",
   "p": [
    "travelers/index.html"
   ],
   "s": "Hold long, real conversations"
+ },
+ "8e9417ab37": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Complete A1 to B1 curriculum: 130 lessons, 24 quizzes"
  },
  "8ea2f9ded7": {
   "g": "html",
@@ -6759,6 +6785,13 @@
    "muslims/index.html"
   ],
   "s": "Muslims Specialization"
+ },
+ "8f48344fad": {
+  "g": "attr",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Students (B1 to B2)"
  },
  "8f8dcc4837": {
   "g": "html",
@@ -6831,6 +6864,13 @@
   ],
   "s": "Weddings and Celebrations"
  },
+ "908c7ff325": {
+  "g": "html",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "The full Poetry B1 to B2 specialization"
+ },
  "909f27a549": {
   "g": "html",
   "p": [
@@ -6902,41 +6942,6 @@
   ],
   "s": "Your next deal is waiting."
  },
- "9195c365ca": {
-  "g": "attr",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "Already follow some Urdu? Reach advanced fluency and enjoy Pakistani dramas, films, and Coke Studio at native speed, no subtitles. A B2 to C1 specialization."
- },
- "91ad0a48f1": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Start Learning"
- },
- "91cdf3e426": {
-  "g": "attr",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "Already have the basics? Reach advanced Urdu to access Islamic literature, scholars, and the global Ummah in the original. A B2 to C1 specialization."
- },
- "91f5ae734e": {
-  "g": "attr",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Already have travel basics? Reach advanced Urdu and unlock the real Pakistan. A B2 to C1 specialization for travelers."
- },
- "923684320c": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Read Iqbal, Ghalib, and Faiz in their original beauty, and unlock the ghazal tradition."
- },
  "924836aef7": {
   "g": "attr",
   "p": [
@@ -6957,6 +6962,13 @@
    "diaspora/index.html"
   ],
   "s": "The Poetry specialization is still in preparation and is not on sale. This Diaspora course touches poetry as a way home: understanding the verses your elders carried, reconnecting with your roots. The angle is identity, not literary study."
+ },
+ "933f3215ec": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "In preparation · B1 to B2 · For students and researchers"
  },
  "934f81e627": {
   "g": "html",
@@ -7043,26 +7055,12 @@
   ],
   "s": "This is an advanced specialization. It assumes you already have the basics (A1 to B1), whether from watching, life, or our <strong>foundation course</strong>. New to Urdu? Choose the bundle below and get the foundation included."
  },
- "95102ff38c": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "Urdu Academy · For Students (B2 to C1)"
- },
  "95a110e9df": {
   "g": "html",
   "p": [
    "privacy/index.html"
   ],
   "s": "Where applicable data protection law (such as the GDPR) applies, we process your data on the following bases: to perform our contract with you (providing the courses you bought), for our legitimate interests (improving and securing the Service), to comply with legal obligations (such as tax and accounting), and with your consent (for marketing emails)."
- },
- "95cbc2710b": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Understand Pakistani dramas, films, and songs without subtitles, at native speed."
  },
  "95e161ed18": {
   "g": "html",
@@ -7083,6 +7081,13 @@
    "professionals/index.html"
   ],
   "s": "Exactly. This advanced specialization takes you from basic exchanges to commanding meetings, negotiating directly, and reading fast business communication fluently."
+ },
+ "9669aebed1": {
+  "g": "html",
+  "p": [
+   "students/index.html"
+  ],
+  "s": "Urdu Academy · For Students (B1 to B2)"
  },
  "96965c79d8": {
   "g": "html",
@@ -7182,13 +7187,6 @@
   ],
   "s": "Follow any bayan and khutbah in full"
  },
- "98fbeaf619": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Complete A1 to B1 curriculum: 117 lessons, 24 quizzes"
- },
  "98fd07041f": {
   "g": "html",
   "p": [
@@ -7245,13 +7243,6 @@
    "travelers/index.html"
   ],
   "s": "Multan: city of saints, sohan halwa and the blue pottery workshop"
- },
- "9a476a0a15": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "The language families actually speak at home. Punjabi is Pakistan's most widely spoken mother tongue: 37% of the country. Built for Urdu speakers, on the vocabulary and grammar you already know. Available on its own or bundled with the A1 to B1 foundation."
  },
  "9a53eabd48": {
   "g": "html",
@@ -7492,12 +7483,12 @@
   ],
   "s": "You're doing great!"
  },
- "a07a3e3003": {
+ "a0ad752d8b": {
   "g": "html",
   "p": [
-   "diaspora/index.html"
+   "professionals/index.html"
   ],
-  "s": "You already speak Urdu; you don't need to read it yet. The course opens with a 17-lesson reading and writing track, then 45 advanced lessons (B2 to C1). If you don't speak Urdu at all, start with our <strong>foundation course (A1 to B1)</strong> or choose the bundle below, which includes it."
+  "s": "In preparation · B1 to B2 · For business professionals"
  },
  "a0d9bbad5f": {
   "g": "js",
@@ -7505,13 +7496,6 @@
    "nav.js"
   ],
   "s": "Pricing"
- },
- "a0dd4039be": {
-  "g": "html",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "Urdu Academy · For Mixed Couples (B2 to C1)"
  },
  "a0ebdc5efc": {
   "g": "html",
@@ -7576,12 +7560,12 @@
   ],
   "s": "Your data may be processed in countries other than your own, including by our service providers. Where this happens, we take steps to ensure your data continues to be protected in line with applicable law."
  },
- "a190b62d39": {
+ "a1a9142540": {
   "g": "html",
   "p": [
    "index.html"
   ],
-  "s": "B2 to C1 · <span data-price-inline=\"travelers\"></span>"
+  "s": "Opinions and feelings, storytelling, formal and informal registers, real reading and listening, writing letters and messages."
  },
  "a239b3337a": {
   "g": "attr",
@@ -7626,13 +7610,6 @@
   ],
   "s": "13. Contact"
  },
- "a3239549c8": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "The full Media B2 to C1 specialization"
- },
  "a362cb7a34": {
   "g": "html",
   "p": [
@@ -7674,6 +7651,20 @@
    "couples/index.html"
   ],
   "s": "Generational etiquette and respect"
+ },
+ "a3e4cceb9b": {
+  "g": "html",
+  "p": [
+   "professionals/index.html"
+  ],
+  "s": "Urdu Academy · For Professionals (B1 to B2)"
+ },
+ "a427eb16cc": {
+  "g": "attr",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Mixed Couples (B1 to B2)"
  },
  "a44ea6bf79": {
   "g": "html",
@@ -7745,13 +7736,6 @@
   ],
   "s": "learn Urdu, Urdu course online, Urdu for beginners, Nastaliq script, Urdu lessons, learn Urdu online, Pakistani language course"
  },
- "a5cc2a4206": {
-  "g": "attr",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "advanced Urdu poetry, Urdu B2 C1 poetry, read Ghalib original, Urdu ghazal course, Faiz Ahmed Faiz Urdu, Iqbal poetry Urdu, Mir Taqi Mir"
- },
  "a60eb11bd2": {
   "g": "html",
   "p": [
@@ -7766,12 +7750,26 @@
   ],
   "s": "You must be at least 18 years old, or the age of majority in your jurisdiction, to purchase a course. If you are under that age, you may use the Service only with the involvement and consent of a parent or legal guardian. By using the Service, you confirm that the information you provide is accurate and that you have the right and capacity to enter into these Terms."
  },
+ "a61f0ac12f": {
+  "g": "json",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "An advanced B1 to B2 specialization to enjoy Pakistani dramas, films, music, and online content at native speed, without subtitles."
+ },
  "a6249ef59f": {
   "g": "html",
   "p": [
    "sources/index.html"
   ],
   "s": "<strong>A $400B+ economy</strong> <span class=\"src\">World Bank, indicator NY.GDP.MKTP.CD: $407.3 billion in 2025.</span>"
+ },
+ "a67db4b7d1": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "The full Media B1 to B2 specialization"
  },
  "a67ed176aa": {
   "g": "html",
@@ -7828,6 +7826,13 @@
    "travelers/index.html"
   ],
   "s": "How long do I keep access?"
+ },
+ "a7b3c6040b": {
+  "g": "html",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you've absorbed a lot from years of watching, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
  },
  "a7d18043d2": {
   "g": "html",
@@ -7906,13 +7911,6 @@
   ],
   "s": "One payment, no subscriptions"
  },
- "a8edd07dd2": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "In preparation · B2 to C1 · For business professionals"
- },
  "a918cfbb9e": {
   "g": "html",
   "p": [
@@ -7926,13 +7924,6 @@
    "muslims/index.html"
   ],
   "s": "Devotional poetry and Arabic bridge"
- },
- "a96097c586": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "The full Diaspora B2 to C1 specialization"
  },
  "a9a9f0de0b": {
   "g": "html",
@@ -7989,13 +7980,6 @@
    "travelers/index.html"
   ],
   "s": "boss, kidhar jaana hai?"
- },
- "aac61b0fc7": {
-  "g": "attr",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "advanced Urdu Muslims, Urdu B2 C1 Islamic, understand bayans Urdu, Urdu khutbah, Islamic Urdu literature, read tafseer Urdu"
  },
  "aae444edd7": {
   "g": "html",
@@ -8067,6 +8051,13 @@
   ],
   "s": "Urdu makes Punjabi <em>easy</em>"
  },
+ "ac0ac2c99f": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Daily life, the past and the future, real situations from the doctor to the bazaar, and a clear lesson for each tense."
+ },
  "ac1b54c07d": {
   "g": "json",
   "p": [
@@ -8095,6 +8086,13 @@
   ],
   "s": "Some of the most lush landscapes in South Asia"
  },
+ "acf76be1af": {
+  "g": "json",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "Urdu for Muslims (B1 to B2)"
+ },
  "ad1ca27ffe": {
   "g": "html",
   "p": [
@@ -8108,13 +8106,6 @@
    "muslims/index.html"
   ],
   "s": "Community happens in Urdu"
- },
- "ad46506730": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "The full Professional B2 to C1 specialization"
  },
  "ad53e20c95": {
   "g": "html",
@@ -8200,13 +8191,6 @@
   ],
   "s": "The GT Road to Peshawar: Qissa Khwani bazaar and a Peshawari kitchen"
  },
- "aed7f27801": {
-  "g": "attr",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "Urdu Academy : Urdu for the Diaspora (B2 to C1)"
- },
  "af553a816b": {
   "g": "html",
   "p": [
@@ -8220,13 +8204,6 @@
    "refund/index.html"
   ],
   "s": "Our courses give you immediate access to the full content. Because of this, and because you expressly agree to immediate access at checkout, purchases are non-refundable once you have started accessing the content, except where the law gives you a right that cannot be waived, or where there is a genuine technical defect (see below)."
- },
- "af80d0e979": {
-  "g": "json",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization for travelers to Pakistan. Go beyond the guidebook into the real country."
  },
  "afa5c92013": {
   "g": "html",
@@ -8262,13 +8239,6 @@
    "sources/index.html"
   ],
   "s": "Have you spotted a figure that is out of date or a source that is wrong? Write to us at <a href=\"mailto:learnurduwithma@gmail.com\">learnurduwithma@gmail.com</a> and we will correct it."
- },
- "b078c05538": {
-  "g": "html",
-  "p": [
-   "muslims/index.html"
-  ],
-  "s": "In preparation · B2 to C1 · For Muslims seeking knowledge"
  },
  "b0eaa94c59": {
   "g": "html",
@@ -8333,24 +8303,12 @@
   ],
   "s": "Can't help on the Urdu side with the kids"
  },
- "b2a93ff049": {
-  "g": "attr",
+ "b257dc4706": {
+  "g": "json",
   "p": [
    "poetry/index.html"
   ],
-  "s": "Already read a little Urdu? Reach advanced fluency and read Ghalib, Iqbal, Faiz, and Mir in the original. A B2 to C1 specialization for poetry lovers."
- },
- "b2b05be1f1": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html"
-  ],
-  "s": "This specialization is still in preparation and neither option is on sale yet. Two options are planned: the advanced B2 to C1 course on its own, and a bundle that adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
+  "s": "Urdu for Poetry Lovers (B1 to B2)"
  },
  "b2b5971cfe": {
   "g": "html",
@@ -8422,19 +8380,12 @@
   ],
   "s": "Follow recitation and say \"wah wah\" with feeling"
  },
- "b4d51ec236": {
-  "g": "json",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Urdu for Travelers (B2 to C1)"
- },
- "b4db0e93d9": {
+ "b4a7697a8f": {
   "g": "attr",
   "p": [
-   "muslims/index.html"
+   "students/index.html"
   ],
-  "s": "Urdu Academy : Urdu for Muslims (B2 to C1)"
+  "s": "Already have the basics? Reach advanced academic Urdu to read primary sources, conduct fieldwork, and engage with literature. A B1 to B2 specialization."
  },
  "b4eb20115d": {
   "g": "html",
@@ -8442,13 +8393,6 @@
    "muslims/index.html"
   ],
   "s": "You understand fragments of the Friday khutbah, but the scholar's flow, references, and rhetoric still leave you behind."
- },
- "b4fe25e5be": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Specialize"
  },
  "b52724726b": {
   "g": "html",
@@ -8491,13 +8435,6 @@
    "muslims/index.html"
   ],
   "s": "At the mosque"
- },
- "b642c2ecdc": {
-  "g": "attr",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "You speak Urdu but it stopped growing. Go from inherited, kitchen-table Urdu to a full, adult, cultured command of your heritage language. A B2 to C1 specialization for the Pakistani diaspora."
  },
  "b6499405c1": {
   "g": "html",
@@ -8577,6 +8514,13 @@
   ],
   "s": "Expressing affection and opinion"
  },
+ "b7cfab7cb0": {
+  "g": "attr",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Muslims (B1 to B2)"
+ },
  "b7d9f3ab93": {
   "g": "html",
   "p": [
@@ -8619,19 +8563,12 @@
   ],
   "s": "Module 1"
  },
- "b856c9eda3": {
-  "g": "html",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "In preparation · B2 to C1 · For students and researchers"
- },
- "b876dce0c7": {
+ "b8cf8ec2fe": {
   "g": "json",
   "p": [
-   "students/index.html"
+   "travelers/index.html"
   ],
-  "s": "An advanced B2 to C1 specialization to read primary sources, conduct fieldwork, and engage with literature in South Asian studies."
+  "s": "An advanced B1 to B2 specialization for travelers to Pakistan. Go beyond the guidebook into the real country."
  },
  "b90e189730": {
   "g": "html",
@@ -8774,6 +8711,13 @@
   ],
   "s": "Read and write Nastaliq"
  },
+ "bce2435a9a": {
+  "g": "attr",
+  "p": [
+   "poetry/index.html"
+  ],
+  "s": "advanced Urdu poetry, Urdu B1 B2 poetry, read Ghalib original, Urdu ghazal course, Faiz Ahmed Faiz Urdu, Iqbal poetry Urdu, Mir Taqi Mir"
+ },
  "bce92cc60d": {
   "g": "html",
   "p": [
@@ -8787,6 +8731,13 @@
    "poetry/index.html"
   ],
   "s": "Script is art"
+ },
+ "bd292e97fd": {
+  "g": "attr",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "advanced Urdu diaspora, Urdu B1 B2, Pakistani diaspora Urdu, heritage language Urdu, reconnect Urdu roots, pass Urdu to children"
  },
  "bd8d282449": {
   "g": "html",
@@ -8872,6 +8823,13 @@
   ],
   "s": "Academic applications"
  },
+ "bf6b0682fe": {
+  "g": "attr",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for the Diaspora (B1 to B2)"
+ },
  "bf8e3716a7": {
   "g": "html",
   "p": [
@@ -8892,6 +8850,13 @@
    "students/index.html"
   ],
   "s": "Manto's Urdu is sharp, colloquial, deliberately provocative. English translations smooth the edges. You're studying a photocopy of a painting."
+ },
+ "bfacf5eecd": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "The specialization alone (<span data-price=\"travelers\"></span>) is the advanced B1 to B2 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
  },
  "bfc6da0970": {
   "g": "js",
@@ -8942,19 +8907,19 @@
   ],
   "s": "Speak with confidence"
  },
- "c05d1e39f4": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For Media Lovers"
- },
  "c085654f01": {
   "g": "html",
   "p": [
    "students/index.html"
   ],
   "s": "The sources are waiting."
+ },
+ "c089bbec30": {
+  "g": "json",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "An advanced B1 to B2 specialization for mixed couples. Reach fluency in your partner's family language and culture."
  },
  "c0a9bb2824": {
   "g": "html",
@@ -9052,6 +9017,13 @@
   ],
   "s": "Privacy Policy · Urdu Academy"
  },
+ "c244ed9147": {
+  "g": "attr",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "Urdu Academy : Urdu for Travelers (B1 to B2)"
+ },
  "c2939bf99a": {
   "g": "html",
   "p": [
@@ -9081,19 +9053,12 @@
   ],
   "s": "I love helping women and girls discover the beauty of Urdu in a calm, supportive way. My lessons are private, gentle, and shaped around you: your level, your goals, and your pace. There's no judgment here, only encouragement."
  },
- "c3492e0095": {
+ "c38454c07e": {
   "g": "html",
   "p": [
-   "poetry/index.html"
+   "index.html"
   ],
-  "s": "The full Poetry B2 to C1 specialization"
- },
- "c3712cf1ba": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Urdu Academy · For Travelers (B2 to C1)"
+  "s": "Everything you need to go from zero to confident. One payment, no subscription."
  },
  "c394e26cff": {
   "g": "html",
@@ -9369,13 +9334,6 @@
   ],
   "s": "Two languages, one journey"
  },
- "c99cf4ee43": {
-  "g": "json",
-  "p": [
-   "poetry/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization to read Ghalib, Iqbal, Faiz, and Mir in the original Nastaliq, with ghazal structure and poetic vocabulary."
- },
  "c9aa0416fb": {
   "g": "html",
   "p": [
@@ -9390,12 +9348,12 @@
   ],
   "s": "Sentence structure, verb conjugation, postpositions. The grammar is close enough that you'll feel at home quickly. The course concentrates on the differences."
  },
- "c9add669e6": {
-  "g": "html",
+ "c9bab12e91": {
+  "g": "attr",
   "p": [
-   "index.html"
+   "muslims/index.html"
   ],
-  "s": "Three levels, 117 lessons in 24 topics, with 24 quizzes. Every lesson builds on the one before and is a little harder than the last."
+  "s": "advanced Urdu Muslims, Urdu B1 B2 Islamic, understand bayans Urdu, Urdu khutbah, Islamic Urdu literature, read tafseer Urdu"
  },
  "c9e253bb9b": {
   "g": "html",
@@ -9540,6 +9498,13 @@
   ],
   "s": "What do you think?"
  },
+ "cd74bdbe03": {
+  "g": "html",
+  "p": [
+   "muslims/index.html"
+  ],
+  "s": "In preparation · B1 to B2 · For Muslims seeking knowledge"
+ },
  "cd86860561": {
   "g": "html",
   "p": [
@@ -9560,6 +9525,13 @@
    "couples/index.html"
   ],
   "s": "Becoming family, not a guest"
+ },
+ "cdb49f96b8": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "The complete Urdu course, from your first words to confident conversation. 130 lessons from A1 to B1, with the Nastaliq script from day one."
  },
  "cdc27afbb1": {
   "g": "html",
@@ -9589,13 +9561,6 @@
   ],
   "s": "Many women feel most at ease learning with another woman. With Maria, you have exactly that: a patient, understanding female teacher, a private one-on-one setting, and the freedom to learn without pressure. Whether you're a complete beginner or brushing up, you're welcome here."
  },
- "ce4cb395d3": {
-  "g": "json",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "Urdu for Students and Researchers (B2 to C1)"
- },
  "ce5618e389": {
   "g": "html",
   "p": [
@@ -9624,12 +9589,19 @@
   ],
   "s": "Privacy"
  },
- "cf40465e35": {
-  "g": "attr",
+ "cf0c4051e8": {
+  "g": "json",
   "p": [
-   "professionals/index.html"
+   "couples/index.html",
+   "diaspora/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html",
+   "travelers/index.html"
   ],
-  "s": "Already have the basics? Reach advanced business Urdu to negotiate, build trust, and deal directly across the South Asian market. A B2 to C1 specialization."
+  "s": "Advanced (B1 to B2)"
  },
  "cf4080c9b0": {
   "g": "js",
@@ -9644,13 +9616,6 @@
    "sources/index.html"
   ],
   "s": "5. Culture and media"
- },
- "cf480072b7": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Access Islamic literature, sermons, and devotional texts in their original Urdu."
  },
  "d00f7464fc": {
   "g": "html",
@@ -9672,6 +9637,13 @@
    "professionals/index.html"
   ],
   "s": "You can already exchange basics. Now reach the professional fluency that lets you negotiate directly, read the WhatsApp thread, and understand what your partners say when they think you can't follow. That's leverage."
+ },
+ "d076f7bfef": {
+  "g": "attr",
+  "p": [
+   "diaspora/index.html"
+  ],
+  "s": "You speak Urdu but it stopped growing. Go from inherited, kitchen-table Urdu to a full, adult, cultured command of your heritage language. A B1 to B2 specialization for the Pakistani diaspora."
  },
  "d091ab0a79": {
   "g": "html",
@@ -9700,20 +9672,6 @@
    "media/index.html"
   ],
   "s": "Follow slow scenes but lose fast dialogue"
- },
- "d0e0355b56": {
-  "g": "json",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization to negotiate, build trust, and do business directly across the South Asian market."
- },
- "d0f5c22cc2": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Go deeper : B2 to C1"
  },
  "d1566897be": {
   "g": "html",
@@ -9771,6 +9729,13 @@
   ],
   "s": "Urdu is the language of the news, the classroom, the city. Punjabi is the language of the kitchen, the fields, the family. It's what your partner's parents actually speak to each other. What the music really says. What Punjab sounds like when it's being itself."
  },
+ "d24cd72c3a": {
+  "g": "attr",
+  "p": [
+   "media/index.html"
+  ],
+  "s": "Already follow some Urdu? Reach advanced fluency and enjoy Pakistani dramas, films, and Coke Studio at native speed, no subtitles. A B1 to B2 specialization."
+ },
  "d262fbb8f5": {
   "g": "html",
   "p": [
@@ -9820,13 +9785,6 @@
    "muslims/index.html"
   ],
   "s": "What if you could <em>access it all?</em>"
- },
- "d3aee3e964": {
-  "g": "json",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization for the Pakistani diaspora. Move from inherited, family Urdu to a full, cultured command of your heritage language you can pass on."
  },
  "d3d9672c57": {
   "g": "html",
@@ -9905,13 +9863,6 @@
   ],
   "s": "زبان<small>language</small>"
  },
- "d4f115344e": {
-  "g": "attr",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "Urdu Academy : Urdu for Travelers (B2 to C1)"
- },
  "d53b1cfee9": {
   "g": "html",
   "p": [
@@ -9954,13 +9905,6 @@
    "diaspora/index.html"
   ],
   "s": "Fluent about family, lost about ideas"
- },
- "d5b63237ce": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've done business in the region, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
  },
  "d615bb28d1": {
   "g": "html",
@@ -10074,26 +10018,12 @@
   ],
   "s": "record, download (except where a download is expressly offered), or screen-capture lessons for redistribution;"
  },
- "d841defd34": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "From Nastaliq calligraphy to fluent conversation. Master one of the world's most beautiful languages with structured, immersive lessons."
- },
  "d8a0c8314d": {
   "g": "html",
   "p": [
    "punjabi/index.html"
   ],
   "s": "Urdu Foundation + Punjabi"
- },
- "d8a9092201": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "The base for all B2 to C1 specializations"
  },
  "d91aecf7fd": {
   "g": "html",
@@ -10138,27 +10068,6 @@
   ],
   "s": "Get the specialization"
  },
- "d99ed60e1b": {
-  "g": "attr",
-  "p": [
-   "students/index.html"
-  ],
-  "s": "Urdu Academy : Urdu for Students (B2 to C1)"
- },
- "d9a60642d6": {
-  "g": "html",
-  "p": [
-   "couples/index.html",
-   "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
-   "travelers/index.html"
-  ],
-  "s": "A1 to B1 + B2 to C1 · the full path"
- },
  "d9b1b90c3c": {
   "g": "html",
   "p": [
@@ -10193,13 +10102,6 @@
    "refund/index.html"
   ],
   "s": "1. Nature of the product"
- },
- "da844ac889": {
-  "g": "json",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization to enjoy Pakistani dramas, films, music, and online content at native speed, without subtitles."
  },
  "daa3a709ef": {
   "g": "html",
@@ -10256,13 +10158,6 @@
    "kids/index.html"
   ],
   "s": "Talk to grandparents"
- },
- "dc7a4e6c60": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "37 lessons"
  },
  "dc916a399f": {
   "g": "html",
@@ -10341,13 +10236,6 @@
   ],
   "s": "Catch the gist but miss the jokes and nuance"
  },
- "deab3abeb4": {
-  "g": "json",
-  "p": [
-   "couples/index.html"
-  ],
-  "s": "An advanced B2 to C1 specialization for mixed couples. Reach fluency in your partner's family language and culture."
- },
  "dec684603c": {
   "g": "html",
   "p": [
@@ -10397,13 +10285,6 @@
   ],
   "s": "Sound out couplets but read them slowly"
  },
- "e05b703f47": {
-  "g": "html",
-  "p": [
-   "diaspora/index.html"
-  ],
-  "s": "B2 to C1 · For the Pakistani diaspora"
- },
  "e098f460d5": {
   "g": "html",
   "p": [
@@ -10446,12 +10327,12 @@
   ],
   "s": "Poetry: Faiz, Iqbal, Ghalib"
  },
- "e1d3ca40b3": {
-  "g": "html",
+ "e21f196f95": {
+  "g": "attr",
   "p": [
-   "index.html"
+   "couples/index.html"
   ],
-  "s": "B2 to C1"
+  "s": "Already speak some Urdu with your partner's family? Reach advanced fluency and truly belong. A B1 to B2 specialization for mixed couples."
  },
  "e22e44f648": {
   "g": "html",
@@ -10508,13 +10389,6 @@
    "privacy/index.html"
   ],
   "s": "We collect the following categories of data:"
- },
- "e2fc69a380": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For Travelers"
  },
  "e34257356f": {
   "g": "html",
@@ -10664,6 +10538,13 @@
   ],
   "s": "Master's in Urdu"
  },
+ "e64887e54c": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "B1 to B2 · For adventurers and explorers"
+ },
  "e65c83820f": {
   "g": "html",
   "p": [
@@ -10684,13 +10565,6 @@
    "diaspora/index.html"
   ],
   "s": "You hear the words but miss the soul"
- },
- "e6a5855e97": {
-  "g": "json",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "Urdu for Media Lovers (B2 to C1)"
  },
  "e6bb6a4c6f": {
   "g": "html",
@@ -10741,13 +10615,6 @@
    "sources/index.html"
   ],
   "s": "<strong>5 of the world's 14 peaks above 8,000 m</strong> <span class=\"src\">K2, Nanga Parbat, Gasherbrum I, Broad Peak and Gasherbrum II.</span>"
- },
- "e72458f94f": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "For Students"
  },
  "e777aa2ee0": {
   "g": "html",
@@ -10996,26 +10863,12 @@
   ],
   "s": "provide access to the courses you purchase and track your progress;"
  },
- "ec604dbd52": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Already fluent in the basics? Go deeper with a <a href=\"#specializations\">B2 to C1 specialization</a>, or add <a href=\"https://learn-urdu.online/punjabi/\">Punjabi</a>. Each can be bought on its own or bundled with the A1 to B1 foundation."
- },
  "ec6acfa725": {
   "g": "html",
   "p": [
    "poetry/index.html"
   ],
   "s": "Decode imagery and wordplay"
- },
- "ec6c050d56": {
-  "g": "html",
-  "p": [
-   "media/index.html"
-  ],
-  "s": "This is an advanced B2 to C1 specialization, so it assumes A1 to B1 basics. If you've absorbed a lot from years of watching, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
  },
  "ec86812c48": {
   "g": "html",
@@ -11051,13 +10904,6 @@
    "couples/index.html"
   ],
   "s": "Feel like a polite guest at gatherings"
- },
- "ed007a95b5": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Discover Punjabi : <span data-price=\"punjabi\"></span> →"
  },
  "ed282cc1cf": {
   "g": "html",
@@ -11100,13 +10946,6 @@
    "women/index.html"
   ],
   "s": "Whatever brought you <em>here</em>"
- },
- "edf9916e21": {
-  "g": "html",
-  "p": [
-   "travelers/index.html"
-  ],
-  "s": "The specialization alone (<span data-price=\"travelers\"></span>) is the advanced B2 to C1 course. The bundle (<span data-price=\"foundation_bundle\"></span>) adds the complete A1 to B1 foundation, ideal if you're starting closer to the beginning."
  },
  "ee2ad71055": {
   "g": "html",
@@ -11213,20 +11052,6 @@
   ],
   "s": "Allama Iqbal's \"Reconstruction of Religious Thought in Islam\" is in English, but his poetry, his deepest expression of Islamic identity, exists only in Urdu and Persian."
  },
- "f13a511274": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "View course &amp; bundle →"
- },
- "f15541e511": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Academic Urdu for studying South Asian history, politics, and literature at depth."
- },
  "f15d4463ee": {
   "g": "html",
   "p": [
@@ -11319,6 +11144,13 @@
   ],
   "s": "Lean on English-language media for Pakistan"
  },
+ "f342b256e7": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Start the A1 to B1 course"
+ },
  "f3548522b4": {
   "g": "html",
   "p": [
@@ -11348,12 +11180,19 @@
   ],
   "s": "Making Urdu accessible to the world."
  },
- "f3a9a579e8": {
+ "f3a0205dd1": {
   "g": "html",
   "p": [
-   "index.html"
+   "couples/index.html",
+   "diaspora/index.html",
+   "media/index.html",
+   "muslims/index.html",
+   "poetry/index.html",
+   "professionals/index.html",
+   "students/index.html",
+   "travelers/index.html"
   ],
-  "s": "Choose your <em>specialization</em>"
+  "s": "A1 to B1 + B1 to B2 · the full path"
  },
  "f3edfea98e": {
   "g": "html",
@@ -11368,13 +11207,6 @@
    "muslims/index.html"
   ],
   "s": "Expressing belief and reflection"
- },
- "f3f7cc0b80": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Go further"
  },
  "f443d658a4": {
   "g": "html",
@@ -11495,13 +11327,6 @@
   ],
   "s": "India included"
  },
- "f75219b6ae": {
-  "g": "html",
-  "p": [
-   "professionals/index.html"
-  ],
-  "s": "Urdu Academy · For Professionals (B2 to C1)"
- },
  "f78e488353": {
   "g": "html",
   "p": [
@@ -11530,12 +11355,26 @@
   ],
   "s": "Experience Urdu media just below native level"
  },
+ "f8efc25699": {
+  "g": "html",
+  "p": [
+   "travelers/index.html"
+  ],
+  "s": "This is an advanced B1 to B2 specialization, so it assumes A1 to B1 basics. If you've travelled and picked up Urdu, you may already have them. If not, choose the bundle below, which includes the full A1 to B1 foundation."
+ },
  "f90ab0011d": {
   "g": "html",
   "p": [
    "muslims/index.html"
   ],
   "s": "Sense the beauty of naats without grasping it"
+ },
+ "f92d9c9cea": {
+  "g": "json",
+  "p": [
+   "couples/index.html"
+  ],
+  "s": "Urdu for Mixed Couples (B1 to B2)"
  },
  "f94e65c13f": {
   "g": "html",
@@ -11573,6 +11412,13 @@
    "travelers/index.html"
   ],
   "s": "Get the full bundle"
+ },
+ "f9d0a5fae2": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Your first words, the Urdu script letter by letter, greetings, numbers, family, getting around, your first sentences."
  },
  "f9d1005fa5": {
   "g": "html",
@@ -11680,26 +11526,12 @@
   ],
   "s": "Reading lyrics in Nastaliq"
  },
- "fbf901a31a": {
-  "g": "json",
-  "p": [
-   "couples/index.html",
-   "diaspora/index.html",
-   "media/index.html",
-   "muslims/index.html",
-   "poetry/index.html",
-   "professionals/index.html",
-   "students/index.html",
-   "travelers/index.html"
-  ],
-  "s": "Advanced (B2 to C1)"
- },
- "fc008eb0bb": {
+ "fc0c9b6e35": {
   "g": "html",
   "p": [
-   "index.html"
+   "muslims/index.html"
   ],
-  "s": "For Couples"
+  "s": "Urdu Academy · For Muslims (B1 to B2)"
  },
  "fc28550877": {
   "g": "html",
@@ -11777,13 +11609,6 @@
    "footer.js"
   ],
   "s": "Foundation"
- },
- "fddf3f46d3": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Once you have the foundation, specialize in what you love. Each specialization is designed as an advanced B2 to C1 course. Today only the Diaspora specialization is on sale, at <span data-price-inline=\"diaspora\"></span> during launch, or bundled with the A1 to B1 foundation for <span data-price=\"foundation_bundle\"></span> (save £99). Travelers is written but not open yet, and the six others are in preparation."
  },
  "fde5faee50": {
   "g": "html",

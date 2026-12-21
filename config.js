@@ -18,7 +18,7 @@ var SITE_LAUNCH = {
        Pour activer le tronc seul, ajouter: 'a1-to-b1'
        NB: liveProducts pilote AUSSI les badges de disponibilité
        des cartes de spécialisation (voir bloc en fin de fichier). */
-    liveProducts: ['diaspora', 'a1-to-b1'],
+    liveProducts: ['a1-to-b1'],
     /* Spécialisations pas encore écrites: leur badge affiche
        "In preparation" au lieu de "Coming soon". Retirer la clé
        de cette liste quand le cours existe réellement. */
@@ -41,7 +41,7 @@ var SITE_PRICING = {
     /* Le tronc commun: l'ancre du catalogue */
     foundation:     { list: 299, launch: null, launchActive: false },
 
-    /* Les 8 spécialisations B2-C1: 249 au lieu de 299.
+    /* Les 8 spécialisations B1-B2: 249 au lieu de 299.
        launchActive = true affiche le barré (£299 barré, £249).
        Rappel: un barré doit rester une offre réelle et datée.
        À la fin de la fenêtre de chaque spé (30 jours ou 15 ventes
