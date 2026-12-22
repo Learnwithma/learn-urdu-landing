@@ -3,6 +3,7 @@
 ============================================= */
 (function() {
     var u = (typeof SITE_CONFIG !== 'undefined') ? SITE_CONFIG.urls : {};
+    var creditBase = ((document.currentScript && document.currentScript.src) || '/').replace(/[^\/]*$/, '');
     var footer = document.getElementById('footer');
     if (footer) {
         footer.innerHTML = ''
@@ -43,6 +44,7 @@
             + '</div>'
             + '<div class="footer-bottom">'
             + '  <p>&copy; 2026 Urdu Academy. All rights reserved.</p>'
+            + '  <p class="footer-credit" style="margin-top:12px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:0.75rem"><span>Site created by</span><a href="https://xmathpro.com" target="_blank" rel="noopener" style="display:inline-flex"><img src="' + creditBase + 'xmathpro-light.png" alt="XMATHPRO" width="100" height="14" style="height:14px;width:auto;display:block"></a></p>'
             + '</div>';
     }
 })();

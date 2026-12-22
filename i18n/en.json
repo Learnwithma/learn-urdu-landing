@@ -4361,6 +4361,14 @@
   ],
   "s": "Make the whole family laugh in their language"
  },
+ "5bb52f1585": {
+  "g": "js",
+  "p": [
+   "footer.js",
+   "footer-light.js"
+  ],
+  "s": "Site created by"
+ },
  "5bed2de790": {
   "g": "html",
   "p": [
@@ -5207,13 +5215,6 @@
    "professionals/index.html"
   ],
   "s": "The real advantage"
- },
- "6df9654011": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "This is the course open today. Other courses are in preparation and will open later."
  },
  "6e00a47fdd": {
   "g": "attr",
