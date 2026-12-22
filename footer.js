@@ -24,6 +24,7 @@
             + '    <a href="' + (u.privacy || '#') + '">Privacy Policy</a>'
             + '    <a href="' + (u.refund || '#') + '">Refund Policy</a>'
             + '    <a href="' + (u.sources || '#') + '">Sources</a>'
+            + '    <a href="#" onclick="if(window.uaCookies){window.uaCookies();}return false;">Cookies</a>'
             + '  </div>'
             + '  <div class="footer-col">'
             + '    <h4>Connect</h4>'

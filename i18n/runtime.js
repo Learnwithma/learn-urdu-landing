@@ -166,3 +166,10 @@
         }).observe(document.documentElement, { childList: true, subtree: true, characterData: true });
     }
 })();
+
+/* Accord pour la mesure d'audience : chargé sur toutes les pages (voir /consent.js). */
+(function () {
+    if (location.protocol === 'file:' || document.querySelector('script[data-ua-consent]')) return;
+    var s = document.createElement('script'); s.src = '/consent.js?v=20261222'; s.defer = true; s.setAttribute('data-ua-consent', '1');
+    document.head.appendChild(s);
+})();

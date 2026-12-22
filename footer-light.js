@@ -46,6 +46,7 @@
             + '    <a href="' + (u.privacy || '#') + '">Privacy</a>'
             + '    <a href="' + (u.refund || '#') + '">Refund</a>'
             + '    <a href="' + (u.sources || '#') + '">Sources</a>'
+            + '    <a href="#" onclick="if(window.uaCookies){window.uaCookies();}return false;">Cookies</a>'
             + '  </div>'
             + '  <div class="fl-col">'
             + '    <h4>Connect</h4>'

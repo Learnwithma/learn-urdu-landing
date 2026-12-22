@@ -957,6 +957,13 @@
   ],
   "s": "Places tourists never see"
  },
+ "105f71af8f": {
+  "g": "html",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "Last updated: 22 December 2026"
+ },
  "1067bd51a7": {
   "g": "html",
   "p": [
@@ -3203,13 +3210,6 @@
   ],
   "s": "You follow bayans, but only partly"
  },
- "44263991f6": {
-  "g": "html",
-  "p": [
-   "privacy/index.html"
-  ],
-  "s": "Our website may use cookies and similar technologies to make the site work, remember your preferences, and understand how the site is used. You can control cookies through your browser settings. Some features may not work properly if you disable cookies."
- },
  "444dd7a14f": {
   "g": "html",
   "p": [
@@ -3706,6 +3706,13 @@
   ],
   "s": "Voice acting disappears in text"
  },
+ "4d0659498c": {
+  "g": "html",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "Our website uses cookies and similar technologies to make the site work and to remember your preferences, such as your language."
+ },
  "4d17fe718f": {
   "g": "html",
   "p": [
@@ -3930,6 +3937,14 @@
    "privacy/index.html"
   ],
   "s": "11. Children's privacy"
+ },
+ "524cf50b5d": {
+  "g": "js",
+  "p": [
+   "footer.js",
+   "footer-light.js"
+  ],
+  "s": "Cookies"
  },
  "52c8c4eaf7": {
   "g": "html",
@@ -5364,6 +5379,13 @@
   ],
   "s": "For women & girls, with Maria"
  },
+ "70b79004c5": {
+  "g": "html",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "With your consent, we also use Google Analytics, a service provided by Google, to understand how the site is used: which pages are visited, how visitors arrive and whether they go on to enrol. Google Analytics sets cookies and collects usage data such as the pages you view, your approximate location and information about your device and browser. We do not use it to identify you personally."
+ },
  "70de2b22d7": {
   "g": "html",
   "p": [
@@ -5515,7 +5537,6 @@
  "741f981793": {
   "g": "html",
   "p": [
-   "privacy/index.html",
    "refund/index.html",
    "terms/index.html"
   ],
@@ -10475,6 +10496,13 @@
    "students/index.html"
   ],
   "s": "You can ask simple questions, but probing, following nuance, and conducting real interviews demand fluency."
+ },
+ "e0a10b3877": {
+  "g": "html",
+  "p": [
+   "privacy/index.html"
+  ],
+  "s": "Google Analytics is only loaded after you click \"Accept\" in the cookie banner. If you click \"Decline\", nothing is measured. Your choice is remembered for six months and applies to this website and to our learning platform. You can <a href=\"#\" onclick=\"if(window.uaCookies){window.uaCookies();}return false;\">change your choice</a> at any time. You can also control cookies through your browser settings. Some features may not work properly if you disable all cookies."
  },
  "e0d5f970cd": {
   "g": "html",
