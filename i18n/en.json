@@ -2711,13 +2711,6 @@
   ],
   "s": "3. Courses and licence"
  },
- "3a2e4ddda3": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "More courses in <em>preparation</em>"
- },
  "3a373da780": {
   "g": "html",
   "p": [
@@ -3874,13 +3867,6 @@
   ],
   "s": "11. Children's privacy"
  },
- "520ee2b250": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "<a class=\"pricing-btn\" href=\"#pricing\" style=\"display:inline-block; max-width:420px;\">Start with A1 to B1</a>"
- },
  "52c8c4eaf7": {
   "g": "html",
   "p": [
@@ -4515,13 +4501,6 @@
    "couples/index.html"
   ],
   "s": "This is an advanced specialization. It assumes you already have the basics (A1 to B1), whether from your partner, life, or our <strong>foundation course</strong>. Starting from scratch? Choose the bundle below and get the foundation included."
- },
- "5f12aafe3c": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "Coming later"
  },
  "5f12ff45ce": {
   "g": "html",
@@ -5447,13 +5426,6 @@
    "students/index.html"
   ],
   "s": "Engage With Literature"
- },
- "73625e1ad7": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "After the foundation, you will be able to go deeper: courses for the diaspora, travelers, couples, poetry lovers and more are being prepared. They are not open yet. Today, everything starts with the complete A1 to B1 course."
  },
  "738a8b6cc7": {
   "g": "html",
@@ -10619,8 +10591,7 @@
  "e6e6a1cdf4": {
   "g": "js",
   "p": [
-   "footer.js",
-   "footer-light.js"
+   "footer.js"
   ],
   "s": "Specializations"
  },

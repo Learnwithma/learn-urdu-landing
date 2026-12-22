@@ -39,7 +39,6 @@
             + '    <h4>Courses</h4>'
             + '    <a href="' + (u.home || '#') + '">A1 to B1 Course</a>'
             + '    <a href="' + (u.punjabi || '#') + '">Punjabi</a>'
-            + '    <a href="' + (u.home || '#') + '/#specializations">Specializations</a>'
             + '  </div>'
             + '  <div class="fl-col">'
             + '    <h4>Legal</h4>'
