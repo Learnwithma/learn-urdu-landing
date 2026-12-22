@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://learn-urdu.online/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://learn-urdu.online/</loc><lastmod>2026-12-22</lastmod><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://learn-urdu.online/fr/</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority><changefreq>weekly</changefreq></url>
   <url><loc>https://learn-urdu.online/diaspora/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://learn-urdu.online/couples/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://learn-urdu.online/travelers/</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>

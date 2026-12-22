@@ -1,0 +1,39 @@
+# Urdu Academy
+
+> Urdu Academy teaches Urdu online. Its main course, "Learn Urdu: Complete A1 to B1", is a self-paced course in English that takes a complete beginner from the first words to B1 level, with the Nastaliq script taught from the first lesson.
+
+## The course: Learn Urdu: Complete A1 to B1
+
+- Levels: CEFR A1, A2 and B1
+- Size: 130 lessons in 24 topics (44 lessons at A1, 46 at A2, 40 at B1) and 24 quizzes of 10 questions, one at the end of each topic
+- Language of instruction: English. Every Urdu example is given in Nastaliq script with a transliteration in Latin letters
+- Format: self-paced, online. Each lesson has exercises with their corrections
+- Prerequisites: none
+- Price: £299, paid once. Unlimited access, no subscription
+- Certificate: a certificate of completion in the student's name, with a unique number and a QR code for online verification. It is issued by Urdu Academy and is not an official language diploma
+- Refunds: digital product with immediate access, not refundable once the content has been started, except where the law requires it or for a genuine technical defect
+
+## Syllabus
+
+- A1 · Foundations: first words and the Urdu script, reading and sounds, questions and polite talk, numbers and time, family and daily world, getting around, wants and abilities, first sentences
+- A2 · Building Blocks: daily routine in the present and the past, word forms, the past tense, plans and the future, deeper conversations, real situations, food and hospitality, reading and listening
+- B1 · Confident Speaker: expressing opinions and feelings, advanced grammar, telling stories, formal and informal registers, real reading, real listening, advanced writing, fluency habits
+
+## Live lessons
+
+- [Urdu for Kids](https://learn-urdu.online/kids/): live one-to-one lessons with Maria for children
+- [Urdu for Women](https://learn-urdu.online/women/): live lessons with Maria for women and girls
+
+## Pages
+
+- [Home and course presentation](https://learn-urdu.online/)
+- [Course page and enrolment](https://class.learn-urdu.online/courses/urdu-a1-to-b1-complete-course/)
+- [Version française](https://learn-urdu.online/fr/)
+- [Sources for the figures quoted on the site](https://learn-urdu.online/sources/)
+- [Terms of Service](https://learn-urdu.online/terms/)
+- [Refund Policy](https://learn-urdu.online/refund/)
+- [Privacy Policy](https://learn-urdu.online/privacy/)
+
+## About
+
+Urdu Academy is operated by XMathpro Ltd, Port Louis, Mauritius. Payments are processed by Paddle.

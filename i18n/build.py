@@ -33,7 +33,7 @@ SKIP = {"script", "style", "svg", "canvas", "template", "code", "pre"}
 ATTRS = {"alt", "title", "aria-label", "placeholder"}
 META_NAMES = {"description", "keywords", "twitter:title", "twitter:description"}
 META_PROPS = {"og:title", "og:description"}
-JSON_KEYS = {"name", "description", "educationalLevel", "teaches", "headline", "text", "alternateName", "slogan"}
+JSON_KEYS = {"coursePrerequisites", "educationalCredentialAwarded", "name", "description", "educationalLevel", "teaches", "headline", "text", "alternateName", "slogan"}
 NE_PAS_TRADUIRE = {"Urdu Academy", "UrduAcademy", "TikTok", "Maria"}
 DEBUT, FIN = "<!-- i18n:debut -->", "<!-- i18n:fin -->"
 
