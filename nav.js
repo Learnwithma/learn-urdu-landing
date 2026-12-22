@@ -93,7 +93,7 @@
             + '  <span class="logo-text">Urdu Academy</span>'
             + '</a>'
             + '<div class="nav-links">'
-            + '  <a href="' + home + '/#audience">All Courses</a>'
+            + '  <a href="' + home + '/#courses">All Courses</a>'
             +    midLink
             + '  <span class="nav-dropdown" id="nav-live">'
             + '    <a class="nav-drop-toggle">Live Lessons</a>'

@@ -469,13 +469,6 @@
   ],
   "s": "My partner's family speaks Punjabi too. Will this help?"
  },
- "079aa8f794": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Diaspora"
- },
  "07e540bc7a": {
   "g": "html",
   "p": [
@@ -2487,13 +2480,6 @@
   ],
   "s": "Best value · save <span data-price-save=\"foundation_bundle\"></span>"
  },
- "34bb955943": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Professionals"
- },
  "34d8af1064": {
   "g": "attr",
   "p": [
@@ -3322,13 +3308,6 @@
   ],
   "s": "Hajj in Urdu is a different experience."
  },
- "4674e99add": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Poetry"
- },
  "467bcf72b2": {
   "g": "html",
   "p": [
@@ -3414,13 +3393,6 @@
    "professionals/index.html"
   ],
   "s": "<span class=\"stat-number\">64%</span><span class=\"stat-label\">Of the population is under 30 (UNDP)</span>"
- },
- "47e233c24d": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Media Lovers"
  },
  "47e5f64702": {
   "g": "html",
@@ -4691,13 +4663,6 @@
    "punjabi/index.html"
   ],
   "s": "You learned Urdu. Now unlock Punjabi."
- },
- "622df345ff": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Muslims"
  },
  "6252d42c08": {
   "g": "html",
@@ -9160,13 +9125,6 @@
   ],
   "s": "Everything, from basics to advanced"
  },
- "c56ba92fa1": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Couples"
- },
  "c59b5a7af5": {
   "g": "html",
   "p": [
@@ -9793,13 +9751,6 @@
    "media/index.html"
   ],
   "s": "Humour &amp; Slang"
- },
- "d3dc5cd467": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Travelers"
  },
  "d3e82c336d": {
   "g": "html",
@@ -10587,13 +10538,6 @@
    "sources/index.html"
   ],
   "s": "Where the figures on the Urdu Academy website come from: every statistic about Urdu, Punjabi, Pakistan and the diasporas, with its source and year."
- },
- "e6e6a1cdf4": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Specializations"
  },
  "e6f74fe9b4": {
   "g": "html",
@@ -11588,13 +11532,6 @@
    "diaspora/index.html"
   ],
   "s": "My Urdu is fluent but only about everyday things. Is that a problem?"
- },
- "fcfac3efb6": {
-  "g": "js",
-  "p": [
-   "footer.js"
-  ],
-  "s": "Students"
  },
  "fd23e3387f": {
   "g": "html",
