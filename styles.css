@@ -314,3 +314,13 @@ body::after { content: ''; position: fixed; top: 0; left: 0; width: 100%; height
 .stats-sources { max-width: 640px; margin: 22px auto 0; padding: 0 12px; text-align: center; font-size: 0.75rem; line-height: 1.6; font-weight: 300; letter-spacing: 0.02em; text-transform: none; color: var(--color-text-muted); overflow-wrap: anywhere; }
 .stats-sources a { color: var(--color-gold); white-space: nowrap; }
 .stats-sources a:hover { text-decoration: underline; }
+
+/* Certificat : bloc sous la carte de prix */
+.certificate-block { max-width: 980px; margin: 56px auto 0; display: flex; gap: 40px; align-items: center; flex-wrap: wrap; justify-content: center; }
+.certificate-block img { flex: 1 1 420px; max-width: 520px; width: 100%; height: auto; border-radius: 10px; border: 1px solid rgba(212, 168, 83, 0.35); box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); }
+.certificate-text { flex: 1 1 320px; max-width: 420px; }
+.certificate-text h3 { font-family: var(--font-display); font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 700; margin: 12px 0 14px; line-height: 1.25; }
+.certificate-text h3 em { color: var(--color-gold); font-style: italic; }
+.certificate-text p { color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.75; margin-bottom: 12px; }
+.certificate-text .certificate-small { font-size: 0.85rem; }
+@media (max-width: 700px) { .certificate-block { margin-top: 40px; gap: 24px; } .certificate-text { text-align: center; } }
