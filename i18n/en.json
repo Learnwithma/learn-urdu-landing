@@ -2909,6 +2909,13 @@
   ],
   "s": "<span class=\"stat-number\">6</span><span class=\"stat-label\">UNESCO World Heritage sites, from Mohenjo-daro to Lahore Fort</span>"
  },
+ "3e2c570409": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Included"
+ },
  "3e43ba794f": {
   "g": "attr",
   "p": [
@@ -3351,6 +3358,13 @@
   ],
   "s": "Unlimited access · one payment, no subscription"
  },
+ "469d3b2f0e": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "One complete course in three levels: 130 lessons in 24 topics, with corrected exercises in every lesson, a quiz at the end of every topic and a certificate when you finish."
+ },
  "469dd42485": {
   "g": "html",
   "p": [
@@ -3378,13 +3392,6 @@
    "travelers/index.html"
   ],
   "s": "Understands jokes, history, and pride"
- },
- "478033fcc1": {
-  "g": "html",
-  "p": [
-   "index.html"
-  ],
-  "s": "One complete course in three levels: 130 lessons in 24 topics, with corrected exercises in every lesson and a quiz at the end of every topic."
  },
  "479f641e05": {
   "g": "html",
@@ -4445,6 +4452,13 @@
   ],
   "s": "Azad Jammu and Kashmir"
  },
+ "5d9b9356c2": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "When you complete every lesson and quiz, you receive a certificate of completion in your name. It carries the course title, your completion date and a unique number with a QR code, so anyone you share it with can check that it is genuine."
+ },
  "5dcb9e8757": {
   "g": "html",
   "p": [
@@ -4872,6 +4886,13 @@
   ],
   "s": "Move past polite phrases into nuance, affection, humour, and opinion. Say what you actually mean, the way they say it."
  },
+ "66a6dd3087": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Download it, print it or share it online."
+ },
  "66ae32c7f9": {
   "g": "html",
   "p": [
@@ -5193,6 +5214,13 @@
    "index.html"
   ],
   "s": "This is the course open today. Other courses are in preparation and will open later."
+ },
+ "6e00a47fdd": {
+  "g": "attr",
+  "p": [
+   "index.html"
+  ],
+  "s": "Example of the Urdu Academy certificate of completion"
  },
  "6e1d2059e1": {
   "g": "html",
@@ -10602,6 +10630,13 @@
   ],
   "s": "Feel metre, rhyme, and refrain"
  },
+ "e6f97bb27d": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Finish the course, earn your <em>certificate</em>"
+ },
  "e7002edaa4": {
   "g": "html",
   "p": [
@@ -11016,6 +11051,13 @@
    "index.html"
   ],
   "s": "روح<small>soul</small>"
+ },
+ "f05f9613b0": {
+  "g": "html",
+  "p": [
+   "index.html"
+  ],
+  "s": "Certificate of completion with a verification code"
  },
  "f09011b0e8": {
   "g": "html",
